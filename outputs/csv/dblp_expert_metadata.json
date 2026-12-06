@@ -1,0 +1,27 @@
+{
+    "start_year": 2021,
+    "end_year": 2025,
+    "min_relevant_papers_per_category": 2,
+    "min_recent_year": 2024,
+    "top_k_single": 10,
+    "top_k_cross": 10,
+    "author_identifier": "DBLP author name",
+    "technology_categories": 18,
+    "technology_bundles": 40,
+    "unique_shortlisted_authors": 251,
+    "shortlist_entries": 580,
+    "ranking_method": [
+        "minimum publications per target category",
+        "total category-paper incidences",
+        "minimum latest publication year",
+        "number of active publication years",
+        "author name"
+    ],
+    "limitations": [
+        "Title-based technology classification",
+        "Potential author name ambiguity",
+        "Publication productivity is not consulting competency",
+        "No verification of expert availability",
+        "Recruitment requires invitation and opt-in"
+    ]
+}
