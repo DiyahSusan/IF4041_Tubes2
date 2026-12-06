@@ -9,3 +9,4 @@ networkx
 pyarrow
 openpyxl
 requests
+lxml
