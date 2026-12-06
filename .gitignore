@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/**
+data/processed/**
+!data/raw/**/
+!data/processed/**/
+!data/raw/**/.gitkeep
+!data/processed/**/.gitkeep
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db

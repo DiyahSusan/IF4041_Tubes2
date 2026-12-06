@@ -1,0 +1,19 @@
+kategori,nama_tampil,kata_kunci_dblp,item_stackoverflow,indikator_oecd,catatan
+ai_ml,AI dan machine learning,machine learning;deep learning;neural network;artificial intelligence;reinforcement learning;computer vision;natural language processing,TensorFlow;Torch/PyTorch;Scikit-Learn;Keras;OpenCV;Hugging Face Transformers,Artificial intelligence,
+genai_llm,Generative AI dan LLM,large language model;llm;generative;gpt;chatgpt;prompt;diffusion model;retrieval-augmented,ChatGPT;GitHub Copilot;Hugging Face Transformers,Artificial intelligence,Item ChatGPT dan Copilot ada di kolom alat AI; nama kolomnya berbeda antartahun
+cloud,Cloud computing,cloud;serverless;virtualization;virtual machine;multi-cloud,Amazon Web Services (AWS);Microsoft Azure;Google Cloud;Cloudflare;Firebase;Vercel;Heroku;Digital Ocean;Netlify,Cloud computing,
+devops,DevOps dan container,devops;continuous integration;continuous delivery;container;kubernetes;docker;microservice;infrastructure as code,Docker;Kubernetes;Terraform;Ansible,,Tidak ada indikator OECD yang setara
+big_data,Big data dan analitik data,big data;data analytics;data mining;data stream;mapreduce;spark;hadoop;data lake;data warehouse,Pandas;NumPy;Apache Spark;Hadoop;Apache Kafka;Snowflake;BigQuery;Databricks SQL,Big data analysis,
+database,Database,database;query processing;query optimization;nosql;sql;transaction processing;key-value store,PostgreSQL;MySQL;SQLite;Microsoft SQL Server;MongoDB;Redis;MariaDB;Elasticsearch;Oracle;DynamoDB;Cassandra;Neo4J;DuckDB,,Tidak ada indikator OECD yang setara
+security,Keamanan siber dan privasi,security;privacy;intrusion detection;malware;cryptograph;encryption;authentication;vulnerability;phishing,,ICT security measures,Stack Overflow tidak punya kolom alat keamanan
+blockchain,Blockchain,blockchain;smart contract;cryptocurrency;distributed ledger;bitcoin;ethereum,Solidity,,
+iot,Internet of Things,internet of things;iot;sensor network;wireless sensor;cyber-physical;smart home;smart city,,Internet of Things,Stack Overflow tidak punya item IoT yang jelas
+edge_network,Edge computing dan jaringan,edge computing;fog computing;5g;6g;software-defined network;network function virtualization,,,
+web,Pengembangan web,web application;web service;rest api;javascript;browser;webassembly,JavaScript;TypeScript;HTML/CSS;PHP;React;Angular;Vue.js;Next.js;Node.js;Express;Django;Flask;FastAPI;Laravel;Spring Boot;ASP.NET CORE;Svelte,Enterprises having a website,
+mobile,Pengembangan aplikasi mobile,mobile app;mobile application;android;ios;smartphone,Kotlin;Swift;Dart;Flutter;React Native,,
+ar_vr,AR dan VR,augmented reality;virtual reality;mixed reality;extended reality;metaverse,,,Cek apakah Unity atau Unreal Engine ada di data Stack Overflow kalian
+quantum,Komputasi kuantum,quantum computing;quantum algorithm;qubit;quantum circuit;quantum machine learning,,,
+robotics,Robotika dan sistem otonom,robot;autonomous vehicle;autonomous driving;drone;uav,,Industrial or service robots,
+enterprise_systems,ERP dan CRM,enterprise resource planning;erp;customer relationship management;crm;business process;process mining,,ERP;CRM,Dua indikator OECD; pakai rata-rata atau pilih salah satu
+ecommerce,E-commerce,e-commerce;online retail;online shopping;recommender system,,E-commerce sales,recommender system juga bisa masuk ai_ml; satu judul boleh masuk dua kategori
+social_media,Media sosial,social media;social network;twitter;online community,,Social media use,
