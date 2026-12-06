@@ -1,0 +1,91 @@
+teknologi,nama_tampil,tahun,jumlah_paper,total_publikasi,pertumbuhan_yoy,publication_share,share_change_yoy
+ai_ml,AI dan machine learning,2021,41353,455920,,9.0702,
+ai_ml,AI dan machine learning,2022,44224,474600,6.9427,9.3182,0.2479
+ai_ml,AI dan machine learning,2023,49451,517173,11.8194,9.5618,0.2436
+ai_ml,AI dan machine learning,2024,52803,577831,6.7784,9.1381,-0.4237
+ai_ml,AI dan machine learning,2025,50622,594080,-4.1304,8.5211,-0.6171
+ar_vr,AR dan VR,2021,2687,455920,,0.5894,
+ar_vr,AR dan VR,2022,3336,474600,24.1533,0.7029,0.1135
+ar_vr,AR dan VR,2023,4299,517173,28.8669,0.8312,0.1283
+ar_vr,AR dan VR,2024,4675,577831,8.7462,0.8091,-0.0222
+ar_vr,AR dan VR,2025,4347,594080,-7.016,0.7317,-0.0773
+big_data,Big data dan analitik data,2021,3709,455920,,0.8135,
+big_data,Big data dan analitik data,2022,2964,474600,-20.0863,0.6245,-0.189
+big_data,Big data dan analitik data,2023,2746,517173,-7.3549,0.531,-0.0936
+big_data,Big data dan analitik data,2024,2597,577831,-5.4261,0.4494,-0.0815
+big_data,Big data dan analitik data,2025,1958,594080,-24.6053,0.3296,-0.1199
+blockchain,Blockchain,2021,4712,455920,,1.0335,
+blockchain,Blockchain,2022,4996,474600,6.0272,1.0527,0.0192
+blockchain,Blockchain,2023,5444,517173,8.9672,1.0526,-0.0
+blockchain,Blockchain,2024,5769,577831,5.9699,0.9984,-0.0543
+blockchain,Blockchain,2025,5093,594080,-11.7178,0.8573,-0.1411
+cloud,Cloud computing,2021,6867,455920,,1.5062,
+cloud,Cloud computing,2022,7197,474600,4.8056,1.5164,0.0102
+cloud,Cloud computing,2023,7527,517173,4.5852,1.4554,-0.061
+cloud,Cloud computing,2024,8041,577831,6.8287,1.3916,-0.0638
+cloud,Cloud computing,2025,7386,594080,-8.1458,1.2433,-0.1483
+database,Database,2021,1753,455920,,0.3845,
+database,Database,2022,1722,474600,-1.7684,0.3628,-0.0217
+database,Database,2023,1866,517173,8.3624,0.3608,-0.002
+database,Database,2024,1902,577831,1.9293,0.3292,-0.0316
+database,Database,2025,2062,594080,8.4122,0.3471,0.0179
+devops,DevOps dan container,2021,1050,455920,,0.2303,
+devops,DevOps dan container,2022,1146,474600,9.1429,0.2415,0.0112
+devops,DevOps dan container,2023,1308,517173,14.1361,0.2529,0.0114
+devops,DevOps dan container,2024,1447,577831,10.6269,0.2504,-0.0025
+devops,DevOps dan container,2025,1467,594080,1.3822,0.2469,-0.0035
+ecommerce,E-commerce,2021,1502,455920,,0.3294,
+ecommerce,E-commerce,2022,1502,474600,0.0,0.3165,-0.013
+ecommerce,E-commerce,2023,1667,517173,10.9854,0.3223,0.0059
+ecommerce,E-commerce,2024,1877,577831,12.5975,0.3248,0.0025
+ecommerce,E-commerce,2025,1906,594080,1.545,0.3208,-0.004
+edge_network,Edge computing dan jaringan,2021,5185,455920,,1.1373,
+edge_network,Edge computing dan jaringan,2022,5437,474600,4.8602,1.1456,0.0083
+edge_network,Edge computing dan jaringan,2023,5694,517173,4.7269,1.101,-0.0446
+edge_network,Edge computing dan jaringan,2024,6047,577831,6.1995,1.0465,-0.0545
+edge_network,Edge computing dan jaringan,2025,5860,594080,-3.0924,0.9864,-0.0601
+enterprise_systems,ERP dan CRM,2021,678,455920,,0.1487,
+enterprise_systems,ERP dan CRM,2022,687,474600,1.3274,0.1448,-0.004
+enterprise_systems,ERP dan CRM,2023,613,517173,-10.7715,0.1185,-0.0262
+enterprise_systems,ERP dan CRM,2024,701,577831,14.3556,0.1213,0.0028
+enterprise_systems,ERP dan CRM,2025,701,594080,0.0,0.118,-0.0033
+genai_llm,Generative AI dan LLM,2021,3142,455920,,0.6892,
+genai_llm,Generative AI dan LLM,2022,4301,474600,36.8873,0.9062,0.2171
+genai_llm,Generative AI dan LLM,2023,14891,517173,246.2218,2.8793,1.9731
+genai_llm,Generative AI dan LLM,2024,36262,577831,143.5162,6.2755,3.3962
+genai_llm,Generative AI dan LLM,2025,54283,594080,49.6967,9.1373,2.8618
+iot,Internet of Things,2021,10569,455920,,2.3182,
+iot,Internet of Things,2022,10229,474600,-3.217,2.1553,-0.1629
+iot,Internet of Things,2023,10438,517173,2.0432,2.0183,-0.137
+iot,Internet of Things,2024,10138,577831,-2.8741,1.7545,-0.2638
+iot,Internet of Things,2025,9175,594080,-9.4989,1.5444,-0.2101
+mobile,Pengembangan aplikasi mobile,2021,2116,455920,,0.4641,
+mobile,Pengembangan aplikasi mobile,2022,1833,474600,-13.3743,0.3862,-0.0779
+mobile,Pengembangan aplikasi mobile,2023,1886,517173,2.8914,0.3647,-0.0215
+mobile,Pengembangan aplikasi mobile,2024,1779,577831,-5.6734,0.3079,-0.0568
+mobile,Pengembangan aplikasi mobile,2025,1603,594080,-9.8932,0.2698,-0.038
+quantum,Komputasi kuantum,2021,612,455920,,0.1342,
+quantum,Komputasi kuantum,2022,721,474600,17.8105,0.1519,0.0177
+quantum,Komputasi kuantum,2023,985,517173,36.6158,0.1905,0.0385
+quantum,Komputasi kuantum,2024,1222,577831,24.0609,0.2115,0.021
+quantum,Komputasi kuantum,2025,1305,594080,6.7921,0.2197,0.0082
+robotics,Robotika dan sistem otonom,2021,14063,455920,,3.0845,
+robotics,Robotika dan sistem otonom,2022,15743,474600,11.9462,3.3171,0.2326
+robotics,Robotika dan sistem otonom,2023,17731,517173,12.6278,3.4284,0.1113
+robotics,Robotika dan sistem otonom,2024,21377,577831,20.5629,3.6995,0.2711
+robotics,Robotika dan sistem otonom,2025,21985,594080,2.8442,3.7007,0.0012
+security,Keamanan siber dan privasi,2021,13250,455920,,2.9062,
+security,Keamanan siber dan privasi,2022,14207,474600,7.2226,2.9935,0.0873
+security,Keamanan siber dan privasi,2023,15921,517173,12.0645,3.0785,0.085
+security,Keamanan siber dan privasi,2024,18301,577831,14.9488,3.1672,0.0887
+security,Keamanan siber dan privasi,2025,19015,594080,3.9014,3.2007,0.0336
+social_media,Media sosial,2021,3740,455920,,0.8203,
+social_media,Media sosial,2022,3707,474600,-0.8824,0.7811,-0.0392
+social_media,Media sosial,2023,3726,517173,0.5125,0.7205,-0.0606
+social_media,Media sosial,2024,3470,577831,-6.8706,0.6005,-0.1199
+social_media,Media sosial,2025,2963,594080,-14.611,0.4988,-0.1018
+web,Pengembangan web,2021,618,455920,,0.1356,
+web,Pengembangan web,2022,621,474600,0.4854,0.1308,-0.0047
+web,Pengembangan web,2023,625,517173,0.6441,0.1208,-0.01
+web,Pengembangan web,2024,640,577831,2.4,0.1108,-0.0101
+web,Pengembangan web,2025,652,594080,1.875,0.1097,-0.001

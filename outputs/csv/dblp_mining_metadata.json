@@ -1,0 +1,12 @@
+{
+    "start_year": 2021,
+    "end_year": 2025,
+    "min_author_papers": 2,
+    "min_support": 0.01,
+    "min_confidence": 0.3,
+    "min_lift_exclusive": 1.0,
+    "total_eligible_authors": 1136691,
+    "nonempty_transactions": 662654,
+    "frequent_itemsets": 65,
+    "association_rules": 69
+}

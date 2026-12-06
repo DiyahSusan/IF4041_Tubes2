@@ -1,0 +1,581 @@
+﻿author,teknologi,tipe_pakar,rank,jumlah_paper,jumlah_paper_total,min_paper_per_kategori,paper_per_kategori,tahun_awal,tahun_terakhir,tahun_aktif,research_focus_ratio
+Jinde Cao,ai_ml,single_topic,1,213,751,213,"{""ai_ml"": 213}",2021,2025,5,28.3622
+Dusit Niyato,ai_ml,single_topic,2,202,1639,202,"{""ai_ml"": 202}",2021,2025,5,12.3246
+Sergey Levine,ai_ml,single_topic,3,159,554,159,"{""ai_ml"": 159}",2021,2025,5,28.7004
+Muhammad Shafique 0001,ai_ml,single_topic,4,142,351,142,"{""ai_ml"": 142}",2021,2025,5,40.4558
+Mohsen Guizani,ai_ml,single_topic,5,136,861,136,"{""ai_ml"": 136}",2021,2025,5,15.7956
+Jianye Hao,ai_ml,single_topic,6,134,383,134,"{""ai_ml"": 134}",2021,2025,5,34.9869
+Tingwen Huang,ai_ml,single_topic,7,132,511,132,"{""ai_ml"": 132}",2021,2025,5,25.8317
+Yang Liu,ai_ml,single_topic,8,125,1297,125,"{""ai_ml"": 125}",2021,2025,5,9.6376
+Philip S. Yu,ai_ml,single_topic,9,121,1010,121,"{""ai_ml"": 121}",2021,2025,5,11.9802
+Dacheng Tao,ai_ml,single_topic,10,118,1226,118,"{""ai_ml"": 118}",2021,2025,5,9.6248
+Dusit Niyato,genai_llm,single_topic,1,234,1639,234,"{""genai_llm"": 234}",2023,2025,3,14.277
+Tat-Seng Chua,genai_llm,single_topic,2,197,668,197,"{""genai_llm"": 197}",2021,2025,5,29.491
+Min Zhang 0005,genai_llm,single_topic,3,197,712,197,"{""genai_llm"": 197}",2022,2025,4,27.6685
+Dacheng Tao,genai_llm,single_topic,4,179,1226,179,"{""genai_llm"": 179}",2021,2025,5,14.6003
+Zhiyuan Liu 0001,genai_llm,single_topic,5,176,566,176,"{""genai_llm"": 176}",2021,2025,5,31.0954
+Philip S. Yu,genai_llm,single_topic,6,169,1010,169,"{""genai_llm"": 169}",2021,2025,5,16.7327
+Maosong Sun 0001,genai_llm,single_topic,7,168,508,168,"{""genai_llm"": 168}",2021,2025,5,33.0709
+Fei Huang 0002,genai_llm,single_topic,8,164,543,164,"{""genai_llm"": 164}",2021,2025,5,30.2026
+Ji-Rong Wen,genai_llm,single_topic,9,164,604,164,"{""genai_llm"": 164}",2021,2025,5,27.1523
+Yu Qiao 0001,genai_llm,single_topic,10,155,812,155,"{""genai_llm"": 155}",2021,2025,5,19.0887
+Rajkumar Buyya,cloud,single_topic,1,168,354,168,"{""cloud"": 168}",2021,2025,5,47.4576
+Wei Gao 0003,cloud,single_topic,2,90,196,90,"{""cloud"": 90}",2021,2025,5,45.9184
+Ashutosh Kumar Singh 0001,cloud,single_topic,3,81,117,81,"{""cloud"": 81}",2021,2025,5,69.2308
+Cheng Wang 0003,cloud,single_topic,4,79,258,79,"{""cloud"": 79}",2021,2025,5,30.6202
+Ge Li 0002,cloud,single_topic,5,78,200,78,"{""cloud"": 78}",2021,2025,5,39.0
+Jonathan Li 0001,cloud,single_topic,6,77,209,77,"{""cloud"": 77}",2021,2025,5,36.8421
+Keqin Li 0001,cloud,single_topic,7,68,447,68,"{""cloud"": 68}",2021,2025,5,15.2125
+Shan Liu 0001,cloud,single_topic,8,65,219,65,"{""cloud"": 65}",2021,2025,5,29.6804
+Mingqiang Wei,cloud,single_topic,9,64,222,64,"{""cloud"": 64}",2021,2025,5,28.8288
+Yulan Guo,cloud,single_topic,10,64,237,64,"{""cloud"": 64}",2021,2025,5,27.0042
+Tomas Cerny,devops,single_topic,1,68,105,68,"{""devops"": 68}",2021,2025,5,64.7619
+Davide Taibi 0001,devops,single_topic,2,62,136,62,"{""devops"": 62}",2021,2025,5,45.5882
+Amr S. Abdelfattah,devops,single_topic,3,42,50,42,"{""devops"": 42}",2022,2025,4,84.0
+Jacopo Soldani,devops,single_topic,4,35,71,35,"{""devops"": 35}",2021,2025,5,49.2958
+Rajkumar Buyya,devops,single_topic,5,35,354,35,"{""devops"": 35}",2021,2025,5,9.887
+Antonio Brogi,devops,single_topic,6,32,113,32,"{""devops"": 32}",2021,2025,5,28.3186
+Dan Pei,devops,single_topic,7,27,125,27,"{""devops"": 27}",2021,2025,4,21.6
+Xiaozhou Li 0002,devops,single_topic,8,25,47,25,"{""devops"": 25}",2023,2025,3,53.1915
+Kejiang Ye,devops,single_topic,9,24,154,24,"{""devops"": 24}",2021,2025,5,15.5844
+Uwe Zdun,devops,single_topic,10,24,73,24,"{""devops"": 24}",2021,2025,5,32.8767
+Alfredo Cuzzocrea,big_data,single_topic,1,49,235,49,"{""big_data"": 49}",2021,2025,5,20.8511
+Albert Bifet,big_data,single_topic,2,46,134,46,"{""big_data"": 46}",2021,2025,5,34.3284
+Carson K. Leung,big_data,single_topic,3,30,154,30,"{""big_data"": 30}",2021,2025,5,19.4805
+Daniel Staegemann,big_data,single_topic,4,25,81,25,"{""big_data"": 25}",2021,2024,4,30.8642
+João Gama 0001,big_data,single_topic,5,24,126,24,"{""big_data"": 24}",2021,2025,5,19.0476
+Heitor Murilo Gomes,big_data,single_topic,6,23,61,23,"{""big_data"": 23}",2021,2025,5,37.7049
+Tong Yang 0003,big_data,single_topic,7,23,137,23,"{""big_data"": 23}",2021,2025,5,16.7883
+Taghi M. Khoshgoftaar,big_data,single_topic,8,22,114,22,"{""big_data"": 22}",2021,2025,5,19.2982
+Klaus Turowski,big_data,single_topic,9,22,113,22,"{""big_data"": 22}",2021,2024,4,19.469
+Bin Cui 0001,big_data,single_topic,10,21,379,21,"{""big_data"": 21}",2021,2025,5,5.5409
+Guoliang Li 0001,database,single_topic,1,65,199,65,"{""database"": 65}",2021,2025,5,32.6633
+Feifei Li 0001,database,single_topic,2,55,126,55,"{""database"": 55}",2021,2025,5,43.6508
+Carsten Binnig,database,single_topic,3,40,136,40,"{""database"": 40}",2021,2025,5,29.4118
+Xiaoyong Du 0001,database,single_topic,4,34,167,34,"{""database"": 34}",2021,2025,5,20.3593
+Guangtao Zhai,database,single_topic,5,33,691,33,"{""database"": 33}",2021,2025,5,4.7757
+Gang Chen 0001,database,single_topic,6,30,231,30,"{""database"": 30}",2021,2025,5,12.987
+Immanuel Trummer,database,single_topic,7,28,68,28,"{""database"": 28}",2021,2025,5,41.1765
+Xiongkuo Min,database,single_topic,8,28,413,28,"{""database"": 28}",2021,2025,5,6.7797
+Thomas Neumann 0001,database,single_topic,9,27,70,27,"{""database"": 27}",2021,2025,5,38.5714
+Benny Kimelfeld,database,single_topic,10,25,82,25,"{""database"": 25}",2021,2025,5,30.4878
+Rongxing Lu,security,single_topic,1,174,332,174,"{""security"": 174}",2021,2025,5,52.4096
+Kim-Kwang Raymond Choo,security,single_topic,2,168,497,168,"{""security"": 168}",2021,2025,5,33.8028
+Ashok Kumar Das,security,single_topic,3,154,267,154,"{""security"": 154}",2021,2025,5,57.6779
+Mauro Conti,security,single_topic,4,148,504,148,"{""security"": 148}",2021,2025,5,29.3651
+Liehuang Zhu,security,single_topic,5,143,443,143,"{""security"": 143}",2021,2025,5,32.2799
+Mohsen Guizani,security,single_topic,6,131,861,131,"{""security"": 131}",2021,2025,5,15.2149
+Ximeng Liu,security,single_topic,7,127,373,127,"{""security"": 127}",2021,2025,5,34.0483
+Debiao He,security,single_topic,8,125,255,125,"{""security"": 125}",2021,2025,5,49.0196
+Willy Susilo,security,single_topic,9,120,305,120,"{""security"": 120}",2021,2025,5,39.3443
+Jian Weng 0001,security,single_topic,10,113,281,113,"{""security"": 113}",2021,2025,5,40.2135
+Zibin Zheng,blockchain,single_topic,1,167,571,167,"{""blockchain"": 167}",2021,2025,5,29.2469
+Sudeep Tanwar,blockchain,single_topic,2,123,351,123,"{""blockchain"": 123}",2021,2025,5,35.0427
+Liehuang Zhu,blockchain,single_topic,3,121,443,121,"{""blockchain"": 121}",2021,2025,5,27.3138
+Dusit Niyato,blockchain,single_topic,4,100,1639,100,"{""blockchain"": 100}",2021,2025,5,6.1013
+Kim-Kwang Raymond Choo,blockchain,single_topic,5,93,497,93,"{""blockchain"": 93}",2021,2025,5,18.7123
+Neeraj Kumar 0001,blockchain,single_topic,6,90,529,90,"{""blockchain"": 90}",2021,2025,5,17.0132
+Xiapu Luo,blockchain,single_topic,7,88,339,88,"{""blockchain"": 88}",2021,2025,5,25.9587
+Ashok Kumar Das,blockchain,single_topic,8,80,267,80,"{""blockchain"": 80}",2021,2025,5,29.9625
+Ting Chen 0002,blockchain,single_topic,9,78,121,78,"{""blockchain"": 78}",2021,2025,5,64.4628
+Debiao He,blockchain,single_topic,10,77,255,77,"{""blockchain"": 77}",2021,2025,5,30.1961
+Mohsen Guizani,iot,single_topic,1,160,861,160,"{""iot"": 160}",2021,2025,5,18.583
+Dusit Niyato,iot,single_topic,2,100,1639,100,"{""iot"": 100}",2021,2025,5,6.1013
+Gautam Srivastava 0001,iot,single_topic,3,96,534,96,"{""iot"": 96}",2021,2025,5,17.9775
+Neeraj Kumar 0001,iot,single_topic,4,95,529,95,"{""iot"": 95}",2021,2025,5,17.9584
+Ashok Kumar Das,iot,single_topic,5,87,267,87,"{""iot"": 87}",2021,2025,5,32.5843
+Joel J. P. C. Rodrigues,iot,single_topic,6,86,358,86,"{""iot"": 86}",2021,2025,5,24.0223
+Kim-Kwang Raymond Choo,iot,single_topic,7,80,497,80,"{""iot"": 80}",2021,2025,5,16.0966
+Brij B. Gupta,iot,single_topic,8,75,299,75,"{""iot"": 75}",2021,2025,5,25.0836
+Sudip Misra,iot,single_topic,9,71,171,71,"{""iot"": 71}",2021,2025,5,41.5205
+Keping Yu,iot,single_topic,10,65,300,65,"{""iot"": 65}",2021,2025,5,21.6667
+Dusit Niyato,edge_network,single_topic,1,155,1639,155,"{""edge_network"": 155}",2021,2025,5,9.457
+Zhu Han 0001,edge_network,single_topic,2,133,1153,133,"{""edge_network"": 133}",2021,2025,5,11.5351
+Mohsen Guizani,edge_network,single_topic,3,115,861,115,"{""edge_network"": 115}",2021,2025,5,13.3566
+Christos V. Verikoukis,edge_network,single_topic,4,104,149,104,"{""edge_network"": 104}",2021,2025,5,69.7987
+Symeon Chatzinotas,edge_network,single_topic,5,94,710,94,"{""edge_network"": 94}",2021,2025,5,13.2394
+H. Vincent Poor,edge_network,single_topic,6,88,1047,88,"{""edge_network"": 88}",2021,2025,5,8.405
+Hans D. Schotten,edge_network,single_topic,7,88,283,88,"{""edge_network"": 88}",2021,2025,5,31.0954
+Victor C. M. Leung,edge_network,single_topic,8,81,535,81,"{""edge_network"": 81}",2021,2025,5,15.1402
+Cheng-Xiang Wang 0001,edge_network,single_topic,9,80,230,80,"{""edge_network"": 80}",2021,2025,5,34.7826
+Tarik Taleb,edge_network,single_topic,10,79,235,79,"{""edge_network"": 79}",2021,2025,5,33.617
+Haoyu Wang 0001,web,single_topic,1,26,276,26,"{""web"": 26}",2021,2025,5,9.4203
+Buqing Cao,web,single_topic,2,23,81,23,"{""web"": 23}",2021,2025,5,28.3951
+Jianxun Liu 0001,web,single_topic,3,20,85,20,"{""web"": 20}",2021,2025,5,23.5294
+Guosheng Kang,web,single_topic,4,16,55,16,"{""web"": 16}",2021,2025,4,29.0909
+Andrea Arcuri,web,single_topic,5,15,46,15,"{""web"": 15}",2021,2025,5,32.6087
+Ningyu He,web,single_topic,6,15,47,15,"{""web"": 15}",2023,2025,3,31.9149
+Alessandro Orso,web,single_topic,7,14,30,14,"{""web"": 14}",2022,2025,4,46.6667
+Ben L. Titzer,web,single_topic,8,14,20,14,"{""web"": 14}",2022,2025,4,70.0
+Saurabh Sinha 0003,web,single_topic,9,14,35,14,"{""web"": 14}",2022,2025,4,40.0
+Sukyoung Ryu,web,single_topic,10,14,37,14,"{""web"": 14}",2021,2025,4,37.8378
+Li Li 0029,mobile,single_topic,1,61,200,61,"{""mobile"": 61}",2021,2025,5,30.5
+Haoyu Wang 0001,mobile,single_topic,2,57,276,57,"{""mobile"": 57}",2021,2025,5,20.6522
+Chunyang Chen 0001,mobile,single_topic,3,53,177,53,"{""mobile"": 53}",2021,2025,5,29.9435
+Jacques Klein,mobile,single_topic,4,53,186,53,"{""mobile"": 53}",2021,2025,5,28.4946
+Tegawendé F. Bissyandé,mobile,single_topic,5,52,210,52,"{""mobile"": 52}",2021,2025,5,24.7619
+Xiapu Luo,mobile,single_topic,6,44,339,44,"{""mobile"": 44}",2021,2025,5,12.9794
+Jordan Samhi,mobile,single_topic,7,34,49,34,"{""mobile"": 34}",2021,2025,5,69.3878
+John C. Grundy,mobile,single_topic,8,33,225,33,"{""mobile"": 33}",2021,2025,5,14.6667
+Sen Chen 0001,mobile,single_topic,9,32,93,32,"{""mobile"": 32}",2021,2025,5,34.4086
+Yepang Liu 0001,mobile,single_topic,10,31,102,31,"{""mobile"": 31}",2021,2025,5,30.3922
+Dusit Niyato,ar_vr,single_topic,1,147,1639,147,"{""ar_vr"": 147}",2021,2025,5,8.9689
+Hai-Ning Liang,ar_vr,single_topic,2,96,192,96,"{""ar_vr"": 96}",2021,2025,5,50.0
+Jiawen Kang 0001,ar_vr,single_topic,3,87,454,87,"{""ar_vr"": 87}",2021,2025,5,19.163
+Pan Hui 0001,ar_vr,single_topic,4,82,341,82,"{""ar_vr"": 82}",2021,2025,5,24.0469
+Zehui Xiong,ar_vr,single_topic,5,73,524,73,"{""ar_vr"": 73}",2021,2025,5,13.9313
+Mark Billinghurst,ar_vr,single_topic,6,67,200,67,"{""ar_vr"": 67}",2021,2025,5,33.5
+Bernardo Marques,ar_vr,single_topic,7,62,80,62,"{""ar_vr"": 62}",2021,2025,5,77.5
+Frank Steinicke,ar_vr,single_topic,8,60,135,60,"{""ar_vr"": 60}",2021,2025,5,44.4444
+Per Ola Kristensson,ar_vr,single_topic,9,60,130,60,"{""ar_vr"": 60}",2021,2025,5,46.1538
+Beatriz Sousa Santos,ar_vr,single_topic,10,59,80,59,"{""ar_vr"": 59}",2021,2025,5,73.75
+Robert Wille,quantum,single_topic,1,83,289,83,"{""quantum"": 83}",2021,2025,5,28.7197
+Swaroop Ghosh,quantum,single_topic,2,52,128,52,"{""quantum"": 52}",2021,2025,5,40.625
+Lukas Burgholzer,quantum,single_topic,3,51,80,51,"{""quantum"": 51}",2021,2025,5,63.75
+Samuel Yen-Chi Chen,quantum,single_topic,4,41,138,41,"{""quantum"": 41}",2021,2025,4,29.7101
+Frederic T. Chong,quantum,single_topic,5,36,107,36,"{""quantum"": 36}",2021,2025,5,33.6449
+Travis S. Humble,quantum,single_topic,6,30,86,30,"{""quantum"": 30}",2021,2025,5,34.8837
+Claudia Linnhoff-Popien,quantum,single_topic,7,30,167,30,"{""quantum"": 30}",2022,2025,4,17.9641
+Carmen G. Almudéver,quantum,single_topic,8,28,50,28,"{""quantum"": 28}",2021,2025,5,56.0
+Mingsheng Ying,quantum,single_topic,9,26,76,26,"{""quantum"": 26}",2021,2025,5,34.2105
+Michael Kölle 0001,quantum,single_topic,10,25,93,25,"{""quantum"": 25}",2023,2025,3,26.8817
+Dusit Niyato,robotics,single_topic,1,179,1639,179,"{""robotics"": 179}",2021,2025,5,10.9213
+Dzmitry Tsetserukou,robotics,single_topic,2,176,240,176,"{""robotics"": 176}",2021,2025,5,73.3333
+Zhu Han 0001,robotics,single_topic,3,151,1153,151,"{""robotics"": 151}",2021,2025,5,13.0963
+Chenguang Yang 0001,robotics,single_topic,4,147,283,147,"{""robotics"": 147}",2021,2025,5,51.9435
+Kei Okada,robotics,single_topic,5,143,255,143,"{""robotics"": 143}",2021,2025,5,56.0784
+Marco Hutter 0001,robotics,single_topic,6,127,315,127,"{""robotics"": 127}",2021,2025,5,40.3175
+Sami Haddadin,robotics,single_topic,7,125,277,125,"{""robotics"": 125}",2021,2025,5,45.1264
+Masayuki Inaba,robotics,single_topic,8,120,226,120,"{""robotics"": 120}",2021,2025,5,53.0973
+Qihui Wu 0001,robotics,single_topic,9,109,327,109,"{""robotics"": 109}",2021,2025,5,33.3333
+Geng Sun 0001,robotics,single_topic,10,107,219,107,"{""robotics"": 107}",2021,2025,5,48.8584
+Wil M. P. van der Aalst,enterprise_systems,single_topic,1,118,373,118,"{""enterprise_systems"": 118}",2021,2025,5,31.6354
+Marlon Dumas,enterprise_systems,single_topic,2,70,107,70,"{""enterprise_systems"": 70}",2021,2025,5,65.4206
+Jan Mendling,enterprise_systems,single_topic,3,51,119,51,"{""enterprise_systems"": 51}",2021,2025,5,42.8571
+Han van der Aa,enterprise_systems,single_topic,4,49,87,49,"{""enterprise_systems"": 49}",2021,2025,5,56.3218
+Alessandro Berti 0001,enterprise_systems,single_topic,5,31,53,31,"{""enterprise_systems"": 31}",2021,2025,5,58.4906
+Stefanie Rinderle-Ma,enterprise_systems,single_topic,6,31,127,31,"{""enterprise_systems"": 31}",2021,2025,5,24.4094
+Ingo Weber,enterprise_systems,single_topic,7,30,72,30,"{""enterprise_systems"": 30}",2021,2025,5,41.6667
+Agnes Koschmider,enterprise_systems,single_topic,8,29,55,29,"{""enterprise_systems"": 29}",2021,2025,5,52.7273
+Luise Pufahl,enterprise_systems,single_topic,9,29,60,29,"{""enterprise_systems"": 29}",2021,2025,5,48.3333
+Maximilian Röglinger,enterprise_systems,single_topic,10,28,71,28,"{""enterprise_systems"": 28}",2021,2025,5,39.4366
+Hongzhi Yin,ecommerce,single_topic,1,64,438,64,"{""ecommerce"": 64}",2021,2025,5,14.6119
+Tommaso Di Noia,ecommerce,single_topic,2,50,207,50,"{""ecommerce"": 50}",2021,2025,5,24.1546
+Xiangyu Zhao 0001,ecommerce,single_topic,3,45,353,45,"{""ecommerce"": 45}",2021,2025,5,12.7479
+Yashar Deldjoo,ecommerce,single_topic,4,44,101,44,"{""ecommerce"": 44}",2021,2025,5,43.5644
+Dietmar Jannach,ecommerce,single_topic,5,42,123,42,"{""ecommerce"": 42}",2021,2025,5,34.1463
+Ruiming Tang,ecommerce,single_topic,6,39,330,39,"{""ecommerce"": 39}",2022,2025,4,11.8182
+Alexander Felfernig,ecommerce,single_topic,7,37,113,37,"{""ecommerce"": 37}",2021,2025,5,32.7434
+Bo Zheng 0007,ecommerce,single_topic,8,36,361,36,"{""ecommerce"": 36}",2021,2025,5,9.9723
+Julian J. McAuley,ecommerce,single_topic,9,36,400,36,"{""ecommerce"": 36}",2021,2025,5,9.0
+Alan Said,ecommerce,single_topic,10,34,50,34,"{""ecommerce"": 34}",2021,2025,5,68.0
+Emilio Ferrara,social_media,single_topic,1,45,159,45,"{""social_media"": 45}",2021,2025,5,28.3019
+Kathleen M. Carley,social_media,single_topic,2,44,164,44,"{""social_media"": 44}",2021,2025,5,26.8293
+Enrique Herrera-Viedma,social_media,single_topic,3,35,242,35,"{""social_media"": 35}",2021,2025,5,14.4628
+Grigori Sidorov,social_media,single_topic,4,33,205,33,"{""social_media"": 33}",2021,2025,5,16.0976
+Luca Luceri,social_media,single_topic,5,32,86,32,"{""social_media"": 32}",2021,2025,5,37.2093
+Nicolas Pröllochs,social_media,single_topic,6,30,47,30,"{""social_media"": 30}",2021,2025,5,63.8298
+Filippo Menczer,social_media,single_topic,7,29,65,29,"{""social_media"": 29}",2021,2025,5,44.6154
+Weili Wu 0001,social_media,single_topic,8,29,93,29,"{""social_media"": 29}",2021,2025,5,31.1828
+José Camacho-Collados,social_media,single_topic,9,29,93,29,"{""social_media"": 29}",2021,2024,4,31.1828
+Francesco Pierri 0002,social_media,single_topic,10,28,71,28,"{""social_media"": 28}",2021,2025,5,39.4366
+Dusit Niyato,blockchain;iot;security,cross_topic,1,253,1639,85,"{""blockchain"": 100, ""iot"": 100, ""security"": 85}",2021,2025,5,15.4362
+Neeraj Kumar 0001,blockchain;iot;security,cross_topic,2,216,529,84,"{""blockchain"": 90, ""iot"": 95, ""security"": 84}",2021,2025,5,40.8318
+Kim-Kwang Raymond Choo,blockchain;iot;security,cross_topic,3,270,497,80,"{""blockchain"": 93, ""iot"": 80, ""security"": 168}",2021,2025,5,54.326
+Ashok Kumar Das,blockchain;iot;security,cross_topic,4,216,267,80,"{""blockchain"": 80, ""iot"": 87, ""security"": 154}",2021,2025,5,80.8989
+Mohsen Guizani,blockchain;iot;security,cross_topic,5,292,861,72,"{""blockchain"": 72, ""iot"": 160, ""security"": 131}",2021,2025,5,33.9141
+Gautam Srivastava 0001,blockchain;iot;security,cross_topic,6,197,534,51,"{""blockchain"": 51, ""iot"": 96, ""security"": 105}",2021,2025,5,36.8914
+Joel J. P. C. Rodrigues,blockchain;iot;security,cross_topic,7,152,358,38,"{""blockchain"": 38, ""iot"": 86, ""security"": 62}",2021,2025,5,42.4581
+Saraju P. Mohanty,blockchain;iot;security,cross_topic,8,102,197,38,"{""blockchain"": 43, ""iot"": 38, ""security"": 48}",2021,2025,5,51.7766
+Salil S. Kanhere,blockchain;iot;security,cross_topic,9,105,219,35,"{""blockchain"": 56, ""iot"": 35, ""security"": 48}",2021,2025,5,47.9452
+Youngho Park 0005,blockchain;iot;security,cross_topic,10,78,86,35,"{""blockchain"": 35, ""iot"": 35, ""security"": 60}",2021,2025,5,90.6977
+Dusit Niyato,ai_ml;blockchain;iot,cross_topic,1,382,1639,100,"{""ai_ml"": 202, ""blockchain"": 100, ""iot"": 100}",2021,2025,5,23.3069
+Mohsen Guizani,ai_ml;blockchain;iot,cross_topic,2,328,861,72,"{""ai_ml"": 136, ""blockchain"": 72, ""iot"": 160}",2021,2025,5,38.0952
+Neeraj Kumar 0001,ai_ml;blockchain;iot,cross_topic,3,226,529,69,"{""ai_ml"": 69, ""blockchain"": 90, ""iot"": 95}",2021,2025,5,42.7221
+Gautam Srivastava 0001,ai_ml;blockchain;iot,cross_topic,4,198,534,51,"{""ai_ml"": 82, ""blockchain"": 51, ""iot"": 96}",2021,2025,5,37.0787
+Kim-Kwang Raymond Choo,ai_ml;blockchain;iot,cross_topic,5,193,497,43,"{""ai_ml"": 43, ""blockchain"": 93, ""iot"": 80}",2021,2025,5,38.833
+Dong-Seong Kim 0002,ai_ml;blockchain;iot,cross_topic,6,125,299,43,"{""ai_ml"": 45, ""blockchain"": 51, ""iot"": 43}",2021,2025,5,41.806
+Sudeep Tanwar,ai_ml;blockchain;iot,cross_topic,7,180,351,38,"{""ai_ml"": 40, ""blockchain"": 123, ""iot"": 38}",2021,2025,5,51.2821
+Joel J. P. C. Rodrigues,ai_ml;blockchain;iot,cross_topic,8,158,358,38,"{""ai_ml"": 49, ""blockchain"": 38, ""iot"": 86}",2021,2025,5,44.1341
+F. Richard Yu,ai_ml;blockchain;iot,cross_topic,9,112,334,38,"{""ai_ml"": 58, ""blockchain"": 38, ""iot"": 39}",2021,2025,5,33.5329
+Thippa Reddy Gadekallu,ai_ml;blockchain;iot,cross_topic,10,98,293,35,"{""ai_ml"": 35, ""blockchain"": 35, ""iot"": 43}",2021,2025,5,33.4471
+Mohsen Guizani,ai_ml;edge_network;iot,cross_topic,1,365,861,115,"{""ai_ml"": 136, ""edge_network"": 115, ""iot"": 160}",2021,2025,5,42.3926
+Dusit Niyato,ai_ml;edge_network;iot,cross_topic,2,429,1639,100,"{""ai_ml"": 202, ""edge_network"": 155, ""iot"": 100}",2021,2025,5,26.1745
+Neeraj Kumar 0001,ai_ml;edge_network;iot,cross_topic,3,214,529,69,"{""ai_ml"": 69, ""edge_network"": 77, ""iot"": 95}",2021,2025,5,40.4537
+Victor C. M. Leung,ai_ml;edge_network;iot,cross_topic,4,176,535,55,"{""ai_ml"": 68, ""edge_network"": 81, ""iot"": 55}",2021,2025,5,32.8972
+Zhu Han 0001,ai_ml;edge_network;iot,cross_topic,5,281,1153,54,"{""ai_ml"": 112, ""edge_network"": 133, ""iot"": 54}",2021,2025,5,24.3712
+Keping Yu,ai_ml;edge_network;iot,cross_topic,6,140,300,49,"{""ai_ml"": 49, ""edge_network"": 54, ""iot"": 65}",2021,2025,5,46.6667
+H. Vincent Poor,ai_ml;edge_network;iot,cross_topic,7,190,1047,46,"{""ai_ml"": 71, ""edge_network"": 88, ""iot"": 46}",2021,2025,5,18.1471
+Tony Q. S. Quek,ai_ml;edge_network;iot,cross_topic,8,147,697,46,"{""ai_ml"": 46, ""edge_network"": 63, ""iot"": 46}",2021,2025,5,21.0904
+Joel J. P. C. Rodrigues,ai_ml;edge_network;iot,cross_topic,9,163,358,45,"{""ai_ml"": 49, ""edge_network"": 45, ""iot"": 86}",2021,2025,5,45.5307
+Wei Ni 0001,ai_ml;edge_network;iot,cross_topic,10,124,406,43,"{""ai_ml"": 57, ""edge_network"": 44, ""iot"": 43}",2021,2025,5,30.5419
+Kim-Kwang Raymond Choo,cloud;iot;security,cross_topic,1,248,497,57,"{""cloud"": 57, ""iot"": 80, ""security"": 168}",2021,2025,5,49.8994
+Rongxing Lu,cloud;iot;security,cross_topic,2,211,332,36,"{""cloud"": 42, ""iot"": 36, ""security"": 174}",2021,2025,5,63.5542
+Omer F. Rana,cloud;iot;security,cross_topic,3,90,176,35,"{""cloud"": 35, ""iot"": 45, ""security"": 43}",2021,2025,5,51.1364
+Mohsen Guizani,cloud;iot;security,cross_topic,4,271,861,32,"{""cloud"": 32, ""iot"": 160, ""security"": 131}",2021,2025,5,31.475
+Jianfeng Ma 0001,cloud;iot;security,cross_topic,5,135,307,32,"{""cloud"": 37, ""iot"": 32, ""security"": 94}",2021,2025,5,43.9739
+Victor C. M. Leung,cloud;iot;security,cross_topic,6,121,535,32,"{""cloud"": 45, ""iot"": 55, ""security"": 32}",2021,2025,5,22.6168
+Dusit Niyato,cloud;iot;security,cross_topic,7,189,1639,28,"{""cloud"": 28, ""iot"": 100, ""security"": 85}",2021,2025,5,11.5314
+Shui Yu 0001,cloud;iot;security,cross_topic,8,142,387,28,"{""cloud"": 28, ""iot"": 50, ""security"": 96}",2021,2025,5,36.6925
+Zhu Han 0001,cloud;iot;security,cross_topic,9,131,1153,26,"{""cloud"": 26, ""iot"": 54, ""security"": 54}",2021,2025,5,11.3617
+Geyong Min,cloud;iot;security,cross_topic,10,73,328,25,"{""cloud"": 25, ""iot"": 28, ""security"": 25}",2021,2025,5,22.2561
+Mohsen Guizani,iot;robotics;security,cross_topic,1,329,861,96,"{""iot"": 160, ""robotics"": 96, ""security"": 131}",2021,2025,5,38.2114
+Dusit Niyato,iot;robotics;security,cross_topic,2,338,1639,85,"{""iot"": 100, ""robotics"": 179, ""security"": 85}",2021,2025,5,20.6223
+Neeraj Kumar 0001,iot;robotics;security,cross_topic,3,203,529,62,"{""iot"": 95, ""robotics"": 62, ""security"": 84}",2021,2025,5,38.3743
+Zhu Han 0001,iot;robotics;security,cross_topic,4,240,1153,54,"{""iot"": 54, ""robotics"": 151, ""security"": 54}",2021,2025,5,20.8153
+Wei Ni 0001,iot;robotics;security,cross_topic,5,131,406,43,"{""iot"": 43, ""robotics"": 57, ""security"": 47}",2021,2025,5,32.266
+Ning Zhang 0007,iot;robotics;security,cross_topic,6,110,327,33,"{""iot"": 46, ""robotics"": 41, ""security"": 33}",2021,2025,5,33.6391
+Sudeep Tanwar,iot;robotics;security,cross_topic,7,99,351,33,"{""iot"": 38, ""robotics"": 36, ""security"": 33}",2021,2025,5,28.2051
+Victor C. M. Leung,iot;robotics;security,cross_topic,8,128,535,32,"{""iot"": 55, ""robotics"": 61, ""security"": 32}",2021,2025,5,23.9252
+H. Vincent Poor,iot;robotics;security,cross_topic,9,129,1047,32,"{""iot"": 46, ""robotics"": 32, ""security"": 58}",2021,2025,5,12.3209
+Dong-Seong Kim 0002,iot;robotics;security,cross_topic,10,100,299,32,"{""iot"": 43, ""robotics"": 38, ""security"": 32}",2021,2025,5,33.4448
+Dusit Niyato,ai_ml;blockchain;security,cross_topic,1,368,1639,85,"{""ai_ml"": 202, ""blockchain"": 100, ""security"": 85}",2021,2025,5,22.4527
+Mohsen Guizani,ai_ml;blockchain;security,cross_topic,2,303,861,72,"{""ai_ml"": 136, ""blockchain"": 72, ""security"": 131}",2021,2025,5,35.1916
+Neeraj Kumar 0001,ai_ml;blockchain;security,cross_topic,3,221,529,69,"{""ai_ml"": 69, ""blockchain"": 90, ""security"": 84}",2021,2025,5,41.7769
+Gautam Srivastava 0001,ai_ml;blockchain;security,cross_topic,4,208,534,51,"{""ai_ml"": 82, ""blockchain"": 51, ""security"": 105}",2021,2025,5,38.9513
+Zibin Zheng,ai_ml;blockchain;security,cross_topic,5,230,571,46,"{""ai_ml"": 49, ""blockchain"": 167, ""security"": 46}",2021,2025,5,40.2802
+Kim-Kwang Raymond Choo,ai_ml;blockchain;security,cross_topic,6,254,497,43,"{""ai_ml"": 43, ""blockchain"": 93, ""security"": 168}",2021,2025,5,51.1066
+Joel J. P. C. Rodrigues,ai_ml;blockchain;security,cross_topic,7,129,358,38,"{""ai_ml"": 49, ""blockchain"": 38, ""security"": 62}",2021,2025,5,36.0335
+Zehui Xiong,ai_ml;blockchain;security,cross_topic,8,142,524,37,"{""ai_ml"": 57, ""blockchain"": 55, ""security"": 37}",2021,2025,5,27.0992
+Thippa Reddy Gadekallu,ai_ml;blockchain;security,cross_topic,9,103,293,35,"{""ai_ml"": 35, ""blockchain"": 35, ""security"": 46}",2021,2025,5,35.1536
+Zhu Han 0001,ai_ml;blockchain;security,cross_topic,10,190,1153,34,"{""ai_ml"": 112, ""blockchain"": 34, ""security"": 54}",2021,2025,5,16.4788
+Dusit Niyato,genai_llm;iot;security,cross_topic,1,377,1639,85,"{""genai_llm"": 234, ""iot"": 100, ""security"": 85}",2021,2025,5,23.0018
+Zhu Han 0001,genai_llm;iot;security,cross_topic,2,162,1153,54,"{""genai_llm"": 59, ""iot"": 54, ""security"": 54}",2021,2025,5,14.0503
+Xuemin Shen,genai_llm;iot;security,cross_topic,3,120,430,34,"{""genai_llm"": 51, ""iot"": 34, ""security"": 40}",2021,2025,5,27.907
+Mohamed Amine Ferrag,genai_llm;iot;security,cross_topic,4,89,110,33,"{""genai_llm"": 38, ""iot"": 33, ""security"": 49}",2021,2025,5,80.9091
+Mohsen Guizani,genai_llm;iot;security,cross_topic,5,276,861,31,"{""genai_llm"": 31, ""iot"": 160, ""security"": 131}",2021,2025,5,32.0557
+Jiawen Kang 0001,genai_llm;iot;security,cross_topic,6,155,454,28,"{""genai_llm"": 113, ""iot"": 30, ""security"": 28}",2021,2025,5,34.141
+Tony Q. S. Quek,genai_llm;iot;security,cross_topic,7,104,697,28,"{""genai_llm"": 33, ""iot"": 46, ""security"": 28}",2021,2025,5,14.9211
+H. Vincent Poor,genai_llm;iot;security,cross_topic,8,123,1047,24,"{""genai_llm"": 24, ""iot"": 46, ""security"": 58}",2021,2025,5,11.7479
+Chau Yuen,genai_llm;iot;security,cross_topic,9,70,817,23,"{""genai_llm"": 23, ""iot"": 25, ""security"": 25}",2021,2025,5,8.5679
+Zehui Xiong,genai_llm;iot;security,cross_topic,10,154,524,22,"{""genai_llm"": 104, ""iot"": 22, ""security"": 37}",2021,2025,5,29.3893
+Mohsen Guizani,edge_network;iot,cross_topic,1,264,861,115,"{""edge_network"": 115, ""iot"": 160}",2021,2025,5,30.662
+Dusit Niyato,edge_network;iot,cross_topic,2,247,1639,100,"{""edge_network"": 155, ""iot"": 100}",2021,2025,5,15.0702
+Neeraj Kumar 0001,edge_network;iot,cross_topic,3,164,529,77,"{""edge_network"": 77, ""iot"": 95}",2021,2025,5,31.0019
+Shahid Mumtaz,edge_network;iot,cross_topic,4,116,366,58,"{""edge_network"": 68, ""iot"": 58}",2021,2025,5,31.694
+Victor C. M. Leung,edge_network;iot,cross_topic,5,133,535,55,"{""edge_network"": 81, ""iot"": 55}",2021,2025,5,24.8598
+Zhu Han 0001,edge_network;iot,cross_topic,6,183,1153,54,"{""edge_network"": 133, ""iot"": 54}",2021,2025,5,15.8716
+Keping Yu,edge_network;iot,cross_topic,7,109,300,54,"{""edge_network"": 54, ""iot"": 65}",2021,2025,5,36.3333
+H. Vincent Poor,edge_network;iot,cross_topic,8,130,1047,46,"{""edge_network"": 88, ""iot"": 46}",2021,2025,5,12.4164
+Ning Zhang 0007,edge_network;iot,cross_topic,9,108,327,46,"{""edge_network"": 74, ""iot"": 46}",2021,2025,5,33.0275
+Tony Q. S. Quek,edge_network;iot,cross_topic,10,106,697,46,"{""edge_network"": 63, ""iot"": 46}",2021,2025,5,15.208
+Dusit Niyato,blockchain;iot,cross_topic,1,191,1639,100,"{""blockchain"": 100, ""iot"": 100}",2021,2025,5,11.6534
+Neeraj Kumar 0001,blockchain;iot,cross_topic,2,168,529,90,"{""blockchain"": 90, ""iot"": 95}",2021,2025,5,31.758
+Kim-Kwang Raymond Choo,blockchain;iot,cross_topic,3,157,497,80,"{""blockchain"": 93, ""iot"": 80}",2021,2025,5,31.5895
+Ashok Kumar Das,blockchain;iot,cross_topic,4,140,267,80,"{""blockchain"": 80, ""iot"": 87}",2021,2025,5,52.4345
+Mohsen Guizani,blockchain;iot,cross_topic,5,217,861,72,"{""blockchain"": 72, ""iot"": 160}",2021,2025,5,25.2033
+Gautam Srivastava 0001,blockchain;iot,cross_topic,6,132,534,51,"{""blockchain"": 51, ""iot"": 96}",2021,2025,5,24.7191
+Dong-Seong Kim 0002,blockchain;iot,cross_topic,7,85,299,43,"{""blockchain"": 51, ""iot"": 43}",2021,2025,5,28.4281
+Sudeep Tanwar,blockchain;iot,cross_topic,8,152,351,38,"{""blockchain"": 123, ""iot"": 38}",2021,2025,5,43.3048
+Joel J. P. C. Rodrigues,blockchain;iot,cross_topic,9,119,358,38,"{""blockchain"": 38, ""iot"": 86}",2021,2025,5,33.2402
+Saraju P. Mohanty,blockchain;iot,cross_topic,10,74,197,38,"{""blockchain"": 43, ""iot"": 38}",2021,2025,5,37.5635
+Mohsen Guizani,ai_ml;iot;security,cross_topic,1,355,861,131,"{""ai_ml"": 136, ""iot"": 160, ""security"": 131}",2021,2025,5,41.2311
+Dusit Niyato,ai_ml;iot;security,cross_topic,2,360,1639,85,"{""ai_ml"": 202, ""iot"": 100, ""security"": 85}",2021,2025,5,21.9646
+Gautam Srivastava 0001,ai_ml;iot;security,cross_topic,3,234,534,82,"{""ai_ml"": 82, ""iot"": 96, ""security"": 105}",2021,2025,5,43.8202
+Brij B. Gupta,ai_ml;iot;security,cross_topic,4,174,299,75,"{""ai_ml"": 78, ""iot"": 75, ""security"": 76}",2021,2025,5,58.194
+Neeraj Kumar 0001,ai_ml;iot;security,cross_topic,5,206,529,69,"{""ai_ml"": 69, ""iot"": 95, ""security"": 84}",2021,2025,5,38.9414
+Zhu Han 0001,ai_ml;iot;security,cross_topic,6,210,1153,54,"{""ai_ml"": 112, ""iot"": 54, ""security"": 54}",2021,2025,5,18.2134
+Houbing Song,ai_ml;iot;security,cross_topic,7,134,289,52,"{""ai_ml"": 54, ""iot"": 61, ""security"": 52}",2021,2025,5,46.3668
+Joel J. P. C. Rodrigues,ai_ml;iot;security,cross_topic,8,168,358,49,"{""ai_ml"": 49, ""iot"": 86, ""security"": 62}",2021,2025,5,46.9274
+H. Vincent Poor,ai_ml;iot;security,cross_topic,9,165,1047,46,"{""ai_ml"": 71, ""iot"": 46, ""security"": 58}",2021,2025,5,15.7593
+Ali Kashif Bashir,ai_ml;iot;security,cross_topic,10,122,251,45,"{""ai_ml"": 45, ""iot"": 52, ""security"": 49}",2021,2025,5,48.6056
+Liehuang Zhu,blockchain;security,cross_topic,1,225,443,121,"{""blockchain"": 121, ""security"": 143}",2021,2025,5,50.7901
+Kim-Kwang Raymond Choo,blockchain;security,cross_topic,2,232,497,93,"{""blockchain"": 93, ""security"": 168}",2021,2025,5,46.6801
+Dusit Niyato,blockchain;security,cross_topic,3,175,1639,85,"{""blockchain"": 100, ""security"": 85}",2021,2025,5,10.6772
+Neeraj Kumar 0001,blockchain;security,cross_topic,4,162,529,84,"{""blockchain"": 90, ""security"": 84}",2021,2025,5,30.6238
+Ashok Kumar Das,blockchain;security,cross_topic,5,196,267,80,"{""blockchain"": 80, ""security"": 154}",2021,2025,5,73.4082
+Debiao He,blockchain;security,cross_topic,6,165,255,77,"{""blockchain"": 77, ""security"": 125}",2021,2025,5,64.7059
+Mohsen Guizani,blockchain;security,cross_topic,7,183,861,72,"{""blockchain"": 72, ""security"": 131}",2021,2025,5,21.2544
+Xiapu Luo,blockchain;security,cross_topic,8,143,339,70,"{""blockchain"": 88, ""security"": 70}",2021,2025,5,42.1829
+Gautam Srivastava 0001,blockchain;security,cross_topic,9,138,534,51,"{""blockchain"": 51, ""security"": 105}",2021,2025,5,25.8427
+Madhusanka Liyanage,blockchain;security,cross_topic,10,103,189,51,"{""blockchain"": 51, ""security"": 60}",2021,2025,5,54.4974
+Victor C. M. Leung,ai_ml;cloud;iot,cross_topic,1,152,535,45,"{""ai_ml"": 68, ""cloud"": 45, ""iot"": 55}",2021,2025,5,28.4112
+Kim-Kwang Raymond Choo,ai_ml;cloud;iot,cross_topic,2,162,497,43,"{""ai_ml"": 43, ""cloud"": 57, ""iot"": 80}",2021,2025,5,32.5956
+Rajkumar Buyya,ai_ml;cloud;iot,cross_topic,3,215,354,40,"{""ai_ml"": 60, ""cloud"": 168, ""iot"": 40}",2021,2025,5,60.7345
+Mohsen Guizani,ai_ml;cloud;iot,cross_topic,4,295,861,32,"{""ai_ml"": 136, ""cloud"": 32, ""iot"": 160}",2021,2025,5,34.2625
+Dusit Niyato,ai_ml;cloud;iot,cross_topic,5,322,1639,28,"{""ai_ml"": 202, ""cloud"": 28, ""iot"": 100}",2021,2025,5,19.6461
+Shui Yu 0001,ai_ml;cloud;iot,cross_topic,6,103,387,28,"{""ai_ml"": 32, ""cloud"": 28, ""iot"": 50}",2021,2025,5,26.615
+Zhu Han 0001,ai_ml;cloud;iot,cross_topic,7,182,1153,26,"{""ai_ml"": 112, ""cloud"": 26, ""iot"": 54}",2021,2025,5,15.7849
+Geyong Min,ai_ml;cloud;iot,cross_topic,8,94,328,25,"{""ai_ml"": 49, ""cloud"": 25, ""iot"": 28}",2021,2025,5,28.6585
+Brij B. Gupta,ai_ml;cloud;iot,cross_topic,9,144,299,24,"{""ai_ml"": 78, ""cloud"": 24, ""iot"": 75}",2021,2025,5,48.1605
+Neeraj Kumar 0001,ai_ml;cloud;iot,cross_topic,10,173,529,23,"{""ai_ml"": 69, ""cloud"": 23, ""iot"": 95}",2021,2025,5,32.7032
+Mohsen Guizani,ai_ml;edge_network;security,cross_topic,1,340,861,115,"{""ai_ml"": 136, ""edge_network"": 115, ""security"": 131}",2021,2025,5,39.489
+Dusit Niyato,ai_ml;edge_network;security,cross_topic,2,420,1639,85,"{""ai_ml"": 202, ""edge_network"": 155, ""security"": 85}",2021,2025,5,25.6254
+Neeraj Kumar 0001,ai_ml;edge_network;security,cross_topic,3,209,529,69,"{""ai_ml"": 69, ""edge_network"": 77, ""security"": 84}",2021,2025,5,39.5085
+H. Vincent Poor,ai_ml;edge_network;security,cross_topic,4,203,1047,58,"{""ai_ml"": 71, ""edge_network"": 88, ""security"": 58}",2021,2025,5,19.3887
+Zhu Han 0001,ai_ml;edge_network;security,cross_topic,5,284,1153,54,"{""ai_ml"": 112, ""edge_network"": 133, ""security"": 54}",2021,2025,5,24.6314
+Joel J. P. C. Rodrigues,ai_ml;edge_network;security,cross_topic,6,144,358,45,"{""ai_ml"": 49, ""edge_network"": 45, ""security"": 62}",2021,2025,5,40.2235
+Wei Ni 0001,ai_ml;edge_network;security,cross_topic,7,133,406,44,"{""ai_ml"": 57, ""edge_network"": 44, ""security"": 47}",2021,2025,5,32.7586
+Xuemin Shen,ai_ml;edge_network;security,cross_topic,8,129,430,40,"{""ai_ml"": 46, ""edge_network"": 47, ""security"": 40}",2021,2025,5,30.0
+Zehui Xiong,ai_ml;edge_network;security,cross_topic,9,132,524,37,"{""ai_ml"": 57, ""edge_network"": 48, ""security"": 37}",2021,2025,5,25.1908
+Houbing Song,ai_ml;edge_network;security,cross_topic,10,129,289,35,"{""ai_ml"": 54, ""edge_network"": 35, ""security"": 52}",2021,2025,5,44.6367
+Kim-Kwang Raymond Choo,ai_ml;cloud;security,cross_topic,1,229,497,43,"{""ai_ml"": 43, ""cloud"": 57, ""security"": 168}",2021,2025,5,46.0765
+Mohsen Guizani,ai_ml;cloud;security,cross_topic,2,275,861,32,"{""ai_ml"": 136, ""cloud"": 32, ""security"": 131}",2021,2025,5,31.9396
+Victor C. M. Leung,ai_ml;cloud;security,cross_topic,3,136,535,32,"{""ai_ml"": 68, ""cloud"": 45, ""security"": 32}",2021,2025,5,25.4206
+Dusit Niyato,ai_ml;cloud;security,cross_topic,4,306,1639,28,"{""ai_ml"": 202, ""cloud"": 28, ""security"": 85}",2021,2025,5,18.6699
+Shui Yu 0001,ai_ml;cloud;security,cross_topic,5,142,387,28,"{""ai_ml"": 32, ""cloud"": 28, ""security"": 96}",2021,2025,5,36.6925
+Xiaolong Xu 0001,ai_ml;cloud;security,cross_topic,6,78,271,28,"{""ai_ml"": 28, ""cloud"": 28, ""security"": 31}",2021,2025,5,28.7823
+Zhu Han 0001,ai_ml;cloud;security,cross_topic,7,185,1153,26,"{""ai_ml"": 112, ""cloud"": 26, ""security"": 54}",2021,2025,5,16.0451
+Geyong Min,ai_ml;cloud;security,cross_topic,8,90,328,25,"{""ai_ml"": 49, ""cloud"": 25, ""security"": 25}",2021,2025,5,27.439
+Brij B. Gupta,ai_ml;cloud;security,cross_topic,9,148,299,24,"{""ai_ml"": 78, ""cloud"": 24, ""security"": 76}",2021,2025,5,49.4983
+Weizhe Zhang,ai_ml;cloud;security,cross_topic,10,77,206,24,"{""ai_ml"": 28, ""cloud"": 24, ""security"": 35}",2021,2025,5,37.3786
+Mohsen Guizani,iot;security,cross_topic,1,252,861,131,"{""iot"": 160, ""security"": 131}",2021,2025,5,29.2683
+Gautam Srivastava 0001,iot;security,cross_topic,2,173,534,96,"{""iot"": 96, ""security"": 105}",2021,2025,5,32.397
+Ashok Kumar Das,iot;security,cross_topic,3,193,267,87,"{""iot"": 87, ""security"": 154}",2021,2025,5,72.2846
+Dusit Niyato,iot;security,cross_topic,4,166,1639,85,"{""iot"": 100, ""security"": 85}",2021,2025,5,10.1281
+Neeraj Kumar 0001,iot;security,cross_topic,5,152,529,84,"{""iot"": 95, ""security"": 84}",2021,2025,5,28.7335
+Kim-Kwang Raymond Choo,iot;security,cross_topic,6,218,497,80,"{""iot"": 80, ""security"": 168}",2021,2025,5,43.8632
+Brij B. Gupta,iot;security,cross_topic,7,128,299,75,"{""iot"": 75, ""security"": 76}",2021,2025,5,42.8094
+Joel J. P. C. Rodrigues,iot;security,cross_topic,8,128,358,62,"{""iot"": 86, ""security"": 62}",2021,2025,5,35.7542
+Saru Kumari,iot;security,cross_topic,9,120,184,55,"{""iot"": 55, ""security"": 93}",2021,2025,5,65.2174
+Zhu Han 0001,iot;security,cross_topic,10,106,1153,54,"{""iot"": 54, ""security"": 54}",2021,2025,5,9.1934
+Dusit Niyato,ai_ml;edge_network;robotics,cross_topic,1,465,1639,155,"{""ai_ml"": 202, ""edge_network"": 155, ""robotics"": 179}",2021,2025,5,28.371
+Zhu Han 0001,ai_ml;edge_network;robotics,cross_topic,2,349,1153,112,"{""ai_ml"": 112, ""edge_network"": 133, ""robotics"": 151}",2021,2025,5,30.2689
+Mohsen Guizani,ai_ml;edge_network;robotics,cross_topic,3,310,861,96,"{""ai_ml"": 136, ""edge_network"": 115, ""robotics"": 96}",2021,2025,5,36.0046
+Neeraj Kumar 0001,ai_ml;edge_network;robotics,cross_topic,4,172,529,62,"{""ai_ml"": 69, ""edge_network"": 77, ""robotics"": 62}",2021,2025,5,32.5142
+Victor C. M. Leung,ai_ml;edge_network;robotics,cross_topic,5,179,535,61,"{""ai_ml"": 68, ""edge_network"": 81, ""robotics"": 61}",2021,2025,5,33.4579
+Tony Q. S. Quek,ai_ml;edge_network;robotics,cross_topic,6,170,697,46,"{""ai_ml"": 46, ""edge_network"": 63, ""robotics"": 77}",2021,2025,5,24.3902
+Zehui Xiong,ai_ml;edge_network;robotics,cross_topic,7,126,524,46,"{""ai_ml"": 57, ""edge_network"": 48, ""robotics"": 46}",2021,2025,5,24.0458
+Wei Ni 0001,ai_ml;edge_network;robotics,cross_topic,8,137,406,44,"{""ai_ml"": 57, ""edge_network"": 44, ""robotics"": 57}",2021,2025,5,33.7438
+F. Richard Yu,ai_ml;edge_network;robotics,cross_topic,9,137,334,42,"{""ai_ml"": 58, ""edge_network"": 42, ""robotics"": 62}",2021,2025,5,41.018
+Chau Yuen,ai_ml;edge_network;robotics,cross_topic,10,169,817,39,"{""ai_ml"": 76, ""edge_network"": 39, ""robotics"": 74}",2021,2025,5,20.6854
+Mohsen Guizani,edge_network;security,cross_topic,1,229,861,115,"{""edge_network"": 115, ""security"": 131}",2021,2025,5,26.597
+Dusit Niyato,edge_network;security,cross_topic,2,236,1639,85,"{""edge_network"": 155, ""security"": 85}",2021,2025,5,14.399
+Neeraj Kumar 0001,edge_network;security,cross_topic,3,156,529,77,"{""edge_network"": 77, ""security"": 84}",2021,2025,5,29.4896
+Madhusanka Liyanage,edge_network;security,cross_topic,4,99,189,60,"{""edge_network"": 69, ""security"": 60}",2021,2025,5,52.381
+H. Vincent Poor,edge_network;security,cross_topic,5,139,1047,58,"{""edge_network"": 88, ""security"": 58}",2021,2025,5,13.276
+Zhu Han 0001,edge_network;security,cross_topic,6,184,1153,54,"{""edge_network"": 133, ""security"": 54}",2021,2025,5,15.9584
+Joel J. P. C. Rodrigues,edge_network;security,cross_topic,7,101,358,45,"{""edge_network"": 45, ""security"": 62}",2021,2025,5,28.2123
+Wei Ni 0001,edge_network;security,cross_topic,8,84,406,44,"{""edge_network"": 44, ""security"": 47}",2021,2025,5,20.6897
+Xuemin Shen,edge_network;security,cross_topic,9,87,430,40,"{""edge_network"": 47, ""security"": 40}",2021,2025,5,20.2326
+Zehui Xiong,edge_network;security,cross_topic,10,82,524,37,"{""edge_network"": 48, ""security"": 37}",2021,2025,5,15.6489
+Dusit Niyato,genai_llm;robotics;security,cross_topic,1,477,1639,85,"{""genai_llm"": 234, ""robotics"": 179, ""security"": 85}",2021,2025,5,29.1031
+Zhu Han 0001,genai_llm;robotics;security,cross_topic,2,253,1153,54,"{""genai_llm"": 59, ""robotics"": 151, ""security"": 54}",2021,2025,5,21.9428
+Zehui Xiong,genai_llm;robotics;security,cross_topic,3,178,524,37,"{""genai_llm"": 104, ""robotics"": 46, ""security"": 37}",2021,2025,5,33.9695
+Mohsen Guizani,genai_llm;robotics;security,cross_topic,4,250,861,31,"{""genai_llm"": 31, ""robotics"": 96, ""security"": 131}",2021,2025,5,29.036
+Hao Zhang,genai_llm;robotics;security,cross_topic,5,116,745,30,"{""genai_llm"": 55, ""robotics"": 30, ""security"": 33}",2021,2025,5,15.5705
+Jiawen Kang 0001,genai_llm;robotics;security,cross_topic,6,169,454,28,"{""genai_llm"": 113, ""robotics"": 39, ""security"": 28}",2021,2025,5,37.2247
+Tony Q. S. Quek,genai_llm;robotics;security,cross_topic,7,130,697,28,"{""genai_llm"": 33, ""robotics"": 77, ""security"": 28}",2021,2025,5,18.6514
+Yang Liu 0003,genai_llm;robotics;security,cross_topic,8,237,674,27,"{""genai_llm"": 144, ""robotics"": 27, ""security"": 73}",2021,2025,5,35.1632
+Yang Liu,genai_llm;robotics;security,cross_topic,9,165,1297,27,"{""genai_llm"": 92, ""robotics"": 48, ""security"": 27}",2021,2025,5,12.7217
+Hao Wang,genai_llm;robotics;security,cross_topic,10,128,926,27,"{""genai_llm"": 70, ""robotics"": 36, ""security"": 27}",2021,2025,5,13.8229
+Victor C. M. Leung,ai_ml;cloud;robotics,cross_topic,1,165,535,45,"{""ai_ml"": 68, ""cloud"": 45, ""robotics"": 61}",2021,2025,5,30.8411
+Mohsen Guizani,ai_ml;cloud;robotics,cross_topic,2,240,861,32,"{""ai_ml"": 136, ""cloud"": 32, ""robotics"": 96}",2021,2025,5,27.8746
+Dusit Niyato,ai_ml;cloud;robotics,cross_topic,3,374,1639,28,"{""ai_ml"": 202, ""cloud"": 28, ""robotics"": 179}",2021,2025,5,22.8188
+Zhu Han 0001,ai_ml;cloud;robotics,cross_topic,4,263,1153,26,"{""ai_ml"": 112, ""cloud"": 26, ""robotics"": 151}",2021,2025,5,22.8101
+Neeraj Kumar 0001,ai_ml;cloud;robotics,cross_topic,5,145,529,23,"{""ai_ml"": 69, ""cloud"": 23, ""robotics"": 62}",2021,2025,5,27.4102
+Yaonan Wang 0001,ai_ml;cloud;robotics,cross_topic,6,148,551,22,"{""ai_ml"": 41, ""cloud"": 22, ""robotics"": 91}",2021,2025,5,26.8603
+Geyong Min,ai_ml;cloud;robotics,cross_topic,7,87,328,21,"{""ai_ml"": 49, ""cloud"": 25, ""robotics"": 21}",2021,2025,5,26.5244
+Xuemin Shen,ai_ml;cloud;robotics,cross_topic,8,90,430,21,"{""ai_ml"": 46, ""cloud"": 21, ""robotics"": 27}",2021,2025,5,20.9302
+Lei Zhang,ai_ml;cloud;robotics,cross_topic,9,131,872,19,"{""ai_ml"": 75, ""cloud"": 19, ""robotics"": 42}",2021,2025,5,15.0229
+Yang Wang,ai_ml;cloud;robotics,cross_topic,10,104,570,19,"{""ai_ml"": 66, ""cloud"": 19, ""robotics"": 26}",2021,2025,5,18.2456
+Kim-Kwang Raymond Choo,cloud;security,cross_topic,1,206,497,57,"{""cloud"": 57, ""security"": 168}",2021,2025,5,41.4487
+Ximeng Liu,cloud;security,cross_topic,2,155,373,48,"{""cloud"": 48, ""security"": 127}",2021,2025,5,41.555
+Rongxing Lu,cloud;security,cross_topic,3,186,332,42,"{""cloud"": 42, ""security"": 174}",2021,2025,5,56.0241
+Willy Susilo,cloud;security,cross_topic,4,139,305,42,"{""cloud"": 42, ""security"": 120}",2021,2025,5,45.5738
+Robert H. Deng,cloud;security,cross_topic,5,132,240,42,"{""cloud"": 42, ""security"": 108}",2021,2025,5,55.0
+Yinbin Miao,cloud;security,cross_topic,6,86,149,42,"{""cloud"": 42, ""security"": 58}",2021,2025,5,57.7181
+Jianfeng Ma 0001,cloud;security,cross_topic,7,118,307,37,"{""cloud"": 37, ""security"": 94}",2021,2025,5,38.4365
+Omer F. Rana,cloud;security,cross_topic,8,72,176,35,"{""cloud"": 35, ""security"": 43}",2021,2025,5,40.9091
+Mohsen Guizani,cloud;security,cross_topic,9,156,861,32,"{""cloud"": 32, ""security"": 131}",2021,2025,5,18.1185
+Victor C. M. Leung,cloud;security,cross_topic,10,74,535,32,"{""cloud"": 45, ""security"": 32}",2021,2025,5,13.8318
+Dusit Niyato,ai_ml;iot;robotics,cross_topic,1,439,1639,100,"{""ai_ml"": 202, ""iot"": 100, ""robotics"": 179}",2021,2025,5,26.7846
+Mohsen Guizani,ai_ml;iot;robotics,cross_topic,2,343,861,96,"{""ai_ml"": 136, ""iot"": 160, ""robotics"": 96}",2021,2025,5,39.8374
+Neeraj Kumar 0001,ai_ml;iot;robotics,cross_topic,3,205,529,62,"{""ai_ml"": 69, ""iot"": 95, ""robotics"": 62}",2021,2025,5,38.7524
+Victor C. M. Leung,ai_ml;iot;robotics,cross_topic,4,159,535,55,"{""ai_ml"": 68, ""iot"": 55, ""robotics"": 61}",2021,2025,5,29.7196
+Zhu Han 0001,ai_ml;iot;robotics,cross_topic,5,279,1153,54,"{""ai_ml"": 112, ""iot"": 54, ""robotics"": 151}",2021,2025,5,24.1977
+Tony Q. S. Quek,ai_ml;iot;robotics,cross_topic,6,157,697,46,"{""ai_ml"": 46, ""iot"": 46, ""robotics"": 77}",2021,2025,5,22.5251
+Wei Ni 0001,ai_ml;iot;robotics,cross_topic,7,128,406,43,"{""ai_ml"": 57, ""iot"": 43, ""robotics"": 57}",2021,2025,5,31.5271
+F. Richard Yu,ai_ml;iot;robotics,cross_topic,8,138,334,39,"{""ai_ml"": 58, ""iot"": 39, ""robotics"": 62}",2021,2025,5,41.3174
+Dong-Seong Kim 0002,ai_ml;iot;robotics,cross_topic,9,115,299,38,"{""ai_ml"": 45, ""iot"": 43, ""robotics"": 38}",2021,2025,5,38.4615
+Luca Benini,ai_ml;iot;robotics,cross_topic,10,152,686,36,"{""ai_ml"": 71, ""iot"": 36, ""robotics"": 58}",2021,2025,5,22.1574
+Mohsen Guizani,ai_ml;cloud;genai_llm,cross_topic,1,194,861,31,"{""ai_ml"": 136, ""cloud"": 32, ""genai_llm"": 31}",2021,2025,5,22.5319
+Dongmei Zhang 0001,ai_ml;cloud;genai_llm,cross_topic,2,145,376,30,"{""ai_ml"": 30, ""cloud"": 36, ""genai_llm"": 90}",2021,2025,5,38.5638
+Dusit Niyato,ai_ml;cloud;genai_llm,cross_topic,3,430,1639,28,"{""ai_ml"": 202, ""cloud"": 28, ""genai_llm"": 234}",2021,2025,5,26.2355
+Guihai Chen,ai_ml;cloud;genai_llm,cross_topic,4,85,407,28,"{""ai_ml"": 28, ""cloud"": 35, ""genai_llm"": 29}",2021,2025,5,20.8845
+Zhu Han 0001,ai_ml;cloud;genai_llm,cross_topic,5,185,1153,26,"{""ai_ml"": 112, ""cloud"": 26, ""genai_llm"": 59}",2021,2025,5,16.0451
+Minyi Guo,ai_ml;cloud;genai_llm,cross_topic,6,111,327,26,"{""ai_ml"": 26, ""cloud"": 55, ""genai_llm"": 36}",2021,2025,5,33.945
+Torsten Hoefler,ai_ml;cloud;genai_llm,cross_topic,7,83,324,26,"{""ai_ml"": 26, ""cloud"": 26, ""genai_llm"": 31}",2021,2025,5,25.6173
+Dacheng Tao,ai_ml;cloud;genai_llm,cross_topic,8,308,1226,25,"{""ai_ml"": 118, ""cloud"": 25, ""genai_llm"": 179}",2021,2025,5,25.1223
+Song Guo 0001,ai_ml;cloud;genai_llm,cross_topic,9,90,461,24,"{""ai_ml"": 28, ""cloud"": 24, ""genai_llm"": 41}",2021,2025,5,19.5228
+Shuguang Cui,ai_ml;cloud;genai_llm,cross_topic,10,97,433,23,"{""ai_ml"": 32, ""cloud"": 23, ""genai_llm"": 46}",2021,2025,5,22.4018
+Dusit Niyato,edge_network;robotics,cross_topic,1,308,1639,155,"{""edge_network"": 155, ""robotics"": 179}",2021,2025,5,18.7919
+Zhu Han 0001,edge_network;robotics,cross_topic,2,266,1153,133,"{""edge_network"": 133, ""robotics"": 151}",2021,2025,5,23.0703
+Mohsen Guizani,edge_network;robotics,cross_topic,3,200,861,96,"{""edge_network"": 115, ""robotics"": 96}",2021,2025,5,23.2288
+Tony Q. S. Quek,edge_network;robotics,cross_topic,4,135,697,63,"{""edge_network"": 63, ""robotics"": 77}",2021,2025,5,19.3687
+Neeraj Kumar 0001,edge_network;robotics,cross_topic,5,122,529,62,"{""edge_network"": 77, ""robotics"": 62}",2021,2025,5,23.0624
+Victor C. M. Leung,edge_network;robotics,cross_topic,6,132,535,61,"{""edge_network"": 81, ""robotics"": 61}",2021,2025,5,24.6729
+Xianbin Wang 0001,edge_network;robotics,cross_topic,7,101,358,48,"{""edge_network"": 48, ""robotics"": 60}",2021,2025,5,28.2123
+Zehui Xiong,edge_network;robotics,cross_topic,8,85,524,46,"{""edge_network"": 48, ""robotics"": 46}",2021,2025,5,16.2214
+Wei Ni 0001,edge_network;robotics,cross_topic,9,97,406,44,"{""edge_network"": 44, ""robotics"": 57}",2021,2025,5,23.8916
+F. Richard Yu,edge_network;robotics,cross_topic,10,99,334,42,"{""edge_network"": 42, ""robotics"": 62}",2021,2025,5,29.6407
+Dusit Niyato,ai_ml;genai_llm;security,cross_topic,1,481,1639,85,"{""ai_ml"": 202, ""genai_llm"": 234, ""security"": 85}",2021,2025,5,29.3472
+Zhu Han 0001,ai_ml;genai_llm;security,cross_topic,2,216,1153,54,"{""ai_ml"": 112, ""genai_llm"": 59, ""security"": 54}",2021,2025,5,18.7337
+Yang Liu 0003,ai_ml;genai_llm;security,cross_topic,3,256,674,51,"{""ai_ml"": 51, ""genai_llm"": 144, ""security"": 73}",2021,2025,5,37.9822
+Zibin Zheng,ai_ml;genai_llm;security,cross_topic,4,149,571,46,"{""ai_ml"": 49, ""genai_llm"": 61, ""security"": 46}",2021,2025,5,26.0946
+David Lo 0001,ai_ml;genai_llm;security,cross_topic,5,157,469,43,"{""ai_ml"": 43, ""genai_llm"": 81, ""security"": 49}",2021,2025,5,33.4755
+Xuemin Shen,ai_ml;genai_llm;security,cross_topic,6,131,430,40,"{""ai_ml"": 46, ""genai_llm"": 51, ""security"": 40}",2021,2025,5,30.4651
+Zehui Xiong,ai_ml;genai_llm;security,cross_topic,7,182,524,37,"{""ai_ml"": 57, ""genai_llm"": 104, ""security"": 37}",2021,2025,5,34.7328
+Xinpeng Zhang 0001,ai_ml;genai_llm;security,cross_topic,8,121,368,37,"{""ai_ml"": 44, ""genai_llm"": 51, ""security"": 37}",2021,2025,5,32.8804
+Philip S. Yu,ai_ml;genai_llm;security,cross_topic,9,309,1010,35,"{""ai_ml"": 121, ""genai_llm"": 169, ""security"": 35}",2021,2025,5,30.5941
+Bo Li 0026,ai_ml;genai_llm;security,cross_topic,10,151,389,35,"{""ai_ml"": 52, ""genai_llm"": 77, ""security"": 35}",2021,2025,5,38.8175
+Dusit Niyato,ai_ml;genai_llm;iot,cross_topic,1,484,1639,100,"{""ai_ml"": 202, ""genai_llm"": 234, ""iot"": 100}",2021,2025,5,29.5302
+Zhu Han 0001,ai_ml;genai_llm;iot,cross_topic,2,215,1153,54,"{""ai_ml"": 112, ""genai_llm"": 59, ""iot"": 54}",2021,2025,5,18.647
+Xuemin Shen,ai_ml;genai_llm;iot,cross_topic,3,122,430,34,"{""ai_ml"": 46, ""genai_llm"": 51, ""iot"": 34}",2021,2025,5,28.3721
+Tony Q. S. Quek,ai_ml;genai_llm;iot,cross_topic,4,124,697,33,"{""ai_ml"": 46, ""genai_llm"": 33, ""iot"": 46}",2021,2025,5,17.7905
+Mohsen Guizani,ai_ml;genai_llm;iot,cross_topic,5,300,861,31,"{""ai_ml"": 136, ""genai_llm"": 31, ""iot"": 160}",2021,2025,5,34.8432
+Jiawen Kang 0001,ai_ml;genai_llm;iot,cross_topic,6,177,454,30,"{""ai_ml"": 59, ""genai_llm"": 113, ""iot"": 30}",2021,2025,5,38.9868
+Geng Sun 0001,ai_ml;genai_llm;iot,cross_topic,7,88,219,30,"{""ai_ml"": 30, ""genai_llm"": 38, ""iot"": 36}",2021,2025,5,40.1826
+Abbas Jamalipour,ai_ml;genai_llm;iot,cross_topic,8,87,224,29,"{""ai_ml"": 38, ""genai_llm"": 29, ""iot"": 36}",2021,2025,5,38.8393
+H. Vincent Poor,ai_ml;genai_llm;iot,cross_topic,9,135,1047,24,"{""ai_ml"": 71, ""genai_llm"": 24, ""iot"": 46}",2021,2025,5,12.894
+Jiacheng Wang 0001,ai_ml;genai_llm;iot,cross_topic,10,97,197,24,"{""ai_ml"": 34, ""genai_llm"": 61, ""iot"": 24}",2021,2025,5,49.2386
+Mohsen Guizani,ai_ml;robotics;security,cross_topic,1,329,861,96,"{""ai_ml"": 136, ""robotics"": 96, ""security"": 131}",2021,2025,5,38.2114
+Dusit Niyato,ai_ml;robotics;security,cross_topic,2,425,1639,85,"{""ai_ml"": 202, ""robotics"": 179, ""security"": 85}",2021,2025,5,25.9304
+Neeraj Kumar 0001,ai_ml;robotics;security,cross_topic,3,191,529,62,"{""ai_ml"": 69, ""robotics"": 62, ""security"": 84}",2021,2025,5,36.1059
+Zhu Han 0001,ai_ml;robotics;security,cross_topic,4,288,1153,54,"{""ai_ml"": 112, ""robotics"": 151, ""security"": 54}",2021,2025,5,24.9783
+Wei Ni 0001,ai_ml;robotics;security,cross_topic,5,145,406,47,"{""ai_ml"": 57, ""robotics"": 57, ""security"": 47}",2021,2025,5,35.7143
+Zehui Xiong,ai_ml;robotics;security,cross_topic,6,126,524,37,"{""ai_ml"": 57, ""robotics"": 46, ""security"": 37}",2021,2025,5,24.0458
+Sudeep Tanwar,ai_ml;robotics;security,cross_topic,7,99,351,33,"{""ai_ml"": 40, ""robotics"": 36, ""security"": 33}",2021,2025,5,28.2051
+Ning Zhang 0007,ai_ml;robotics;security,cross_topic,8,100,327,33,"{""ai_ml"": 33, ""robotics"": 41, ""security"": 33}",2021,2025,5,30.581
+Victor C. M. Leung,ai_ml;robotics;security,cross_topic,9,149,535,32,"{""ai_ml"": 68, ""robotics"": 61, ""security"": 32}",2021,2025,5,27.8505
+H. Vincent Poor,ai_ml;robotics;security,cross_topic,10,150,1047,32,"{""ai_ml"": 71, ""robotics"": 32, ""security"": 58}",2021,2025,5,14.3266
+Dusit Niyato,ai_ml;genai_llm;robotics,cross_topic,1,542,1639,179,"{""ai_ml"": 202, ""genai_llm"": 234, ""robotics"": 179}",2021,2025,5,33.0689
+Zhu Han 0001,ai_ml;genai_llm;robotics,cross_topic,2,291,1153,59,"{""ai_ml"": 112, ""genai_llm"": 59, ""robotics"": 151}",2021,2025,5,25.2385
+Wei Wang,ai_ml;genai_llm;robotics,cross_topic,3,202,1142,56,"{""ai_ml"": 82, ""genai_llm"": 71, ""robotics"": 56}",2021,2025,5,17.6883
+Yang Liu,ai_ml;genai_llm;robotics,cross_topic,4,263,1297,48,"{""ai_ml"": 125, ""genai_llm"": 92, ""robotics"": 48}",2021,2025,5,20.2776
+Zehui Xiong,ai_ml;genai_llm;robotics,cross_topic,5,182,524,46,"{""ai_ml"": 57, ""genai_llm"": 104, ""robotics"": 46}",2021,2025,5,34.7328
+Yu Zhang,ai_ml;genai_llm;robotics,cross_topic,6,171,969,45,"{""ai_ml"": 78, ""genai_llm"": 45, ""robotics"": 55}",2021,2025,5,17.6471
+Junchi Yan,ai_ml;genai_llm;robotics,cross_topic,7,141,554,43,"{""ai_ml"": 59, ""genai_llm"": 49, ""robotics"": 43}",2021,2025,5,25.4513
+Jiawen Kang 0001,ai_ml;genai_llm;robotics,cross_topic,8,182,454,39,"{""ai_ml"": 59, ""genai_llm"": 113, ""robotics"": 39}",2021,2025,5,40.0881
+Sergey Levine,ai_ml;genai_llm;robotics,cross_topic,9,264,554,38,"{""ai_ml"": 159, ""genai_llm"": 38, ""robotics"": 100}",2021,2025,5,47.6534
+Wei Li,ai_ml;genai_llm;robotics,cross_topic,10,165,860,38,"{""ai_ml"": 85, ""genai_llm"": 45, ""robotics"": 38}",2021,2025,5,19.186
+Emilio Ferrara,genai_llm;social_media,cross_topic,1,72,159,30,"{""genai_llm"": 30, ""social_media"": 45}",2021,2025,5,45.283
+Munmun De Choudhury,genai_llm;social_media,cross_topic,2,49,133,22,"{""genai_llm"": 28, ""social_media"": 22}",2021,2025,5,36.8421
+Huan Liu 0001,genai_llm;social_media,cross_topic,3,97,337,21,"{""genai_llm"": 76, ""social_media"": 21}",2021,2025,5,28.7834
+Jiebo Luo 0001,genai_llm;social_media,cross_topic,4,78,424,21,"{""genai_llm"": 62, ""social_media"": 21}",2021,2025,5,18.3962
+Shangbin Feng,genai_llm;social_media,cross_topic,5,55,97,20,"{""genai_llm"": 37, ""social_media"": 20}",2021,2025,5,56.701
+Jing Li 0049,genai_llm;social_media,cross_topic,6,42,114,20,"{""genai_llm"": 22, ""social_media"": 20}",2021,2025,5,36.8421
+Kristina Lerman,genai_llm;social_media,cross_topic,7,43,153,19,"{""genai_llm"": 24, ""social_media"": 19}",2021,2025,5,28.1046
+Ponnurangam Kumaraguru,genai_llm;social_media,cross_topic,8,40,172,19,"{""genai_llm"": 19, ""social_media"": 21}",2021,2025,5,23.2558
+Guihai Chen,genai_llm;social_media,cross_topic,9,47,407,18,"{""genai_llm"": 29, ""social_media"": 18}",2021,2025,5,11.5479
+Minnan Luo,genai_llm;social_media,cross_topic,10,37,136,18,"{""genai_llm"": 18, ""social_media"": 21}",2021,2025,5,27.2059
+Saravan Rajmohan,cloud;genai_llm,cross_topic,1,108,193,48,"{""cloud"": 48, ""genai_llm"": 74}",2022,2025,4,55.9585
+Jian Yang 0003,cloud;genai_llm,cross_topic,2,90,683,45,"{""cloud"": 45, ""genai_llm"": 50}",2021,2025,5,13.1772
+Qingwei Lin,cloud;genai_llm,cross_topic,3,99,211,44,"{""cloud"": 44, ""genai_llm"": 60}",2021,2025,5,46.9194
+Dongmei Zhang 0001,cloud;genai_llm,cross_topic,4,120,376,36,"{""cloud"": 36, ""genai_llm"": 90}",2021,2025,5,31.9149
+Minyi Guo,cloud;genai_llm,cross_topic,5,89,327,36,"{""cloud"": 55, ""genai_llm"": 36}",2021,2025,5,27.2171
+Fan Wu 0006,cloud;genai_llm,cross_topic,6,63,238,33,"{""cloud"": 33, ""genai_llm"": 34}",2021,2025,5,26.4706
+Mohsen Guizani,cloud;genai_llm,cross_topic,7,63,861,31,"{""cloud"": 32, ""genai_llm"": 31}",2021,2025,5,7.3171
+Chetan Bansal,cloud;genai_llm,cross_topic,8,57,99,29,"{""cloud"": 40, ""genai_llm"": 29}",2021,2025,5,57.5758
+Guihai Chen,cloud;genai_llm,cross_topic,9,61,407,29,"{""cloud"": 35, ""genai_llm"": 29}",2022,2025,4,14.9877
+Dusit Niyato,cloud;genai_llm,cross_topic,10,259,1639,28,"{""cloud"": 28, ""genai_llm"": 234}",2021,2025,5,15.8023
+Alfredo Cuzzocrea,ai_ml;big_data,cross_topic,1,80,235,39,"{""ai_ml"": 39, ""big_data"": 49}",2021,2025,5,34.0426
+Bin Cui 0001,ai_ml;big_data,cross_topic,2,55,379,21,"{""ai_ml"": 35, ""big_data"": 21}",2021,2025,5,14.5119
+Albert Bifet,ai_ml;big_data,cross_topic,3,62,134,20,"{""ai_ml"": 20, ""big_data"": 46}",2021,2025,5,46.2687
+Carson K. Leung,ai_ml;big_data,cross_topic,4,45,154,20,"{""ai_ml"": 20, ""big_data"": 30}",2021,2025,5,29.2208
+Gautam Srivastava 0001,ai_ml;big_data,cross_topic,5,98,534,18,"{""ai_ml"": 82, ""big_data"": 18}",2021,2025,5,18.3521
+Jerry Chun-Wei Lin,ai_ml;big_data,cross_topic,6,83,384,18,"{""ai_ml"": 67, ""big_data"": 18}",2021,2025,5,21.6146
+Ashok Kumar Das,ai_ml;big_data,cross_topic,7,36,267,17,"{""ai_ml"": 19, ""big_data"": 17}",2021,2025,5,13.4831
+Witold Pedrycz,ai_ml;big_data,cross_topic,8,116,787,15,"{""ai_ml"": 102, ""big_data"": 15}",2021,2025,5,14.7395
+Neeraj Kumar 0001,ai_ml;big_data,cross_topic,9,84,529,15,"{""ai_ml"": 69, ""big_data"": 15}",2021,2025,5,15.879
+Yan Li,ai_ml;big_data,cross_topic,10,78,635,15,"{""ai_ml"": 63, ""big_data"": 15}",2021,2025,5,12.2835
+Dusit Niyato,ai_ml;edge_network,cross_topic,1,343,1639,155,"{""ai_ml"": 202, ""edge_network"": 155}",2021,2025,5,20.9274
+Mohsen Guizani,ai_ml;edge_network,cross_topic,2,238,861,115,"{""ai_ml"": 136, ""edge_network"": 115}",2021,2025,5,27.6423
+Zhu Han 0001,ai_ml;edge_network,cross_topic,3,236,1153,112,"{""ai_ml"": 112, ""edge_network"": 133}",2021,2025,5,20.4683
+H. Vincent Poor,ai_ml;edge_network,cross_topic,4,153,1047,71,"{""ai_ml"": 71, ""edge_network"": 88}",2021,2025,5,14.6132
+Neeraj Kumar 0001,ai_ml;edge_network,cross_topic,5,134,529,69,"{""ai_ml"": 69, ""edge_network"": 77}",2021,2025,5,25.3308
+Victor C. M. Leung,ai_ml;edge_network,cross_topic,6,134,535,68,"{""ai_ml"": 68, ""edge_network"": 81}",2021,2025,5,25.0467
+Rajkumar Buyya,ai_ml;edge_network,cross_topic,7,116,354,60,"{""ai_ml"": 60, ""edge_network"": 66}",2021,2025,5,32.7684
+Jun Zhao 0007,ai_ml;edge_network,cross_topic,8,99,235,56,"{""ai_ml"": 59, ""edge_network"": 56}",2021,2025,5,42.1277
+Octavia A. Dobre,ai_ml;edge_network,cross_topic,9,108,405,52,"{""ai_ml"": 52, ""edge_network"": 64}",2021,2025,5,26.6667
+Choong Seon Hong,ai_ml;edge_network,cross_topic,10,103,327,50,"{""ai_ml"": 50, ""edge_network"": 63}",2021,2025,5,31.4985
+Mohsen Guizani,ai_ml;iot,cross_topic,1,274,861,136,"{""ai_ml"": 136, ""iot"": 160}",2021,2025,5,31.8235
+Dusit Niyato,ai_ml;iot,cross_topic,2,296,1639,100,"{""ai_ml"": 202, ""iot"": 100}",2021,2025,5,18.0598
+Gautam Srivastava 0001,ai_ml;iot,cross_topic,3,164,534,82,"{""ai_ml"": 82, ""iot"": 96}",2021,2025,5,30.7116
+Brij B. Gupta,ai_ml;iot,cross_topic,4,133,299,75,"{""ai_ml"": 78, ""iot"": 75}",2021,2025,5,44.4816
+Neeraj Kumar 0001,ai_ml;iot,cross_topic,5,155,529,69,"{""ai_ml"": 69, ""iot"": 95}",2021,2025,5,29.3006
+Gwanggil Jeon,ai_ml;iot,cross_topic,6,105,277,56,"{""ai_ml"": 56, ""iot"": 57}",2021,2025,5,37.9061
+Victor C. M. Leung,ai_ml;iot,cross_topic,7,112,535,55,"{""ai_ml"": 68, ""iot"": 55}",2021,2025,5,20.9346
+Giancarlo Fortino,ai_ml;iot,cross_topic,8,101,254,55,"{""ai_ml"": 55, ""iot"": 57}",2021,2025,5,39.7638
+Zhu Han 0001,ai_ml;iot,cross_topic,9,161,1153,54,"{""ai_ml"": 112, ""iot"": 54}",2021,2025,5,13.9636
+Houbing Song,ai_ml;iot,cross_topic,10,104,289,54,"{""ai_ml"": 54, ""iot"": 61}",2021,2025,5,35.9862
+Rajkumar Buyya,ai_ml;cloud,cross_topic,1,189,354,60,"{""ai_ml"": 60, ""cloud"": 168}",2021,2025,5,53.3898
+Keqin Li 0001,ai_ml;cloud,cross_topic,2,117,447,53,"{""ai_ml"": 53, ""cloud"": 68}",2021,2025,5,26.1745
+Victor C. M. Leung,ai_ml;cloud,cross_topic,3,110,535,45,"{""ai_ml"": 68, ""cloud"": 45}",2021,2025,5,20.5607
+Kim-Kwang Raymond Choo,ai_ml;cloud,cross_topic,4,99,497,43,"{""ai_ml"": 43, ""cloud"": 57}",2021,2025,5,19.9195
+Jonathan Li 0001,ai_ml;cloud,cross_topic,5,103,209,36,"{""ai_ml"": 36, ""cloud"": 77}",2021,2025,5,49.2823
+Mohsen Guizani,ai_ml;cloud,cross_topic,6,163,861,32,"{""ai_ml"": 136, ""cloud"": 32}",2021,2025,5,18.9315
+Dongmei Zhang 0001,ai_ml;cloud,cross_topic,7,62,376,30,"{""ai_ml"": 30, ""cloud"": 36}",2021,2025,5,16.4894
+Dusit Niyato,ai_ml;cloud,cross_topic,8,229,1639,28,"{""ai_ml"": 202, ""cloud"": 28}",2021,2025,5,13.9719
+Guihai Chen,ai_ml;cloud,cross_topic,9,60,407,28,"{""ai_ml"": 28, ""cloud"": 35}",2021,2025,5,14.742
+Shui Yu 0001,ai_ml;cloud,cross_topic,10,59,387,28,"{""ai_ml"": 32, ""cloud"": 28}",2021,2025,5,15.2455
+Dusit Niyato,ai_ml;blockchain,cross_topic,1,297,1639,100,"{""ai_ml"": 202, ""blockchain"": 100}",2021,2025,5,18.1208
+Mohsen Guizani,ai_ml;blockchain,cross_topic,2,204,861,72,"{""ai_ml"": 136, ""blockchain"": 72}",2021,2025,5,23.6934
+Neeraj Kumar 0001,ai_ml;blockchain,cross_topic,3,155,529,69,"{""ai_ml"": 69, ""blockchain"": 90}",2021,2025,5,29.3006
+Zehui Xiong,ai_ml;blockchain,cross_topic,4,110,524,55,"{""ai_ml"": 57, ""blockchain"": 55}",2021,2025,5,20.9924
+Jiawen Kang 0001,ai_ml;blockchain,cross_topic,5,110,454,53,"{""ai_ml"": 59, ""blockchain"": 53}",2021,2025,5,24.2291
+Gautam Srivastava 0001,ai_ml;blockchain,cross_topic,6,130,534,51,"{""ai_ml"": 82, ""blockchain"": 51}",2021,2025,5,24.3446
+Zibin Zheng,ai_ml;blockchain,cross_topic,7,208,571,49,"{""ai_ml"": 49, ""blockchain"": 167}",2021,2025,5,36.4273
+Dong-Seong Kim 0002,ai_ml;blockchain,cross_topic,8,93,299,45,"{""ai_ml"": 45, ""blockchain"": 51}",2021,2025,5,31.1037
+Kim-Kwang Raymond Choo,ai_ml;blockchain,cross_topic,9,134,497,43,"{""ai_ml"": 43, ""blockchain"": 93}",2021,2025,5,26.9618
+Sudeep Tanwar,ai_ml;blockchain,cross_topic,10,154,351,40,"{""ai_ml"": 40, ""blockchain"": 123}",2021,2025,5,43.8746
+Mohsen Guizani,ai_ml;security,cross_topic,1,254,861,131,"{""ai_ml"": 136, ""security"": 131}",2021,2025,5,29.5006
+Dusit Niyato,ai_ml;security,cross_topic,2,283,1639,85,"{""ai_ml"": 202, ""security"": 85}",2021,2025,5,17.2666
+Gautam Srivastava 0001,ai_ml;security,cross_topic,3,176,534,82,"{""ai_ml"": 82, ""security"": 105}",2021,2025,5,32.9588
+Brij B. Gupta,ai_ml;security,cross_topic,4,139,299,76,"{""ai_ml"": 78, ""security"": 76}",2021,2025,5,46.4883
+Neeraj Kumar 0001,ai_ml;security,cross_topic,5,147,529,69,"{""ai_ml"": 69, ""security"": 84}",2021,2025,5,27.7883
+Fabio Martinelli,ai_ml;security,cross_topic,6,100,149,61,"{""ai_ml"": 62, ""security"": 61}",2021,2025,5,67.1141
+H. Vincent Poor,ai_ml;security,cross_topic,7,128,1047,58,"{""ai_ml"": 71, ""security"": 58}",2021,2025,5,12.2254
+Danda B. Rawat,ai_ml;security,cross_topic,8,105,272,58,"{""ai_ml"": 58, ""security"": 61}",2021,2025,5,38.6029
+Zhu Han 0001,ai_ml;security,cross_topic,9,163,1153,54,"{""ai_ml"": 112, ""security"": 54}",2021,2025,5,14.137
+Houbing Song,ai_ml;security,cross_topic,10,100,289,52,"{""ai_ml"": 54, ""security"": 52}",2021,2025,5,34.6021
+Guangtao Zhai,ai_ml;database,cross_topic,1,61,691,28,"{""ai_ml"": 28, ""database"": 33}",2021,2025,5,8.8278
+Xiongkuo Min,ai_ml;database,cross_topic,2,49,413,21,"{""ai_ml"": 21, ""database"": 28}",2021,2025,5,11.8644
+Guoliang Li 0001,ai_ml;database,cross_topic,3,73,199,19,"{""ai_ml"": 19, ""database"": 65}",2021,2025,5,36.6834
+Hongzhi Wang 0001,ai_ml;database,cross_topic,4,37,217,18,"{""ai_ml"": 22, ""database"": 18}",2021,2025,5,17.0507
+Bin Cui 0001,ai_ml;database,cross_topic,5,50,379,15,"{""ai_ml"": 35, ""database"": 15}",2021,2025,5,13.1926
+Zicheng Zhang,ai_ml;database,cross_topic,6,33,321,14,"{""ai_ml"": 19, ""database"": 14}",2022,2025,4,10.2804
+Wei Sun 0029,ai_ml;database,cross_topic,7,31,214,14,"{""ai_ml"": 17, ""database"": 14}",2021,2025,5,14.486
+Xiaofang Zhou 0001,ai_ml;database,cross_topic,8,29,224,14,"{""ai_ml"": 15, ""database"": 14}",2021,2025,5,12.9464
+Guoren Wang,ai_ml;database,cross_topic,9,44,357,13,"{""ai_ml"": 31, ""database"": 13}",2021,2025,5,12.3249
+Yutaka Watanobe,ai_ml;database,cross_topic,10,33,117,12,"{""ai_ml"": 12, ""database"": 21}",2021,2025,5,28.2051
+Grigori Sidorov,ai_ml;social_media,cross_topic,1,59,205,33,"{""ai_ml"": 36, ""social_media"": 33}",2021,2025,5,28.7805
+Alexander F. Gelbukh,ai_ml;social_media,cross_topic,2,37,173,21,"{""ai_ml"": 21, ""social_media"": 21}",2021,2025,5,21.3873
+Huan Liu 0001,ai_ml;social_media,cross_topic,3,41,337,20,"{""ai_ml"": 20, ""social_media"": 21}",2021,2025,5,12.1662
+Mauro Conti,ai_ml;social_media,cross_topic,4,52,504,18,"{""ai_ml"": 34, ""social_media"": 18}",2021,2025,5,10.3175
+Guihai Chen,ai_ml;social_media,cross_topic,5,44,407,18,"{""ai_ml"": 28, ""social_media"": 18}",2021,2025,5,10.8108
+Stefan Feuerriegel,ai_ml;social_media,cross_topic,6,35,192,17,"{""ai_ml"": 17, ""social_media"": 18}",2021,2025,5,18.2292
+Andreas Kanavos,ai_ml;social_media,cross_topic,7,47,85,16,"{""ai_ml"": 34, ""social_media"": 16}",2021,2025,5,55.2941
+David Camacho,ai_ml;social_media,cross_topic,8,37,133,16,"{""ai_ml"": 21, ""social_media"": 16}",2021,2025,5,27.8195
+Pan Hui 0001,ai_ml;social_media,cross_topic,9,32,341,16,"{""ai_ml"": 16, ""social_media"": 16}",2021,2025,5,9.3842
+Jia Wu 0001,ai_ml;social_media,cross_topic,10,86,300,15,"{""ai_ml"": 73, ""social_media"": 15}",2021,2025,5,28.6667
+Dusit Niyato,ai_ml;genai_llm,cross_topic,1,406,1639,202,"{""ai_ml"": 202, ""genai_llm"": 234}",2021,2025,5,24.7712
+Philip S. Yu,ai_ml;genai_llm,cross_topic,2,284,1010,121,"{""ai_ml"": 121, ""genai_llm"": 169}",2021,2025,5,28.1188
+Dacheng Tao,ai_ml;genai_llm,cross_topic,3,285,1226,118,"{""ai_ml"": 118, ""genai_llm"": 179}",2021,2025,5,23.2463
+Yang Liu,ai_ml;genai_llm,cross_topic,4,215,1297,92,"{""ai_ml"": 125, ""genai_llm"": 92}",2021,2025,5,16.5767
+Hui Xiong 0001,ai_ml;genai_llm,cross_topic,5,150,524,74,"{""ai_ml"": 74, ""genai_llm"": 79}",2021,2025,5,28.626
+Yong Li 0008,ai_ml;genai_llm,cross_topic,6,217,604,72,"{""ai_ml"": 72, ""genai_llm"": 149}",2021,2025,5,35.9272
+Weinan Zhang 0001,ai_ml;genai_llm,cross_topic,7,158,445,71,"{""ai_ml"": 71, ""genai_llm"": 95}",2021,2025,5,35.5056
+Wei Wang,ai_ml;genai_llm,cross_topic,8,151,1142,71,"{""ai_ml"": 82, ""genai_llm"": 71}",2021,2025,5,13.2224
+Shirui Pan,ai_ml;genai_llm,cross_topic,9,146,496,71,"{""ai_ml"": 76, ""genai_llm"": 71}",2021,2025,5,29.4355
+Hao Wang,ai_ml;genai_llm,cross_topic,10,146,926,70,"{""ai_ml"": 77, ""genai_llm"": 70}",2021,2025,5,15.7667
+Dusit Niyato,ai_ml;robotics,cross_topic,1,347,1639,179,"{""ai_ml"": 202, ""robotics"": 179}",2021,2025,5,21.1714
+Zhu Han 0001,ai_ml;robotics,cross_topic,2,241,1153,112,"{""ai_ml"": 112, ""robotics"": 151}",2021,2025,5,20.902
+Sergey Levine,ai_ml;robotics,cross_topic,3,237,554,100,"{""ai_ml"": 159, ""robotics"": 100}",2021,2025,5,42.7798
+Mohsen Guizani,ai_ml;robotics,cross_topic,4,216,861,96,"{""ai_ml"": 136, ""robotics"": 96}",2021,2025,5,25.0871
+Jan Peters 0001,ai_ml;robotics,cross_topic,5,165,331,87,"{""ai_ml"": 87, ""robotics"": 87}",2021,2025,5,49.8489
+Chau Yuen,ai_ml;robotics,cross_topic,6,136,817,74,"{""ai_ml"": 76, ""robotics"": 74}",2021,2025,5,16.6463
+Chelsea Finn,ai_ml;robotics,cross_topic,7,147,346,67,"{""ai_ml"": 67, ""robotics"": 98}",2021,2025,5,42.4855
+Shuai Li 0002,ai_ml;robotics,cross_topic,8,121,211,62,"{""ai_ml"": 62, ""robotics"": 74}",2021,2025,5,57.346
+Neeraj Kumar 0001,ai_ml;robotics,cross_topic,9,122,529,62,"{""ai_ml"": 69, ""robotics"": 62}",2021,2025,5,23.0624
+Victor C. M. Leung,ai_ml;robotics,cross_topic,10,123,535,61,"{""ai_ml"": 68, ""robotics"": 61}",2021,2025,5,22.9907
+Dusit Niyato,ai_ml;ar_vr,cross_topic,1,337,1639,147,"{""ai_ml"": 202, ""ar_vr"": 147}",2021,2025,5,20.5613
+Jiawen Kang 0001,ai_ml;ar_vr,cross_topic,2,136,454,59,"{""ai_ml"": 59, ""ar_vr"": 87}",2021,2025,5,29.9559
+Zehui Xiong,ai_ml;ar_vr,cross_topic,3,124,524,57,"{""ai_ml"": 57, ""ar_vr"": 73}",2021,2025,5,23.6641
+Jun Zhao 0007,ai_ml;ar_vr,cross_topic,4,88,235,52,"{""ai_ml"": 59, ""ar_vr"": 52}",2021,2025,5,37.4468
+Mohsen Guizani,ai_ml;ar_vr,cross_topic,5,173,861,41,"{""ai_ml"": 136, ""ar_vr"": 41}",2021,2025,5,20.0929
+Hongyang Du 0001,ai_ml;ar_vr,cross_topic,6,73,329,35,"{""ai_ml"": 39, ""ar_vr"": 35}",2021,2025,5,22.1884
+Zhu Han 0001,ai_ml;ar_vr,cross_topic,7,139,1153,32,"{""ai_ml"": 112, ""ar_vr"": 32}",2021,2025,5,12.0555
+Dong In Kim 0001,ai_ml;ar_vr,cross_topic,8,66,281,29,"{""ai_ml"": 38, ""ar_vr"": 29}",2021,2025,5,23.4875
+Nassir Navab,ai_ml;ar_vr,cross_topic,9,56,677,27,"{""ai_ml"": 29, ""ar_vr"": 27}",2021,2025,5,8.2718
+Chunyan Miao,ai_ml;ar_vr,cross_topic,10,50,295,24,"{""ai_ml"": 24, ""ar_vr"": 26}",2021,2025,5,16.9492

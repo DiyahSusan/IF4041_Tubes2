@@ -1,0 +1,19 @@
+teknologi,nama_tampil,total_paper,paper_2021,paper_2025,cagr,yoy_2025,share_2021,share_2025,share_change,share_change_yoy,momentum
+genai_llm,Generative AI dan LLM,112879,3142,54283,103.8752,49.6967,0.6892,9.1373,8.4482,2.8618,Rising
+quantum,Komputasi kuantum,4845,612,1305,20.8411,6.7921,0.1342,0.2197,0.0854,0.0082,Rising
+ar_vr,AR dan VR,19344,2687,4347,12.7796,-7.016,0.5894,0.7317,0.1424,-0.0773,Cooling down
+robotics,Robotika dan sistem otonom,90899,14063,21985,11.8181,2.8442,3.0845,3.7007,0.6161,0.0012,Rising
+security,Keamanan siber dan privasi,80694,13250,19015,9.4511,3.9014,2.9062,3.2007,0.2945,0.0336,Rising
+devops,DevOps dan container,6418,1050,1467,8.7202,1.3822,0.2303,0.2469,0.0166,-0.0035,Cooling down
+ecommerce,E-commerce,8454,1502,1906,6.1361,1.545,0.3294,0.3208,-0.0086,-0.004,Declining
+ai_ml,AI dan machine learning,238453,41353,50622,5.186,-4.1304,9.0702,8.5211,-0.5492,-0.6171,Declining
+database,Database,9305,1753,2062,4.1422,8.4122,0.3845,0.3471,-0.0374,0.0179,Recovering
+edge_network,Edge computing dan jaringan,28223,5185,5860,3.1068,-3.0924,1.1373,0.9864,-0.1509,-0.0601,Declining
+blockchain,Blockchain,26014,4712,5093,1.9629,-11.7178,1.0335,0.8573,-0.1762,-0.1411,Declining
+cloud,Cloud computing,37018,6867,7386,1.8382,-8.1458,1.5062,1.2433,-0.2629,-0.1483,Declining
+web,Pengembangan web,3156,618,652,1.3479,1.875,0.1356,0.1097,-0.0258,-0.001,Declining
+enterprise_systems,ERP dan CRM,3380,678,701,0.8375,0.0,0.1487,0.118,-0.0307,-0.0033,Declining
+iot,Internet of Things,50549,10569,9175,-3.4743,-9.4989,2.3182,1.5444,-0.7738,-0.2101,Declining
+social_media,Media sosial,17606,3740,2963,-5.6558,-14.611,0.8203,0.4988,-0.3216,-0.1018,Declining
+mobile,Pengembangan aplikasi mobile,9217,2116,1603,-6.7058,-9.8932,0.4641,0.2698,-0.1943,-0.038,Declining
+big_data,Big data dan analitik data,13974,3709,1958,-14.7609,-24.6053,0.8135,0.3296,-0.4839,-0.1199,Declining
