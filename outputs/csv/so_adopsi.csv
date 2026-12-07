@@ -53,9 +53,9 @@ web,2024,so_persen_ingin_belum_pakai,1.5168,stackoverflow
 mobile,2024,so_persen_dipakai,23.2928,stackoverflow
 mobile,2024,so_persen_ingin,27.0017,stackoverflow
 mobile,2024,so_persen_ingin_belum_pakai,10.2268,stackoverflow
-genai_llm,2025,so_persen_dipakai,43.2858,stackoverflow
-genai_llm,2025,so_persen_ingin,26.8648,stackoverflow
-genai_llm,2025,so_persen_ingin_belum_pakai,0.3267,stackoverflow
+genai_llm,2025,so_persen_dipakai,52.3231,stackoverflow
+genai_llm,2025,so_persen_ingin,37.9941,stackoverflow
+genai_llm,2025,so_persen_ingin_belum_pakai,0.0,stackoverflow
 cloud,2025,so_persen_dipakai,63.8668,stackoverflow
 cloud,2025,so_persen_ingin,44.6804,stackoverflow
 cloud,2025,so_persen_ingin_belum_pakai,2.3908,stackoverflow
@@ -74,3 +74,6 @@ web,2025,so_persen_ingin_belum_pakai,1.1994,stackoverflow
 mobile,2025,so_persen_dipakai,18.1184,stackoverflow
 mobile,2025,so_persen_ingin,18.8078,stackoverflow
 mobile,2025,so_persen_ingin_belum_pakai,8.2085,stackoverflow
+genai_llm,2023,so_persen_pakai_ai,44.1676,stackoverflow
+genai_llm,2024,so_persen_pakai_ai,63.2574,stackoverflow
+genai_llm,2025,so_persen_pakai_ai,80.7602,stackoverflow

@@ -15,6 +15,13 @@
         "2025": ["AIModels"]
     },
 
+    "ai_select": {
+        "_alasan": "Pertanyaan 'apakah kamu memakai alat AI dalam proses pengembangan' ada di 2023, 2024, dan 2025 dengan makna sama, sehingga bisa dipakai untuk tren adopsi AI. Mengukur pemakaian alat AI (pengguna), bukan membangun produk AI.",
+        "kolom": "AISelect",
+        "awalan_ya": "Yes",
+        "kategori": "genai_llm"
+    },
+
     "item_alias": {
         "2025": {
             "ChatGPT": "openAI GPT (chatbot models)"
@@ -25,6 +32,13 @@
         "_alasan": "Item yang sama ditulis beda huruf antartahun. Disamakan ke ejaan 2023 supaya rules bisa dibandingkan antartahun.",
         "ASP.NET Core": "ASP.NET CORE",
         "COBOL": "Cobol"
+    },
+
+    "kategori_item_tambahan": {
+        "_alasan": "Survei 2025 mengganti daftar produk AI (ChatGPT, Copilot) dengan daftar model LLM di kolom AIModels. Semua model itu generatif, jadi seluruhnya dihitung sebagai item kategori genai_llm untuk 2025. Angka 2025 tetap tidak sebanding dengan 2023-2024 karena pertanyaannya berbeda; tren AI memakai AISelect.",
+        "2025": {
+            "genai_llm": ["Alibaba Cloud Qwen models", "Amazon Titan models", "Anthropic: Claude Sonnet", "Cohere: Command A", "DeepSeek (R- Reasoning models)", "DeepSeek (V- General purpose models)", "Gemini (Flash general purpose models)", "Gemini (Pro Reasoning models)", "Meta Llama (all models)", "Microsoft Phi-4 models", "Mistral AI models", "Perplexity Sonar models", "Reka (Flash 3 or other Reka models)", "X Grok models", "openAI GPT (chatbot models)", "openAI Image generating models", "openAI Reasoning models"]
+        }
     },
 
     "excluded_items": {

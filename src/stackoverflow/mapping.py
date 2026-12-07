@@ -54,3 +54,22 @@ def item_to_categories(category_items: dict[str, set[str]]) -> dict[str, list[st
         for item in items:
             out.setdefault(item, []).append(cat)
     return out
+
+
+def add_extra_items(
+    category_items: dict[str, set[str]],
+    so_cfg: dict,
+    year: int,
+    available_items: set[str],
+) -> dict[str, set[str]]:
+    """Tambahkan item khusus tahun tertentu ke kategori (``kategori_item_tambahan`` di config).
+
+    Dipakai untuk 2025, ketika daftar produk AI diganti daftar model LLM: semua model
+    dihitung sebagai ``genai_llm``. Hanya item yang benar-benar ada di data yang ditambahkan.
+    Mengembalikan salinan baru; ``category_items`` asli tidak diubah.
+    """
+    extra = so_cfg.get("kategori_item_tambahan", {}).get(str(year), {})
+    out = {cat: set(items) for cat, items in category_items.items()}
+    for cat, items in extra.items():
+        out.setdefault(cat, set()).update(set(items) & available_items)
+    return out

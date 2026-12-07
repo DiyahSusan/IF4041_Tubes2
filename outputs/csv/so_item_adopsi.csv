@@ -499,14 +499,14 @@ tahun,item,kategori,persen_dipakai,persen_ingin,persen_ingin_belum_pakai,persen_
 2025,ASP.NET,,11.6632,4.7537,0.8248,33.6864
 2025,ASP.NET CORE,web,16.5724,11.8903,1.5939,62.1303
 2025,Ada,,0.9922,1.1077,0.6933,41.7671
-2025,Alibaba Cloud Qwen models,,2.5622,1.9684,0.5738,54.4323
+2025,Alibaba Cloud Qwen models,genai_llm,2.5622,1.9684,0.5738,54.4323
 2025,Amazon Redshift,,1.8569,1.9286,1.3508,31.1159
-2025,Amazon Titan models,,0.8208,0.8726,0.518,43.2039
+2025,Amazon Titan models,genai_llm,0.8208,0.8726,0.518,43.2039
 2025,Amazon Web Services (AWS),cloud,36.7469,24.1513,4.9131,52.3531
 2025,Angular,web,15.361,9.8143,2.853,45.3178
 2025,AngularJS,,5.8216,2.335,1.1476,20.397
 2025,Ansible,devops,8.9576,7.1207,2.8451,47.7313
-2025,Anthropic: Claude Sonnet,,23.7408,18.1822,2.0521,67.9423
+2025,Anthropic: Claude Sonnet,genai_llm,23.7408,18.1822,2.0521,67.9423
 2025,Assembly,,5.6742,5.2239,2.5861,46.4888
 2025,Astro,,3.3432,4.1919,2.1318,61.621
 2025,Axum,,2.1238,2.6817,1.052,76.7355
@@ -525,15 +525,15 @@ tahun,item,kategori,persen_dipakai,persen_ingin,persen_ingin_belum_pakai,persen_
 2025,Cloudflare,cloud,15.7515,12.241,3.1718,57.5765
 2025,Cobol,,0.7531,0.8208,0.6296,25.3968
 2025,Cockroachdb,,0.785,1.9366,1.6497,36.5482
-2025,Cohere: Command A,,0.3746,0.3945,0.251,38.2979
+2025,Cohere: Command A,genai_llm,0.3746,0.3945,0.251,38.2979
 2025,Composer,,9.1369,5.0685,0.514,49.8474
 2025,Cosmos DB,,4.0923,3.2077,1.6736,37.4878
 2025,Dart,mobile,6.0607,5.0406,2.1079,48.3892
 2025,Databricks SQL,big_data,2.6737,2.5183,1.4504,39.9404
 2025,Datadog,,7.7423,5.0247,1.574,44.5703
 2025,Datomic,,0.3905,0.6814,0.518,41.8367
-2025,DeepSeek (R- Reasoning models),,11.5835,8.2045,2.3111,50.8772
-2025,DeepSeek (V- General purpose models),,6.9214,5.3275,1.8529,50.2015
+2025,DeepSeek (R- Reasoning models),genai_llm,11.5835,8.2045,2.3111,50.8772
+2025,DeepSeek (V- General purpose models),genai_llm,6.9214,5.3275,1.8529,50.2015
 2025,Delphi,,2.4625,1.5142,0.3427,47.5728
 2025,Deno,,3.0204,4.8016,3.2675,50.7916
 2025,Digital Ocean,cloud,8.8779,5.7977,1.6457,46.7684
@@ -554,8 +554,8 @@ tahun,item,kategori,persen_dipakai,persen_ingin,persen_ingin_belum_pakai,persen_
 2025,Flask,web,10.2566,5.5387,1.4863,39.5105
 2025,Fortran,,0.9205,0.7053,0.4622,26.4069
 2025,GDScript,,2.857,2.7933,1.1436,57.7406
-2025,Gemini (Flash general purpose models),,18.1702,11.9581,1.7971,55.9211
-2025,Gemini (Pro Reasoning models),,13.4045,11.711,2.8969,65.7551
+2025,Gemini (Flash general purpose models),genai_llm,18.1702,11.9581,1.7971,55.9211
+2025,Gemini (Pro Reasoning models),genai_llm,13.4045,11.711,2.8969,65.7551
 2025,Gleam,,0.9763,2.9088,2.1756,75.102
 2025,Go,,17.1462,23.8405,14.0819,56.9138
 2025,Google Cloud,cloud,19.4533,12.8148,3.8333,46.1696
@@ -580,13 +580,13 @@ tahun,item,kategori,persen_dipakai,persen_ingin,persen_ingin_belum_pakai,persen_
 2025,Make,,18.0427,9.2644,0.9085,46.3118
 2025,MariaDB,database,18.2898,9.8581,1.5341,45.512
 2025,Maven (build tool),,13.5599,6.4672,0.526,43.8143
-2025,Meta Llama (all models),,9.2525,6.2958,1.8967,47.5452
+2025,Meta Llama (all models),genai_llm,9.2525,6.2958,1.8967,47.5452
 2025,MicroPython,,1.6696,1.9764,1.2313,44.6301
 2025,Microsoft Access,,3.0403,0.7412,0.1992,17.8244
 2025,Microsoft Azure,cloud,21.7405,13.4245,2.5661,49.945
-2025,Microsoft Phi-4 models,,2.5741,1.9206,0.8288,42.4149
+2025,Microsoft Phi-4 models,genai_llm,2.5741,1.9206,0.8288,42.4149
 2025,Microsoft SQL Server,database,26.036,12.6474,0.8248,45.4086
-2025,Mistral AI models,,5.3395,3.917,1.3668,47.7612
+2025,Mistral AI models,genai_llm,5.3395,3.917,1.3668,47.7612
 2025,Mojo,,0.3148,1.5102,1.3428,53.1646
 2025,MongoDB,database,20.4455,14.1776,4.7577,46.0729
 2025,MySQL,database,33.3758,15.8671,1.4464,43.2068
@@ -604,7 +604,7 @@ tahun,item,kategori,persen_dipakai,persen_ingin,persen_ingin_belum_pakai,persen_
 2025,PHP,web,18.8237,8.5472,1.1715,39.1829
 2025,Pacman,,6.0368,4.0564,0.3427,61.5182
 2025,Perl,,3.395,1.6536,0.6136,30.6338
-2025,Perplexity Sonar models,,3.6181,2.9407,0.9922,53.8546
+2025,Perplexity Sonar models,genai_llm,3.6181,2.9407,0.9922,53.8546
 2025,Phoenix,,1.9326,2.9487,1.3946,80.4124
 2025,Pip,,31.5787,14.4764,0.6415,43.8107
 2025,Pocketbase,,0.7013,1.048,0.6973,50.0
@@ -619,7 +619,7 @@ tahun,item,kategori,persen_dipakai,persen_ingin,persen_ingin_belum_pakai,persen_
 2025,Railway,,1.1277,0.9085,0.3945,45.583
 2025,React,web,36.3923,23.709,4.7378,52.1296
 2025,Redis,database,25.8448,20.7523,6.4552,55.3191
-2025,Reka (Flash 3 or other Reka models),,0.1355,0.3068,0.2351,52.9412
+2025,Reka (Flash 3 or other Reka models),genai_llm,0.1355,0.3068,0.2351,52.9412
 2025,Ruby,,6.762,4.7019,1.6696,44.8438
 2025,Ruby on Rails,,4.8135,4.0126,1.5142,51.904
 2025,Rust,,14.3091,28.5026,18.1662,72.2361
@@ -643,13 +643,13 @@ tahun,item,kategori,persen_dipakai,persen_ingin,persen_ingin_belum_pakai,persen_
 2025,Vue.js,web,14.2612,11.8744,4.5585,51.2992
 2025,Webpack,,16.2655,4.7019,0.6894,24.6693
 2025,WordPress,,9.6111,3.4866,0.7531,28.4411
-2025,X Grok models,,5.4551,4.3114,1.4704,52.0818
+2025,X Grok models,genai_llm,5.4551,4.3114,1.4704,52.0818
 2025,Yandex Cloud,,0.3905,0.4064,0.2112,50.0
 2025,Yarn,,18.497,7.2641,0.9165,34.3171
 2025,Zig,,1.8529,7.2681,6.0328,66.6667
 2025,jQuery,,18.7161,6.252,0.5579,30.4237
 2025,npm,,47.4657,22.0075,0.6495,44.9966
 2025,openAI GPT (chatbot models),genai_llm,43.2858,26.8648,0.3267,61.309
-2025,openAI Image generating models,,13.7711,9.5872,1.3229,60.0116
-2025,openAI Reasoning models,,18.0148,13.3408,1.833,63.8797
+2025,openAI Image generating models,genai_llm,13.7711,9.5872,1.3229,60.0116
+2025,openAI Reasoning models,genai_llm,18.0148,13.3408,1.833,63.8797
 2025,pnpm,,11.3683,7.6626,1.5301,53.9432

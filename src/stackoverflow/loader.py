@@ -66,3 +66,14 @@ def load_year(root: Path, so_cfg: dict, year: int) -> tuple[pd.DataFrame, dict]:
     plan["n_raw"] = n_raw
     plan["n_professional"] = len(df)
     return df, plan
+
+
+def load_ai_select(root: Path, so_cfg: dict, year: int) -> pd.Series:
+    """Jawaban ``AISelect`` developer profesional untuk satu tahun (NaN = tidak menjawab).
+
+    2023 dan 2024 memakai pilihan "Yes"; 2025 memecah "Yes" menurut frekuensi
+    ("Yes, I use AI tools daily/weekly/monthly or infrequently").
+    """
+    col = so_cfg["ai_select"]["kolom"]
+    df = pd.read_csv(raw_path(root, so_cfg, year), usecols=["MainBranch", col], dtype=str)
+    return df.loc[df["MainBranch"] == so_cfg["main_branch"], col].reset_index(drop=True)
