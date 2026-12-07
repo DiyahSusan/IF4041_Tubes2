@@ -1,0 +1,19 @@
+{
+  "tahun_acuan": 2025,
+  "so_tahun": [2023, 2024, 2025],
+  "so_mining": {
+    "dipakai": {"min_support": 0.10, "min_confidence": 0.50},
+    "ingin": {"min_support": 0.05, "min_confidence": 0.40}
+  },
+  "oecd": {"negara_prioritas": ["IDN"], "min_negara": 5, "kelas_ukuran": null},
+  "alternatif": ["A_program_adopsi", "B_jaringan_pakar", "baseline"],
+  "kriteria": {
+    "potensi_revenue": 0.20,
+    "pendapatan_berulang": 0.20,
+    "modal_awal": 0.10,
+    "kecepatan_peluncuran": 0.10,
+    "kekuatan_bukti_data": 0.15,
+    "risiko_eksekusi": 0.10,
+    "manfaat_terukur_klien": 0.15
+  }
+}
