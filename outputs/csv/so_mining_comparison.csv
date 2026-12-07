@@ -1,0 +1,7 @@
+tahun,jenis,n_transaksi,n_item,min_support,min_confidence,frequent_itemsets,association_rules,fpgrowth_detik,apriori_detik,rasio_apriori_vs_fp,rules_identik
+2023,dipakai,67060,190,0.25,0.7,45,23,0.3313,0.1165,0.35,True
+2023,ingin,64000,190,0.12,0.7,151,56,0.7125,0.2698,0.38,True
+2024,dipakai,46345,198,0.25,0.7,47,20,0.1764,0.0945,0.54,True
+2024,ingin,44443,198,0.12,0.7,161,48,0.5535,0.252,0.46,True
+2025,dipakai,25093,122,0.25,0.7,90,98,0.1094,0.0459,0.42,True
+2025,ingin,22253,122,0.12,0.7,161,66,0.2908,0.0396,0.14,True
