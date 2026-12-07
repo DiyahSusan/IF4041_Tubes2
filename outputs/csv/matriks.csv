@@ -1,0 +1,19 @@
+teknologi,tahun_acuan,dblp_jumlah_paper,dblp_pertumbuhan,so_persen_dipakai,so_persen_ingin,so_persen_ingin_belum_pakai,oecd_persen_perusahaan,oecd_persen_enterprise,riset_cagr,riset_pct,adopsi_pct,kuadran,catatan
+ai_ml,2025,50622.0,-4.13,15.7,17.46,6.25,20.3,,5.19,0.61,0.33,calon_berikutnya,so_persen_dipakai tahun 2024; so_persen_ingin tahun 2024; so_persen_ingin_belum_pakai tahun 2024; tanpa oecd_persen_enterprise
+genai_llm,2025,54283.0,49.7,43.29,26.86,0.33,20.3,,103.88,1.0,0.44,calon_berikutnya,tanpa oecd_persen_enterprise
+cloud,2025,7386.0,-8.15,63.87,44.68,2.39,54.56,84.06,1.84,0.39,0.8,matang_atau_hype,
+devops,2025,1467.0,1.38,62.44,47.45,3.74,,,8.72,0.72,0.67,berkelanjutan,tanpa oecd_persen_perusahaan; tanpa oecd_persen_enterprise
+big_data,2025,1958.0,-24.61,10.04,8.06,3.63,37.66,76.14,-14.76,0.06,0.47,matang_atau_hype,
+database,2025,2062.0,8.41,81.9,62.45,0.36,,,4.14,0.56,0.89,berkelanjutan,tanpa oecd_persen_perusahaan; tanpa oecd_persen_enterprise
+security,2025,19015.0,3.9,,,,25.57,61.4,9.45,0.78,0.45,calon_berikutnya,tanpa so_persen_dipakai; tanpa so_persen_ingin; tanpa so_persen_ingin_belum_pakai; oecd_persen_perusahaan tahun 2014; oecd_persen_enterprise tahun 2014
+blockchain,2025,5093.0,-11.72,1.09,1.53,0.97,,,1.96,0.44,0.11,abaikan,so_persen_dipakai tahun 2024; so_persen_ingin tahun 2024; so_persen_ingin_belum_pakai tahun 2024; tanpa oecd_persen_perusahaan; tanpa oecd_persen_enterprise
+iot,2025,9175.0,-9.5,,,,25.86,47.48,-3.47,0.22,0.55,matang_atau_hype,tanpa so_persen_dipakai; tanpa so_persen_ingin; tanpa so_persen_ingin_belum_pakai; oecd_persen_perusahaan tahun 2021; oecd_persen_enterprise tahun 2021
+edge_network,2025,5860.0,-3.09,,,,,,3.11,0.5,,tidak_lengkap,tanpa so_persen_dipakai; tanpa so_persen_ingin; tanpa so_persen_ingin_belum_pakai; tanpa oecd_persen_perusahaan; tanpa oecd_persen_enterprise
+web,2025,652.0,1.88,84.93,63.36,1.2,79.31,95.16,1.35,0.33,1.0,matang_atau_hype,
+mobile,2025,1603.0,-9.89,18.12,18.81,8.21,,,-6.71,0.11,0.44,abaikan,tanpa oecd_persen_perusahaan; tanpa oecd_persen_enterprise
+ar_vr,2025,4347.0,-7.02,,,,,,12.78,0.89,,tidak_lengkap,tanpa so_persen_dipakai; tanpa so_persen_ingin; tanpa so_persen_ingin_belum_pakai; tanpa oecd_persen_perusahaan; tanpa oecd_persen_enterprise
+quantum,2025,1305.0,6.79,,,,,,20.84,0.94,,tidak_lengkap,tanpa so_persen_dipakai; tanpa so_persen_ingin; tanpa so_persen_ingin_belum_pakai; tanpa oecd_persen_perusahaan; tanpa oecd_persen_enterprise
+robotics,2025,21985.0,2.84,,,,1.55,,11.82,0.83,0.09,calon_berikutnya,tanpa so_persen_dipakai; tanpa so_persen_ingin; tanpa so_persen_ingin_belum_pakai; tanpa oecd_persen_enterprise
+enterprise_systems,2025,701.0,0.0,,,,35.28,62.74,0.84,0.28,0.64,matang_atau_hype,tanpa so_persen_dipakai; tanpa so_persen_ingin; tanpa so_persen_ingin_belum_pakai
+ecommerce,2025,1906.0,1.54,,,,7.51,20.07,6.14,0.67,0.18,calon_berikutnya,tanpa so_persen_dipakai; tanpa so_persen_ingin; tanpa so_persen_ingin_belum_pakai
+social_media,2025,2963.0,-14.61,,,,66.62,,-5.66,0.17,0.91,matang_atau_hype,tanpa so_persen_dipakai; tanpa so_persen_ingin; tanpa so_persen_ingin_belum_pakai; tanpa oecd_persen_enterprise

@@ -1,0 +1,22 @@
+alternatif,kriteria,bobot,skor,skor_terbobot,alasan,sumber
+A_program_adopsi,potensi_revenue,0.2,5,1.0,"Permintaan tinggi pada teknologi kuadran calon_berikutnya (AI/GenAI, Security) dan berkelanjutan (DevOps, Database) dengan potensi paket proyek + pendampingan bernilai besar",matriks.csv; oecd_adopsi.csv; laporan_pasar
+A_program_adopsi,pendapatan_berulang,0.2,4,0.8,"Model paket pendampingan multi-tahap (asesmen, roadmap, pelatihan berkelanjutan) menciptakan kontrak retainer jangka menengah dibandingkan proyek sekali jalan",keputusan_fase0.md; so_adopsi.csv
+A_program_adopsi,modal_awal,0.1,3,0.30000000000000004,Membutuhkan investasi penyusunan modul kurikulum pelatihan dan kerangka asesmen internal sebelum peluncuran komersial,keputusan_fase0.md
+A_program_adopsi,kecepatan_peluncuran,0.1,4,0.4,Dapat memanfaatkan kapabilitas konsultan internal yang sudah ada dan bundel teknologi populer dari rules Stack Overflow untuk kelas perdana,so_rules; matriks.csv
+A_program_adopsi,kekuatan_bukti_data,0.15,5,0.75,Didukung langsung oleh celah adopsi enterprise OECD vs pertumbuhan riset DBLP (kuadran calon_berikutnya) serta kombinasi skill yang diinginkan developer,matriks.csv; dblp_tren.csv; so_adopsi.csv; oecd_adopsi.csv
+A_program_adopsi,risiko_eksekusi,0.1,3,0.30000000000000004,"Kendali penuh di tim internal, namun terdapat risiko klien berhenti setelah tahap asesmen awal tanpa lanjut ke pendampingan",keputusan_fase0.md; matriks.csv
+A_program_adopsi,manfaat_terukur_klien,0.15,5,0.75,"Memberikan roadmap adopsi yang jelas, peningkatan kompetensi tim internal klien, dan target adopsi teknologi yang terukur",keputusan_fase0.md; oecd_adopsi.csv
+B_jaringan_pakar,potensi_revenue,0.2,3,0.6000000000000001,"Pasar lebih spesifik pada konsultasi tingkat lanjut untuk teknologi matang (Cloud, Web, Enterprise Systems), volume transaksi per klien lebih terbatas",matriks.csv; dblp_rules.csv
+B_jaringan_pakar,pendapatan_berulang,0.2,4,0.8,Skema langganan akses mentor atau biaya penugasan pakar berulang per siklus riset/proyek klien,keputusan_fase0.md; pakar.csv
+B_jaringan_pakar,modal_awal,0.1,4,0.4,Tidak perlu membangun kurikulum dari nol; biaya awal terbatas pada kurasi dan mekanisme undangan/opt-in author DBLP,keputusan_fase0.md; pakar.csv
+B_jaringan_pakar,kecepatan_peluncuran,0.1,3,0.30000000000000004,"Memerlukan waktu negosiasi, proses kurasi, dan persetujuan opt-in dari akademisi/peneliti DBLP sebelum layanan siap dijual",pakar.csv; keputusan_fase0.md
+B_jaringan_pakar,kekuatan_bukti_data,0.15,4,0.6,"Kandidat pakar teridentifikasi objektif dari author DBLP paling aktif dan rules kolaborasi lintas topik, namun minat pasar klien belum tervalidasi langsung",dblp_tren.csv; dblp_rules.csv; pakar.csv
+B_jaringan_pakar,risiko_eksekusi,0.1,2,0.2,"Ketergantungan tinggi pada pihak eksternal; risiko ketersediaan waktu, komitmen, dan kesesuaian komunikasi peneliti dengan kebutuhan praktis bisnis",keputusan_fase0.md; pakar.csv
+B_jaringan_pakar,manfaat_terukur_klien,0.15,3,0.44999999999999996,"Membantu pemecahan masalah teknis mendalam, tetapi dampak adopsi organisasi jangka panjang bergantung pada kesiapan tim klien sendiri",keputusan_fase0.md
+baseline,potensi_revenue,0.2,3,0.6000000000000001,Pendapatan proyek pengembangan sistem sekali jalan tetap ada tetapi sulit tumbuh eksponensial tanpa lini layanan baru,keputusan_fase0.md; laporan_pasar
+baseline,pendapatan_berulang,0.2,1,0.2,Sangat bergantung pada proyek putus (one-off) sehingga arus kas berulang rendah dan harus terus mencari proyek baru,keputusan_fase0.md
+baseline,modal_awal,0.1,5,0.5,Tidak memerlukan investasi tambahan karena seluruh proses dan infrastruktur sudah berjalan saat ini,keputusan_fase0.md
+baseline,kecepatan_peluncuran,0.1,5,0.5,Sudah beroperasi aktif sehingga tidak membutuhkan waktu persiapan peluncuran,keputusan_fase0.md
+baseline,kekuatan_bukti_data,0.15,3,0.44999999999999996,"Berjalan berdasarkan praktik historis perusahaan, belum memanfaatkan peluang tren riset baru maupun celah adopsi teknologi terkini",matriks.csv
+baseline,risiko_eksekusi,0.1,4,0.4,"Alur kerja sudah teruji dan dipahami tim internal, risiko operasional rendah namun berisiko tertinggal dari tren pasar",keputusan_fase0.md; oecd_adopsi.csv
+baseline,manfaat_terukur_klien,0.15,3,0.44999999999999996,"Klien mendapatkan sistem jadi, tetapi tidak dibekali kapabilitas internal maupun strategi adopsi teknologi berkelanjutan",keputusan_fase0.md
