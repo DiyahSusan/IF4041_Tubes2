@@ -1,0 +1,46 @@
+{
+    "years": [2023, 2024, 2025],
+    "raw_dir": "data/raw/stackoverflow",
+    "raw_filename": "survey_results_public.csv",
+    "processed_dir": "data/processed/stackoverflow",
+    "main_branch": "I am a developer by profession",
+
+    "mining_column_prefixes": ["Language", "Database", "Platform", "Webframe", "MiscTech", "ToolsTech"],
+    "suffix_used": "HaveWorkedWith",
+    "suffix_wanted": "WantToWorkWith",
+
+    "adoption_extra_columns": {
+        "2023": ["AISearch", "AIDev"],
+        "2024": ["AISearchDev"],
+        "2025": ["AIModels"]
+    },
+
+    "item_alias": {
+        "2025": {
+            "ChatGPT": "openAI GPT (chatbot models)"
+        }
+    },
+
+    "canonical_names": {
+        "_alasan": "Item yang sama ditulis beda huruf antartahun. Disamakan ke ejaan 2023 supaya rules bisa dibandingkan antartahun.",
+        "ASP.NET Core": "ASP.NET CORE",
+        "COBOL": "Cobol"
+    },
+
+    "excluded_items": {
+        "_alasan": "Package manager, build tool, compiler, dan framework unit test hampir selalu ikut bahasa pemrogramannya (Pip ikut Python, npm ikut JavaScript). Item ini menghasilkan rules yang trivial dan bukan teknologi yang dijual sebagai layanan konsultan. Hanya dibuang dari mining, tidak dari perhitungan adopsi.",
+        "package_manager": ["npm", "Pip", "Homebrew", "Yarn", "pnpm", "APT", "Chocolatey", "NuGet", "Composer", "Pacman", "Cargo", "Poetry", "Nix"],
+        "build_tool": ["Maven (build tool)", "Gradle", "Make", "MSBuild", "CMake", "Ninja", "Webpack", "Vite", "Visual Studio Solution", "Ant", "Meson", "QMake", "SCons", "build2"],
+        "compiler": ["GNU GCC", "LLVM's Clang", "MSVC"],
+        "unit_test": ["Google Test", "Catch2", "doctest", "cppunit", "Boost.Test", "tunit", "lest", "snitch", "CUTE", "ELFspy", "liblittletest", "bandit"]
+    },
+
+    "ekosistem": {
+        "_alasan": "Lapis kedua untuk menemukan bundel teknologi niche (stack .NET, Spring, data Python, dll.) yang tidak terlihat di rules baseline karena support baseline tinggi. Hanya rules satu item ke satu item agar mudah dibaca.",
+        "min_support": 0.03,
+        "min_confidence": 0.50,
+        "min_lift": 2.0
+    },
+
+    "rules_change_lift_threshold": 0.5
+}

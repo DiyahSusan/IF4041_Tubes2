@@ -4,18 +4,33 @@
         "end_year": 2025,
         "min_author_papers": 2,
         "min_support": 0.01,
-        "min_confidence": 0.30
+        "min_confidence": 0.3
     },
     "stackoverflow": {
-        "years": [2023, 2024, 2025],
+        "years": [
+            2023,
+            2024,
+            2025
+        ],
         "used": {
-            "min_support": 0.10,
-            "min_confidence": 0.50
+            "min_support": 0.25,
+            "min_confidence": 0.7
         },
         "wanted": {
-            "min_support": 0.05,
-            "min_confidence": 0.40
-        }
+            "min_support": 0.12,
+            "min_confidence": 0.7
+        },
+        "initial_values": {
+            "used": {
+                "min_support": 0.1,
+                "min_confidence": 0.5
+            },
+            "wanted": {
+                "min_support": 0.05,
+                "min_confidence": 0.4
+            }
+        },
+        "catatan": "Nilai final hasil penyetelan di notebooks/02_stackoverflow/03_pattern_mining.ipynb (target 20-100 rules di setiap tahun), dikunci untuk 2023-2025. Dipakai juga oleh verifikasi Apriori Orang 3."
     },
     "association_rules": {
         "lift_threshold": 1.0,

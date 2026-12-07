@@ -1,0 +1,94 @@
+{
+    "tahun": [
+        2023,
+        2024,
+        2025
+    ],
+    "threshold_final": {
+        "dipakai": {
+            "min_support": 0.25,
+            "min_confidence": 0.7
+        },
+        "ingin": {
+            "min_support": 0.12,
+            "min_confidence": 0.7
+        }
+    },
+    "threshold_awal_fase0": {
+        "dipakai": {
+            "min_support": 0.1,
+            "min_confidence": 0.5
+        },
+        "ingin": {
+            "min_support": 0.05,
+            "min_confidence": 0.4
+        }
+    },
+    "target_jumlah_rules": [
+        20,
+        100
+    ],
+    "lift": "> 1",
+    "ekosistem": {
+        "min_support": 0.03,
+        "min_confidence": 0.5,
+        "min_lift": 2.0
+    },
+    "item_dibuang": [
+        "APT",
+        "Ant",
+        "Boost.Test",
+        "CMake",
+        "CUTE",
+        "Cargo",
+        "Catch2",
+        "Chocolatey",
+        "Composer",
+        "ELFspy",
+        "GNU GCC",
+        "Google Test",
+        "Gradle",
+        "Homebrew",
+        "LLVM's Clang",
+        "MSBuild",
+        "MSVC",
+        "Make",
+        "Maven (build tool)",
+        "Meson",
+        "Ninja",
+        "Nix",
+        "NuGet",
+        "Pacman",
+        "Pip",
+        "Poetry",
+        "QMake",
+        "SCons",
+        "Visual Studio Solution",
+        "Vite",
+        "Webpack",
+        "Yarn",
+        "bandit",
+        "build2",
+        "cppunit",
+        "doctest",
+        "lest",
+        "liblittletest",
+        "npm",
+        "pnpm",
+        "snitch",
+        "tunit"
+    ],
+    "jumlah_rules": {
+        "dipakai": {
+            "2023": 23,
+            "2024": 20,
+            "2025": 98
+        },
+        "ingin": {
+            "2023": 56,
+            "2024": 48,
+            "2025": 66
+        }
+    },
+    "algoritma": "FP-Growth (mlxtend), rules dari count frequent itemset"
+}

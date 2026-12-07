@@ -1,0 +1,70 @@
+tahun,jenis,ekosistem_id,n_item,item_inti,semua_item,kategori_terlibat,pasangan_terkuat,lift_terkuat
+2023,dipakai,1,12,C#;.NET (5+);Microsoft Azure,.NET (5+);.NET Framework (1.0 - 4.8);ASP.NET;ASP.NET CORE;Blazor;C#;Cosmos DB;Microsoft Azure;Microsoft SQL Server;PowerShell;Unity 3D;Visual Basic (.Net),cloud;database;web,Blazor + ASP.NET CORE,5.3656
+2023,dipakai,2,10,Python;NumPy;Pandas,Django;FastAPI;Flask;NumPy;Opencv;Pandas;Python;Scikit-Learn;TensorFlow;Torch/PyTorch,ai_ml;big_data;web,Torch/PyTorch + TensorFlow,8.6188
+2023,dipakai,3,10,Node.js;Next.js;React,Electron;Express;MongoDB;NestJS;Next.js;Node.js;React;React Native;TypeScript;Vercel,cloud;database;mobile;web,Next.js + Vercel,4.8612
+2023,dipakai,4,6,Java;Spring Boot;Spring Framework,H2;Java;Kotlin;Oracle;Spring Boot;Spring Framework,database;mobile;web,Spring Framework + Spring Boot,6.4735
+2023,dipakai,5,6,Laravel;PHP;MariaDB,Laravel;MariaDB;MySQL;PHP;WordPress;jQuery,database;web,Laravel + PHP,4.8224
+2023,dipakai,6,5,Cloud Firestore;Firebase;Google Cloud,BigQuery;Cloud Firestore;Firebase;Firebase Realtime Database;Google Cloud,big_data;cloud,Firebase Realtime Database + Firebase,6.1668
+2023,dipakai,7,4,C++;Assembly;C,Assembly;C;C++;Qt,,C + Assembly,4.8925
+2023,dipakai,8,3,Kubernetes;Apache Kafka;Terraform,Apache Kafka;Kubernetes;Terraform,big_data;devops,Kubernetes + Apache Kafka,2.8169
+2023,dipakai,9,2,Ruby;Ruby on Rails,Ruby;Ruby on Rails,,Ruby + Ruby on Rails,12.7994
+2023,dipakai,10,2,Dart;Flutter,Dart;Flutter,mobile,Dart + Flutter,11.4493
+2023,dipakai,11,2,Angular;AngularJS,Angular;AngularJS,web,Angular + AngularJS,3.6122
+2023,dipakai,12,2,Amazon Web Services (AWS);Dynamodb,Amazon Web Services (AWS);Dynamodb,cloud;database,Amazon Web Services (AWS) + Dynamodb,2.2083
+2023,ingin,1,12,C#;.NET (5+);Microsoft SQL Server,.NET (5+);.NET Framework (1.0 - 4.8);.NET MAUI;ASP.NET;ASP.NET CORE;Blazor;C#;Cosmos DB;Microsoft Azure;Microsoft SQL Server;PowerShell;Unity 3D,cloud;database;web,ASP.NET + ASP.NET CORE,5.7598
+2023,ingin,2,11,Node.js;Next.js;Express,Deno;Electron;Express;MongoDB;NestJS;Netlify;Next.js;Node.js;React;React Native;Vercel,cloud;database;mobile;web,Next.js + Vercel,3.9582
+2023,ingin,3,10,Python;NumPy;Scikit-Learn,Django;FastAPI;Flask;NumPy;Opencv;Pandas;Python;Scikit-Learn;TensorFlow;Torch/PyTorch,ai_ml;big_data;web,Torch/PyTorch + Scikit-Learn,7.4843
+2023,ingin,4,7,Kubernetes;RabbitMQ;Redis,Ansible;Apache Kafka;Elasticsearch;Kubernetes;RabbitMQ;Redis;Terraform,big_data;database;devops,Terraform + Kubernetes,2.3849
+2023,ingin,5,6,MySQL;Laravel;PHP,HTML/CSS;Laravel;MariaDB;MySQL;PHP;jQuery,database;web,Laravel + PHP,8.3963
+2023,ingin,6,3,Java;Spring Boot;Spring Framework,Java;Spring Boot;Spring Framework,web,Spring Framework + Spring Boot,8.2479
+2023,ingin,7,3,Firebase;Cloud Firestore;Firebase Realtime Database,Cloud Firestore;Firebase;Firebase Realtime Database,cloud,Cloud Firestore + Firebase,7.3014
+2023,ingin,8,2,Ruby;Ruby on Rails,Ruby;Ruby on Rails,,Ruby + Ruby on Rails,14.7897
+2023,ingin,9,2,Swift;SwiftUI,Swift;SwiftUI,mobile,Swift + SwiftUI,11.3694
+2023,ingin,10,2,Dart;Flutter,Dart;Flutter,mobile,Dart + Flutter,7.6496
+2023,ingin,11,2,Nuxt.js;Vue.js,Nuxt.js;Vue.js,web,Vue.js + Nuxt.js,5.2672
+2023,ingin,12,2,C;C++,C;C++,,C + C++,4.2555
+2023,ingin,13,2,BigQuery;Google Cloud,BigQuery;Google Cloud,big_data;cloud,Google Cloud + BigQuery,3.8353
+2023,ingin,14,2,Amazon Web Services (AWS);Dynamodb,Amazon Web Services (AWS);Dynamodb,cloud;database,Amazon Web Services (AWS) + Dynamodb,2.408
+2024,dipakai,1,12,Node.js;React;NestJS,Electron;Express;Heroku;MongoDB;NestJS;Netlify;Next.js;Node.js;React;React Native;TypeScript;Vercel,cloud;database;mobile;web,Next.js + Vercel,4.4302
+2024,dipakai,2,12,C#;Microsoft SQL Server;.NET (5+),.NET (5+);.NET Framework (1.0 - 4.8);ASP.NET;ASP.NET CORE;Blazor;C#;Cosmos DB;Microsoft Azure;Microsoft SQL Server;PowerShell;Unity 3D;Visual Basic (.Net),cloud;database;web,Blazor + ASP.NET CORE,5.378
+2024,dipakai,3,8,PHP;Laravel;MySQL,Angular;AngularJS;Laravel;MariaDB;MySQL;PHP;WordPress;jQuery,database;web,Laravel + PHP,4.9235
+2024,dipakai,4,7,NumPy;Pandas;Scikit-Learn,NumPy;Opencv;Pandas;Python;Scikit-Learn;TensorFlow;Torch/PyTorch,ai_ml;big_data,Torch/PyTorch + TensorFlow,7.8017
+2024,dipakai,5,6,Java;Spring Boot;Spring Framework,H2;Java;Kotlin;Oracle;Spring Boot;Spring Framework,database;mobile;web,Spring Framework + Spring Boot,6.242
+2024,dipakai,6,5,Cloud Firestore;Firebase;Google Cloud,BigQuery;Cloud Firestore;Firebase;Firebase Realtime Database;Google Cloud,big_data;cloud,Firebase + Cloud Firestore,6.6365
+2024,dipakai,7,5,Assembly;C++;C,Assembly;Bash/Shell (all shells);C;C++;Qt,,Assembly + C,4.6791
+2024,dipakai,8,3,Kubernetes;Apache Kafka;Terraform,Apache Kafka;Kubernetes;Terraform,big_data;devops,Kubernetes + Apache Kafka,2.8311
+2024,dipakai,9,2,Ruby;Ruby on Rails,Ruby;Ruby on Rails,,Ruby + Ruby on Rails,15.2005
+2024,dipakai,10,2,Dart;Flutter,Dart;Flutter,mobile,Dart + Flutter,10.8204
+2024,dipakai,11,2,Amazon Web Services (AWS);Dynamodb,Amazon Web Services (AWS);Dynamodb,cloud;database,Amazon Web Services (AWS) + Dynamodb,2.3074
+2024,ingin,1,12,Python;Torch/PyTorch;NumPy,CUDA;Django;FastAPI;Flask;Hugging Face Transformers;NumPy;Opencv;Pandas;Python;Scikit-Learn;TensorFlow;Torch/PyTorch,ai_ml;big_data;genai_llm;web,Torch/PyTorch + Scikit-Learn,6.8778
+2024,ingin,2,10,Node.js;React;NestJS,Bun;Express;MongoDB;NestJS;Next.js;Node.js;React;React Native;TypeScript;Vercel,cloud;database;mobile;web,Next.js + Vercel,4.2775
+2024,ingin,3,10,C#;.NET (5+);Microsoft SQL Server,.NET (5+);.NET Framework (1.0 - 4.8);.NET MAUI;ASP.NET;ASP.NET CORE;Blazor;C#;Microsoft Azure;Microsoft SQL Server;PowerShell,cloud;database;web,ASP.NET + ASP.NET CORE,5.799
+2024,ingin,4,8,Kubernetes;Apache Kafka;Elasticsearch,Ansible;Apache Kafka;Apache Spark;Elasticsearch;Kubernetes;RabbitMQ;Redis;Terraform,big_data;database;devops,Apache Spark + Apache Kafka,6.5777
+2024,ingin,5,6,MySQL;Laravel;PHP,HTML/CSS;Laravel;MariaDB;MySQL;PHP;jQuery,database;web,Laravel + PHP,7.9077
+2024,ingin,6,4,Go;Zig;Htmx,Go;Htmx;Rust;Zig,,Zig + Rust,2.2794
+2024,ingin,7,3,Java;Spring Boot;Spring Framework,Java;Spring Boot;Spring Framework,web,Spring Framework + Spring Boot,7.3498
+2024,ingin,8,2,Ruby;Ruby on Rails,Ruby;Ruby on Rails,,Ruby + Ruby on Rails,15.7014
+2024,ingin,9,2,Swift;SwiftUI,Swift;SwiftUI,mobile,Swift + SwiftUI,10.7214
+2024,ingin,10,2,Dart;Flutter,Dart;Flutter,mobile,Dart + Flutter,8.4547
+2024,ingin,11,2,Nuxt.js;Vue.js,Nuxt.js;Vue.js,web,Vue.js + Nuxt.js,5.5779
+2024,ingin,12,2,BigQuery;Google Cloud,BigQuery;Google Cloud,big_data;cloud,Google Cloud + BigQuery,3.884
+2024,ingin,13,2,C;C++,C;C++,,C + C++,3.7375
+2024,ingin,14,2,Amazon Web Services (AWS);Dynamodb,Amazon Web Services (AWS);Dynamodb,cloud;database,Amazon Web Services (AWS) + Dynamodb,2.4957
+2025,dipakai,1,10,Kubernetes;Datadog;Redis,Amazon Web Services (AWS);Ansible;Datadog;Dynamodb;Elasticsearch;Kubernetes;Podman;Prometheus;Redis;Terraform,cloud;database;devops,Prometheus + Kubernetes,2.936
+2025,dipakai,2,9,ASP.NET;Blazor;C#,ASP.NET;ASP.NET CORE;Blazor;C#;Cosmos DB;Microsoft Azure;Microsoft SQL Server;PowerShell;Visual Basic (.Net),cloud;database;web,Blazor + ASP.NET CORE,5.2399
+2025,dipakai,3,7,Next.js;NestJS;Node.js,Express;NestJS;Next.js;Node.js;React;Supabase;Vercel,cloud;web,Next.js + Vercel,4.3451
+2025,dipakai,4,6,Java;H2;Spring Boot,Groovy;H2;Java;Kotlin;Oracle;Spring Boot,database;mobile;web,H2 + Spring Boot,5.7229
+2025,dipakai,5,6,PHP;Laravel;MariaDB,Laravel;MariaDB;MySQL;PHP;Symfony;WordPress,database;web,Symfony + PHP,5.1597
+2025,dipakai,6,4,Google Cloud;Cloud Firestore;Firebase,BigQuery;Cloud Firestore;Firebase;Google Cloud,big_data;cloud,Cloud Firestore + Firebase,6.7797
+2025,dipakai,7,3,Assembly;C;C++,Assembly;C;C++,,C + Assembly,4.3292
+2025,dipakai,8,2,Ruby;Ruby on Rails,Ruby;Ruby on Rails,,Ruby + Ruby on Rails,13.1832
+2025,dipakai,9,2,Angular;AngularJS,Angular;AngularJS,web,Angular + AngularJS,4.1746
+2025,ingin,1,9,Node.js;React;Express,Angular;Express;NestJS;Next.js;Node.js;React;Supabase;TypeScript;Vercel,cloud;web,Next.js + Vercel,4.8637
+2025,ingin,2,9,Kubernetes;Amazon Web Services (AWS);Datadog,Amazon Web Services (AWS);Ansible;Datadog;Dynamodb;Elasticsearch;Kubernetes;Prometheus;Redis;Terraform,cloud;database;devops,Amazon Web Services (AWS) + Dynamodb,2.8639
+2025,ingin,3,7,C#;Microsoft SQL Server;ASP.NET CORE,ASP.NET;ASP.NET CORE;Blazor;C#;Microsoft Azure;Microsoft SQL Server;PowerShell,cloud;database;web,ASP.NET + ASP.NET CORE,6.1885
+2025,ingin,4,7,PHP;JavaScript;MySQL,HTML/CSS;JavaScript;Laravel;MariaDB;MySQL;PHP;jQuery,database;web,Laravel + PHP,7.8129
+2025,ingin,5,4,Python;Django;FastAPI,Django;FastAPI;Flask;Python,web,Python + Flask,2.1354
+2025,ingin,6,3,Google Cloud;BigQuery;Firebase,BigQuery;Firebase;Google Cloud,big_data;cloud,Google Cloud + BigQuery,4.3637
+2025,ingin,7,3,C;Assembly;C++,Assembly;C;C++,,C + Assembly,4.8129
+2025,ingin,8,2,Ruby;Ruby on Rails,Ruby;Ruby on Rails,,Ruby + Ruby on Rails,14.2703
+2025,ingin,9,2,Java;Spring Boot,Java;Spring Boot,web,Java + Spring Boot,4.484

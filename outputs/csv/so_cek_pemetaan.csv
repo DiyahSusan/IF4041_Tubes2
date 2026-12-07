@@ -1,0 +1,199 @@
+kategori,item,tahun,item_di_data,status
+ai_ml,TensorFlow,2023,TensorFlow,persis
+ai_ml,Torch/PyTorch,2023,Torch/PyTorch,persis
+ai_ml,Scikit-Learn,2023,Scikit-Learn,persis
+ai_ml,Keras,2023,Keras,persis
+ai_ml,OpenCV,2023,Opencv,beda_huruf
+ai_ml,Hugging Face Transformers,2023,Hugging Face Transformers,persis
+genai_llm,ChatGPT,2023,ChatGPT,persis
+genai_llm,GitHub Copilot,2023,GitHub Copilot,persis
+genai_llm,Hugging Face Transformers,2023,Hugging Face Transformers,persis
+cloud,Amazon Web Services (AWS),2023,Amazon Web Services (AWS),persis
+cloud,Microsoft Azure,2023,Microsoft Azure,persis
+cloud,Google Cloud,2023,Google Cloud,persis
+cloud,Cloudflare,2023,Cloudflare,persis
+cloud,Firebase,2023,Firebase,persis
+cloud,Vercel,2023,Vercel,persis
+cloud,Heroku,2023,Heroku,persis
+cloud,Digital Ocean,2023,Digital Ocean,persis
+cloud,Netlify,2023,Netlify,persis
+devops,Docker,2023,Docker,persis
+devops,Kubernetes,2023,Kubernetes,persis
+devops,Terraform,2023,Terraform,persis
+devops,Ansible,2023,Ansible,persis
+big_data,Pandas,2023,Pandas,persis
+big_data,NumPy,2023,NumPy,persis
+big_data,Apache Spark,2023,Apache Spark,persis
+big_data,Hadoop,2023,Hadoop,persis
+big_data,Apache Kafka,2023,Apache Kafka,persis
+big_data,Snowflake,2023,Snowflake,persis
+big_data,BigQuery,2023,BigQuery,persis
+big_data,Databricks SQL,2023,,tidak_ditemukan
+database,PostgreSQL,2023,PostgreSQL,persis
+database,MySQL,2023,MySQL,persis
+database,SQLite,2023,SQLite,persis
+database,Microsoft SQL Server,2023,Microsoft SQL Server,persis
+database,MongoDB,2023,MongoDB,persis
+database,Redis,2023,Redis,persis
+database,MariaDB,2023,MariaDB,persis
+database,Elasticsearch,2023,Elasticsearch,persis
+database,Oracle,2023,Oracle,persis
+database,DynamoDB,2023,Dynamodb,beda_huruf
+database,Cassandra,2023,Cassandra,persis
+database,Neo4J,2023,Neo4J,persis
+database,DuckDB,2023,DuckDB,persis
+blockchain,Solidity,2023,Solidity,persis
+web,JavaScript,2023,JavaScript,persis
+web,TypeScript,2023,TypeScript,persis
+web,HTML/CSS,2023,HTML/CSS,persis
+web,PHP,2023,PHP,persis
+web,React,2023,React,persis
+web,Angular,2023,Angular,persis
+web,Vue.js,2023,Vue.js,persis
+web,Next.js,2023,Next.js,persis
+web,Node.js,2023,Node.js,persis
+web,Express,2023,Express,persis
+web,Django,2023,Django,persis
+web,Flask,2023,Flask,persis
+web,FastAPI,2023,FastAPI,persis
+web,Laravel,2023,Laravel,persis
+web,Spring Boot,2023,Spring Boot,persis
+web,ASP.NET CORE,2023,ASP.NET CORE,persis
+web,Svelte,2023,Svelte,persis
+mobile,Kotlin,2023,Kotlin,persis
+mobile,Swift,2023,Swift,persis
+mobile,Dart,2023,Dart,persis
+mobile,Flutter,2023,Flutter,persis
+mobile,React Native,2023,React Native,persis
+ai_ml,TensorFlow,2024,TensorFlow,persis
+ai_ml,Torch/PyTorch,2024,Torch/PyTorch,persis
+ai_ml,Scikit-Learn,2024,Scikit-Learn,persis
+ai_ml,Keras,2024,Keras,persis
+ai_ml,OpenCV,2024,Opencv,beda_huruf
+ai_ml,Hugging Face Transformers,2024,Hugging Face Transformers,persis
+genai_llm,ChatGPT,2024,ChatGPT,persis
+genai_llm,GitHub Copilot,2024,GitHub Copilot,persis
+genai_llm,Hugging Face Transformers,2024,Hugging Face Transformers,persis
+cloud,Amazon Web Services (AWS),2024,Amazon Web Services (AWS),persis
+cloud,Microsoft Azure,2024,Microsoft Azure,persis
+cloud,Google Cloud,2024,Google Cloud,persis
+cloud,Cloudflare,2024,Cloudflare,persis
+cloud,Firebase,2024,Firebase,persis
+cloud,Vercel,2024,Vercel,persis
+cloud,Heroku,2024,Heroku,persis
+cloud,Digital Ocean,2024,Digital Ocean,persis
+cloud,Netlify,2024,Netlify,persis
+devops,Docker,2024,Docker,persis
+devops,Kubernetes,2024,Kubernetes,persis
+devops,Terraform,2024,Terraform,persis
+devops,Ansible,2024,Ansible,persis
+big_data,Pandas,2024,Pandas,persis
+big_data,NumPy,2024,NumPy,persis
+big_data,Apache Spark,2024,Apache Spark,persis
+big_data,Hadoop,2024,Hadoop,persis
+big_data,Apache Kafka,2024,Apache Kafka,persis
+big_data,Snowflake,2024,Snowflake,persis
+big_data,BigQuery,2024,BigQuery,persis
+big_data,Databricks SQL,2024,Databricks SQL,persis
+database,PostgreSQL,2024,PostgreSQL,persis
+database,MySQL,2024,MySQL,persis
+database,SQLite,2024,SQLite,persis
+database,Microsoft SQL Server,2024,Microsoft SQL Server,persis
+database,MongoDB,2024,MongoDB,persis
+database,Redis,2024,Redis,persis
+database,MariaDB,2024,MariaDB,persis
+database,Elasticsearch,2024,Elasticsearch,persis
+database,Oracle,2024,Oracle,persis
+database,DynamoDB,2024,Dynamodb,beda_huruf
+database,Cassandra,2024,Cassandra,persis
+database,Neo4J,2024,Neo4J,persis
+database,DuckDB,2024,DuckDB,persis
+blockchain,Solidity,2024,Solidity,persis
+web,JavaScript,2024,JavaScript,persis
+web,TypeScript,2024,TypeScript,persis
+web,HTML/CSS,2024,HTML/CSS,persis
+web,PHP,2024,PHP,persis
+web,React,2024,React,persis
+web,Angular,2024,Angular,persis
+web,Vue.js,2024,Vue.js,persis
+web,Next.js,2024,Next.js,persis
+web,Node.js,2024,Node.js,persis
+web,Express,2024,Express,persis
+web,Django,2024,Django,persis
+web,Flask,2024,Flask,persis
+web,FastAPI,2024,FastAPI,persis
+web,Laravel,2024,Laravel,persis
+web,Spring Boot,2024,Spring Boot,persis
+web,ASP.NET CORE,2024,ASP.NET CORE,persis
+web,Svelte,2024,Svelte,persis
+mobile,Kotlin,2024,Kotlin,persis
+mobile,Swift,2024,Swift,persis
+mobile,Dart,2024,Dart,persis
+mobile,Flutter,2024,Flutter,persis
+mobile,React Native,2024,React Native,persis
+ai_ml,TensorFlow,2025,,tidak_ditemukan
+ai_ml,Torch/PyTorch,2025,,tidak_ditemukan
+ai_ml,Scikit-Learn,2025,,tidak_ditemukan
+ai_ml,Keras,2025,,tidak_ditemukan
+ai_ml,OpenCV,2025,,tidak_ditemukan
+ai_ml,Hugging Face Transformers,2025,,tidak_ditemukan
+genai_llm,ChatGPT,2025,openAI GPT (chatbot models),alias
+genai_llm,GitHub Copilot,2025,,tidak_ditemukan
+genai_llm,Hugging Face Transformers,2025,,tidak_ditemukan
+cloud,Amazon Web Services (AWS),2025,Amazon Web Services (AWS),persis
+cloud,Microsoft Azure,2025,Microsoft Azure,persis
+cloud,Google Cloud,2025,Google Cloud,persis
+cloud,Cloudflare,2025,Cloudflare,persis
+cloud,Firebase,2025,Firebase,persis
+cloud,Vercel,2025,Vercel,persis
+cloud,Heroku,2025,Heroku,persis
+cloud,Digital Ocean,2025,Digital Ocean,persis
+cloud,Netlify,2025,Netlify,persis
+devops,Docker,2025,Docker,persis
+devops,Kubernetes,2025,Kubernetes,persis
+devops,Terraform,2025,Terraform,persis
+devops,Ansible,2025,Ansible,persis
+big_data,Pandas,2025,,tidak_ditemukan
+big_data,NumPy,2025,,tidak_ditemukan
+big_data,Apache Spark,2025,,tidak_ditemukan
+big_data,Hadoop,2025,,tidak_ditemukan
+big_data,Apache Kafka,2025,,tidak_ditemukan
+big_data,Snowflake,2025,Snowflake,persis
+big_data,BigQuery,2025,BigQuery,persis
+big_data,Databricks SQL,2025,Databricks SQL,persis
+database,PostgreSQL,2025,PostgreSQL,persis
+database,MySQL,2025,MySQL,persis
+database,SQLite,2025,SQLite,persis
+database,Microsoft SQL Server,2025,Microsoft SQL Server,persis
+database,MongoDB,2025,MongoDB,persis
+database,Redis,2025,Redis,persis
+database,MariaDB,2025,MariaDB,persis
+database,Elasticsearch,2025,Elasticsearch,persis
+database,Oracle,2025,Oracle,persis
+database,DynamoDB,2025,Dynamodb,beda_huruf
+database,Cassandra,2025,Cassandra,persis
+database,Neo4J,2025,Neo4J,persis
+database,DuckDB,2025,DuckDB,persis
+blockchain,Solidity,2025,,tidak_ditemukan
+web,JavaScript,2025,JavaScript,persis
+web,TypeScript,2025,TypeScript,persis
+web,HTML/CSS,2025,HTML/CSS,persis
+web,PHP,2025,PHP,persis
+web,React,2025,React,persis
+web,Angular,2025,Angular,persis
+web,Vue.js,2025,Vue.js,persis
+web,Next.js,2025,Next.js,persis
+web,Node.js,2025,Node.js,persis
+web,Express,2025,Express,persis
+web,Django,2025,Django,persis
+web,Flask,2025,Flask,persis
+web,FastAPI,2025,FastAPI,persis
+web,Laravel,2025,Laravel,persis
+web,Spring Boot,2025,Spring Boot,persis
+web,ASP.NET CORE,2025,ASP.NET CORE,persis
+web,Svelte,2025,Svelte,persis
+mobile,Kotlin,2025,Kotlin,persis
+mobile,Swift,2025,Swift,persis
+mobile,Dart,2025,Dart,persis
+mobile,Flutter,2025,,tidak_ditemukan
+mobile,React Native,2025,,tidak_ditemukan

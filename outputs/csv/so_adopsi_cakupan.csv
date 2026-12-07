@@ -1,0 +1,28 @@
+kategori,tahun,n_item_pemetaan,n_item_ditemukan,item_ditemukan,persen_cakupan,cakupan_penuh,tahun_rekomendasi_matriks
+ai_ml,2023,6,6,Hugging Face Transformers;Keras;Opencv;Scikit-Learn;TensorFlow;Torch/PyTorch,100.0,True,2024
+genai_llm,2023,3,3,ChatGPT;GitHub Copilot;Hugging Face Transformers,100.0,True,2024
+cloud,2023,9,9,Amazon Web Services (AWS);Cloudflare;Digital Ocean;Firebase;Google Cloud;Heroku;Microsoft Azure;Netlify;Vercel,100.0,True,2025
+devops,2023,4,4,Ansible;Docker;Kubernetes;Terraform,100.0,True,2025
+big_data,2023,8,7,Apache Kafka;Apache Spark;BigQuery;Hadoop;NumPy;Pandas;Snowflake,87.5,False,2024
+database,2023,13,13,Cassandra;DuckDB;Dynamodb;Elasticsearch;MariaDB;Microsoft SQL Server;MongoDB;MySQL;Neo4J;Oracle;PostgreSQL;Redis;SQLite,100.0,True,2025
+blockchain,2023,1,1,Solidity,100.0,True,2024
+web,2023,17,17,ASP.NET CORE;Angular;Django;Express;FastAPI;Flask;HTML/CSS;JavaScript;Laravel;Next.js;Node.js;PHP;React;Spring Boot;Svelte;TypeScript;Vue.js,100.0,True,2025
+mobile,2023,5,5,Dart;Flutter;Kotlin;React Native;Swift,100.0,True,2024
+ai_ml,2024,6,6,Hugging Face Transformers;Keras;Opencv;Scikit-Learn;TensorFlow;Torch/PyTorch,100.0,True,2024
+genai_llm,2024,3,3,ChatGPT;GitHub Copilot;Hugging Face Transformers,100.0,True,2024
+cloud,2024,9,9,Amazon Web Services (AWS);Cloudflare;Digital Ocean;Firebase;Google Cloud;Heroku;Microsoft Azure;Netlify;Vercel,100.0,True,2025
+devops,2024,4,4,Ansible;Docker;Kubernetes;Terraform,100.0,True,2025
+big_data,2024,8,8,Apache Kafka;Apache Spark;BigQuery;Databricks SQL;Hadoop;NumPy;Pandas;Snowflake,100.0,True,2024
+database,2024,13,13,Cassandra;DuckDB;Dynamodb;Elasticsearch;MariaDB;Microsoft SQL Server;MongoDB;MySQL;Neo4J;Oracle;PostgreSQL;Redis;SQLite,100.0,True,2025
+blockchain,2024,1,1,Solidity,100.0,True,2024
+web,2024,17,17,ASP.NET CORE;Angular;Django;Express;FastAPI;Flask;HTML/CSS;JavaScript;Laravel;Next.js;Node.js;PHP;React;Spring Boot;Svelte;TypeScript;Vue.js,100.0,True,2025
+mobile,2024,5,5,Dart;Flutter;Kotlin;React Native;Swift,100.0,True,2024
+ai_ml,2025,6,0,,0.0,False,2024
+genai_llm,2025,3,1,openAI GPT (chatbot models),33.3,False,2024
+cloud,2025,9,9,Amazon Web Services (AWS);Cloudflare;Digital Ocean;Firebase;Google Cloud;Heroku;Microsoft Azure;Netlify;Vercel,100.0,True,2025
+devops,2025,4,4,Ansible;Docker;Kubernetes;Terraform,100.0,True,2025
+big_data,2025,8,3,BigQuery;Databricks SQL;Snowflake,37.5,False,2024
+database,2025,13,13,Cassandra;DuckDB;Dynamodb;Elasticsearch;MariaDB;Microsoft SQL Server;MongoDB;MySQL;Neo4J;Oracle;PostgreSQL;Redis;SQLite,100.0,True,2025
+blockchain,2025,1,0,,0.0,False,2024
+web,2025,17,17,ASP.NET CORE;Angular;Django;Express;FastAPI;Flask;HTML/CSS;JavaScript;Laravel;Next.js;Node.js;PHP;React;Spring Boot;Svelte;TypeScript;Vue.js,100.0,True,2025
+mobile,2025,5,3,Dart;Kotlin;Swift,60.0,False,2024

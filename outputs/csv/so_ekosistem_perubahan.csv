@@ -1,0 +1,243 @@
+pasangan,antecedent,consequent,jenis,ada_di_tahun,support_2023,confidence_2023,lift_2023,support_2024,confidence_2024,lift_2024,support_2025,confidence_2025,lift_2025,status,selisih_lift,selisih_support
+Podman + Kubernetes,Podman,Kubernetes,dipakai,2025,1.8312,48.4418,2.3886,2.2138,46.2162,2.292,4.6108,52.7107,2.1866,baru,-0.202,2.7796
+Supabase + Next.js,Supabase,Next.js,dipakai,2025,1.3674,58.3705,3.9869,2.3174,56.8254,3.623,3.3197,55.906,3.3409,baru,-0.646,1.9523
+ASP.NET + PowerShell,ASP.NET,PowerShell,dipakai,2025,4.405,36.7733,2.7022,4.104,34.607,2.4789,6.0336,51.7253,2.2687,baru,-0.4335,1.6286
+MariaDB + MySQL,MariaDB,MySQL,dipakai,2024;2025,11.5747,72.6643,1.9888,11.0562,71.7848,2.0184,13.1112,71.6776,2.1473,baru,0.1585,1.5365
+Elasticsearch + Redis,Elasticsearch,Redis,dipakai,2025,6.8416,49.5732,2.369,6.2445,49.1926,2.4161,8.2812,55.2807,2.1387,baru,-0.2303,1.4396
+Blazor + PowerShell,Blazor,PowerShell,dipakai,2025,1.8178,39.681,2.9159,1.7521,38.9635,2.791,3.1045,52.8136,2.3165,baru,-0.5994,1.2867
+NestJS + Next.js,NestJS,Next.js,dipakai,2025,2.4143,49.1052,3.354,2.9129,52.879,3.3714,3.3794,58.7258,3.5094,baru,0.1554,0.9651
+NestJS + React,NestJS,React,dipakai,2024;2025,3.3224,67.5766,1.863,3.8472,69.8394,2.0019,4.2801,74.3767,2.0435,baru,0.1805,0.9577
+Groovy + Java,Groovy,Java,dipakai,2025,2.9556,76.2895,2.5024,2.805,74.5413,2.4428,3.8019,73.2719,2.5029,baru,0.0005,0.8463
+Ansible + Kubernetes,Ansible,Kubernetes,dipakai,2025,3.7653,44.7695,2.2075,3.4222,46.0779,2.2852,4.5431,50.7117,2.1037,baru,-0.1038,0.7778
+Blazor + ASP.NET,Blazor,ASP.NET,dipakai,2025,2.6752,58.3984,4.8751,2.6152,58.1574,4.9041,3.3954,57.7627,4.952,baru,0.0769,0.7202
+Firebase + Google Cloud,Firebase,Google Cloud,dipakai,2025,5.6069,43.9766,2.2167,5.2605,46.5623,2.3211,6.2448,58.5575,3.0098,baru,0.7931,0.6379
+NestJS + Express,NestJS,Express,dipakai,2024;2025,2.8557,58.0831,3.5189,3.2733,59.4203,3.8607,3.4113,59.2798,3.7611,baru,0.2422,0.5556
+Ruby + Redis,Ruby,Redis,dipakai,2025,3.0928,44.5542,2.1291,2.5763,44.9041,2.2055,3.5627,52.6812,2.0381,baru,-0.091,0.4699
+H2 + Spring Boot,H2,Spring Boot,dipakai,2025,2.7304,71.7476,6.264,2.695,70.1291,5.8762,3.0845,69.3548,5.7229,baru,-0.5411,0.3541
+Cosmos DB + C#,Cosmos DB,C#,dipakai,2025,2.7393,76.7335,2.6314,2.4771,74.2081,2.5798,3.0925,75.5599,2.5598,baru,-0.0716,0.3532
+Symfony + PHP,Symfony,PHP,dipakai,2025,2.9705,95.6313,5.0259,2.8029,95.2346,5.0966,3.2439,97.136,5.1597,baru,0.1338,0.2734
+Visual Basic (.Net) + Microsoft SQL Server,Visual Basic (.Net),Microsoft SQL Server,dipakai,2024;2025,2.9988,76.5221,3.1091,3.1503,76.5199,3.1618,3.1563,77.3438,2.9703,baru,-0.1388,0.1575
+Express + React,Express,React,dipakai,2024;2025,11.7999,71.4879,1.9708,11.0541,71.8211,2.0587,11.8519,75.196,2.066,baru,0.0952,0.052
+Assembly + C,Assembly,C,dipakai,2023;2024;2025,3.6013,81.4777,4.8925,3.5214,82.0513,4.6791,4.6427,81.8118,4.3292,berubah,-0.5633,1.0414
+Vercel + Next.js,Vercel,Next.js,dipakai,2023;2024;2025,6.0781,71.1716,4.8612,6.471,69.4856,4.4302,6.2647,72.7105,4.3451,berubah,-0.5161,0.1866
+AngularJS + Angular,AngularJS,Angular,dipakai,2023;2024;2025,4.0933,60.7973,3.6122,3.9292,63.7605,3.9537,3.7341,64.1342,4.1746,berubah,0.5624,-0.3592
+Cloud Firestore + Firebase,Cloud Firestore,Firebase,dipakai,2023;2024;2025,4.4766,78.3403,6.1444,3.653,74.9779,6.6365,3.4432,72.3013,6.7797,berubah,0.6353,-1.0334
+FastAPI + Python,FastAPI,Python,dipakai,2023,6.0945,93.8893,2.0719,7.9944,93.4426,1.9684,10.9552,93.5671,1.7269,hilang,-0.345,4.8607
+PowerShell + C#,PowerShell,C#,dipakai,2023;2024,8.8398,64.9573,2.2276,8.5748,61.4219,2.1353,13.1989,57.892,1.9612,hilang,-0.2664,4.3591
+PowerShell + Microsoft SQL Server,PowerShell,Microsoft SQL Server,dipakai,2023;2024,7.5828,55.7199,2.2639,7.565,54.1886,2.2391,11.6487,51.0925,1.9621,hilang,-0.3018,4.0659
+Flask + Python,Flask,Python,dipakai,2023,9.0262,95.2029,2.1009,9.3538,94.3622,1.9877,9.7836,95.3768,1.7603,hilang,-0.3406,0.7574
+NestJS + TypeScript,NestJS,TypeScript,dipakai,2023;2024,4.4542,90.5975,2.0711,4.9045,89.0325,2.0502,5.1887,90.1662,1.8725,hilang,-0.1986,0.7345
+Laravel + jQuery,Laravel,jQuery,dipakai,2023;2024,3.5431,50.339,2.6009,3.7113,51.7293,2.7629,3.5906,49.8341,2.6623,hilang,0.0614,0.0475
+Django + Python,Django,Python,dipakai,2023,8.5207,92.5344,2.042,8.9783,92.9417,1.9578,8.4007,92.7409,1.7116,hilang,-0.3304,-0.12
+WordPress + jQuery,WordPress,jQuery,dipakai,2023;2024,5.3877,50.5668,2.6127,4.7103,50.9333,2.7204,4.6587,48.466,2.5892,hilang,-0.0235,-0.729
+Microsoft Azure + C#,Microsoft Azure,C#,dipakai,2023,13.6206,59.1542,2.0286,13.4081,56.3935,1.9605,12.633,58.1012,1.9683,hilang,-0.0603,-0.9876
+Express + MongoDB,Express,MongoDB,dipakai,2023;2024,8.7071,52.7509,2.2839,8.2986,53.9184,2.365,7.532,47.7876,2.337,hilang,0.0531,-1.1751
+Firebase Realtime Database + Firebase,Firebase Realtime Database,Firebase,dipakai,2023;2024,4.487,78.6256,6.1668,3.7264,73.3957,6.4964,2.8773,71.984,6.75,hilang,0.5832,-1.6097
+Assembly + Bash/Shell (all shells),Assembly,Bash/Shell (all shells),dipakai,2024,2.9407,66.5317,2.0321,3.0122,70.186,2.0428,4.3917,77.3876,1.6045,sementara,-0.4276,1.451
+NestJS + MongoDB,NestJS,MongoDB,dipakai,2024,2.629,53.4729,2.3151,3.0057,54.5633,2.3933,2.8135,48.892,2.391,sementara,0.0759,0.1845
+AngularJS + jQuery,AngularJS,jQuery,dipakai,2024,3.3164,49.258,2.5451,3.1201,50.6303,2.7042,2.7737,47.6386,2.545,sementara,-0.0001,-0.5427
+Netlify + Node.js,Netlify,Node.js,dipakai,2024,4.7778,68.0544,1.8821,3.7847,70.0759,2.0463,3.1762,69.5462,1.8251,sementara,-0.057,-1.6016
+Netlify + React,Netlify,React,dipakai,2024,5.0343,71.7077,1.9769,3.8839,71.9137,2.0614,3.232,70.7679,1.9444,sementara,-0.0325,-1.8023
+Heroku + MongoDB,Heroku,MongoDB,dipakai,2024,4.5974,47.1767,2.0425,3.4351,51.0911,2.241,1.9288,43.0988,2.1077,sementara,0.0652,-2.6686
+Terraform + Kubernetes,Terraform,Kubernetes,dipakai,2023;2024;2025,6.6508,55.4382,2.7336,6.1992,56.9024,2.822,9.0982,60.7181,2.5188,stabil,-0.2148,2.4474
+Next.js + Node.js,Next.js,Node.js,dipakai,2023;2024;2025,11.178,76.3496,2.1115,11.6625,74.3569,2.1713,13.2069,78.9236,2.0711,stabil,-0.0404,2.0289
+Next.js + React,Next.js,React,dipakai,2023;2024;2025,12.7841,87.3192,2.4072,13.6692,87.1509,2.4982,14.8129,88.5211,2.4321,stabil,0.0249,2.0288
+C + C++,C,C++,dipakai,2023;2024;2025,11.4778,68.9201,3.4109,12.0315,68.6108,3.2978,12.8721,68.1147,3.1664,stabil,-0.2445,1.3943
+Blazor + ASP.NET CORE,Blazor,ASP.NET CORE,dipakai,2023;2024;2025,3.9219,85.612,5.3656,3.8343,85.2687,5.378,5.105,86.8475,5.2399,stabil,-0.1257,1.1831
+MariaDB + PHP,MariaDB,PHP,dipakai,2023;2024;2025,8.5863,53.9038,2.8329,8.3504,54.2169,2.9015,9.7597,53.3551,2.8341,stabil,0.0012,1.1734
+Blazor + C#,Blazor,C#,dipakai,2023;2024;2025,4.4527,97.2005,3.3333,4.3521,96.785,3.3647,5.6111,95.4576,3.2339,stabil,-0.0994,1.1584
+Blazor + Microsoft SQL Server,Blazor,Microsoft SQL Server,dipakai,2023;2024;2025,3.6177,78.9714,3.2086,3.5214,78.3109,3.2358,4.6945,79.8644,3.0671,stabil,-0.1415,1.0768
+NestJS + Node.js,NestJS,Node.js,dipakai,2023;2024;2025,4.0978,83.3485,2.3051,4.596,83.4313,2.4363,5.0771,88.2271,2.3153,stabil,0.0102,0.9793
+Kotlin + Java,Kotlin,Java,dipakai,2023;2024;2025,6.8029,70.1738,2.3018,7.0342,70.1377,2.2985,7.7312,68.0941,2.326,stabil,0.0242,0.9283
+Assembly + C++,Assembly,C++,dipakai,2023;2024;2025,3.1703,71.7274,3.5498,3.0748,71.644,3.4436,3.8776,68.3287,3.1763,stabil,-0.3735,0.7073
+BigQuery + Google Cloud,BigQuery,Google Cloud,dipakai,2023;2024;2025,3.4492,79.9793,4.0314,3.5883,80.0289,3.9894,4.0728,74.4355,3.8259,stabil,-0.2055,0.6236
+H2 + Java,H2,Java,dipakai,2023;2024;2025,3.5804,94.0831,3.0861,3.6509,95.0028,3.1134,4.0848,91.8459,3.1373,stabil,0.0512,0.5044
+ASP.NET CORE + Microsoft SQL Server,ASP.NET CORE,Microsoft SQL Server,dipakai,2023;2024;2025,12.2025,76.4766,3.1073,12.0207,75.8165,3.1328,12.7008,76.629,2.9428,stabil,-0.1645,0.4983
+Laravel + MariaDB,Laravel,MariaDB,dipakai,2023;2025,3.5446,50.3602,3.1615,3.4847,48.5714,3.1536,4.037,56.0288,3.063,stabil,-0.0985,0.4924
+Microsoft SQL Server + C#,Microsoft SQL Server,C#,dipakai,2023;2024;2025,17.4769,71.0088,2.4351,17.0935,70.6312,2.4555,17.9253,68.8399,2.3321,stabil,-0.103,0.4484
+Spring Boot + Java,Spring Boot,Java,dipakai,2023;2024;2025,10.7173,93.5685,3.0692,11.1965,93.8167,3.0745,11.1147,91.7133,3.1328,stabil,0.0636,0.3974
+Blazor + Microsoft Azure,Blazor,Microsoft Azure,dipakai,2023;2025,3.0182,65.8854,2.8614,2.8914,64.2994,2.7044,3.4033,57.8983,2.6628,stabil,-0.1986,0.3851
+ASP.NET CORE + C#,ASP.NET CORE,C#,dipakai,2023;2024;2025,15.4682,96.9439,3.3245,15.2595,96.2439,3.3459,15.8451,95.5999,3.2387,stabil,-0.0858,0.3769
+Vercel + Node.js,Vercel,Node.js,dipakai,2023;2024;2025,6.2452,73.1273,2.0224,6.7321,72.2892,2.1109,6.6194,76.827,2.0161,stabil,-0.0063,0.3742
+Vercel + React,Vercel,React,dipakai,2023;2024;2025,6.8193,79.8498,2.2013,7.4075,79.5412,2.28,7.1494,82.9787,2.2798,stabil,0.0785,0.3301
+ASP.NET + ASP.NET CORE,ASP.NET,ASP.NET CORE,dipakai,2023;2024;2025,9.2648,77.3435,4.8473,9.2545,78.0386,4.922,9.5166,81.5852,4.9224,stabil,0.0751,0.2518
+Cosmos DB + Microsoft Azure,Cosmos DB,Microsoft Azure,dipakai,2023;2024;2025,3.3,92.4394,4.0146,3.0834,92.3723,3.8851,3.503,85.5891,3.9364,stabil,-0.0782,0.203
+Visual Basic (.Net) + C#,Visual Basic (.Net),C#,dipakai,2023;2024;2025,3.1733,80.9741,2.7768,3.3682,81.8134,2.8442,3.3595,82.3242,2.7889,stabil,0.0121,0.1862
+Laravel + PHP,Laravel,PHP,dipakai,2023;2024;2025,6.4584,91.7585,4.8224,6.6005,92.0,4.9235,6.6034,91.6482,4.8682,stabil,0.0458,0.145
+ASP.NET + Microsoft SQL Server,ASP.NET,Microsoft SQL Server,dipakai,2023;2024;2025,9.6466,80.5303,3.272,9.4573,79.7489,3.2953,9.5086,81.5169,3.1306,stabil,-0.1414,-0.138
+Cloud Firestore + Google Cloud,Cloud Firestore,Google Cloud,dipakai,2023;2024;2025,3.3388,58.429,2.9452,3.0057,61.6918,3.0753,3.1881,66.9456,3.4409,stabil,0.4957,-0.1507
+Laravel + MySQL,Laravel,MySQL,dipakai,2023;2024;2025,6.0483,85.9322,2.352,6.0632,84.5113,2.3762,5.8423,81.0841,2.4291,stabil,0.0771,-0.206
+Express + Node.js,Express,Node.js,dipakai,2023;2024;2025,14.6421,88.7072,2.4533,13.5635,88.1256,2.5734,14.3626,91.1252,2.3913,stabil,-0.062,-0.2795
+Ruby on Rails + Ruby,Ruby on Rails,Ruby,dipakai,2023;2024;2025,4.6212,88.8475,12.7994,3.7523,87.2116,15.2005,4.292,89.1556,13.1832,stabil,0.3838,-0.3292
+Oracle + Java,Oracle,Java,dipakai,2023;2024;2025,5.7232,63.2082,2.0733,5.8108,63.1715,2.0702,5.384,61.5209,2.1015,stabil,0.0282,-0.3392
+Microsoft Azure + Microsoft SQL Server,Microsoft Azure,Microsoft SQL Server,dipakai,2023;2024;2025,12.9541,56.2593,2.2858,12.8407,54.0067,2.2316,12.5812,57.8629,2.2222,stabil,-0.0636,-0.3729
+ASP.NET CORE + Microsoft Azure,ASP.NET CORE,Microsoft Azure,dipakai,2023;2024;2025,9.7182,60.9065,2.6452,9.5177,60.0299,2.5248,9.3452,56.3837,2.5932,stabil,-0.052,-0.373
+ASP.NET + C#,ASP.NET,C#,dipakai,2023;2024;2025,11.354,94.784,3.2504,11.2202,94.6143,3.2892,10.9433,93.8162,3.1782,stabil,-0.0722,-0.4107
+ASP.NET + Microsoft Azure,ASP.NET,Microsoft Azure,dipakai,2023;2024;2025,6.9266,57.824,2.5113,6.8573,57.8239,2.432,6.4281,55.1076,2.5345,stabil,0.0232,-0.4985
+WordPress + PHP,WordPress,PHP,dipakai,2023;2024;2025,6.5061,61.0637,3.2092,5.7547,62.2259,3.3301,5.8741,61.1111,3.2461,stabil,0.0369,-0.632
+Dynamodb + Amazon Web Services (AWS),Dynamodb,Amazon Web Services (AWS),dipakai,2023;2024;2025,9.0069,97.0749,2.2083,7.8412,96.3159,2.3074,8.0939,88.6512,2.4122,stabil,0.2039,-0.913
+PHP + MySQL,PHP,MySQL,dipakai,2023;2024;2025,14.9433,78.5345,2.1495,14.3295,76.6859,2.1562,13.7449,73.0102,2.1873,stabil,0.0378,-1.1984
+.NET (5+) + C#,.NET (5+),C#,dipakai,2023;2024,19.8926,94.5295,3.2417,19.5641,93.803,3.261,,,,tidak_sebanding,,
+.NET (5+) + Microsoft Azure,.NET (5+),Microsoft Azure,dipakai,2023;2024,11.3958,54.1525,2.3518,11.0821,53.1347,2.2348,,,,tidak_sebanding,,
+.NET (5+) + Microsoft SQL Server,.NET (5+),Microsoft SQL Server,dipakai,2023;2024,14.0471,66.7517,2.7121,13.803,66.1804,2.7346,,,,tidak_sebanding,,
+.NET Framework (1.0 - 4.8) + .NET (5+),.NET Framework (1.0 - 4.8),.NET (5+),dipakai,2023;2024,11.1855,77.0994,3.6638,10.8189,78.0632,3.7429,,,,tidak_sebanding,,
+.NET Framework (1.0 - 4.8) + ASP.NET CORE,.NET Framework (1.0 - 4.8),ASP.NET CORE,dipakai,2023;2024,8.9398,61.6199,3.8619,8.5317,61.56,3.8827,,,,tidak_sebanding,,
+.NET Framework (1.0 - 4.8) + C#,.NET Framework (1.0 - 4.8),C#,dipakai,2023;2024,13.7921,95.0663,3.2601,13.0888,94.4418,3.2833,,,,tidak_sebanding,,
+.NET Framework (1.0 - 4.8) + Microsoft Azure,.NET Framework (1.0 - 4.8),Microsoft Azure,dipakai,2023;2024,7.5857,52.287,2.2708,7.1939,51.9072,2.1832,,,,tidak_sebanding,,
+.NET Framework (1.0 - 4.8) + Microsoft SQL Server,.NET Framework (1.0 - 4.8),Microsoft SQL Server,dipakai,2023;2024,10.8351,74.6839,3.0344,10.2384,73.8751,3.0526,,,,tidak_sebanding,,
+ASP.NET + .NET (5+),ASP.NET,.NET (5+),dipakai,2023;2024,9.4289,78.7128,3.7404,9.4206,79.4396,3.8088,,,,tidak_sebanding,,
+ASP.NET + .NET Framework (1.0 - 4.8),ASP.NET,.NET Framework (1.0 - 4.8),dipakai,2023;2024,8.5744,71.5797,4.9338,8.1886,69.0502,4.9823,,,,tidak_sebanding,,
+ASP.NET CORE + .NET (5+),ASP.NET CORE,.NET (5+),dipakai,2023;2024,13.9726,87.5701,4.1613,13.6282,85.9554,4.1213,,,,tidak_sebanding,,
+Apache Kafka + Kubernetes,Apache Kafka,Kubernetes,dipakai,2023;2024,4.5959,57.127,2.8169,4.7362,57.0871,2.8311,,,,tidak_sebanding,,
+Blazor + .NET (5+),Blazor,.NET (5+),dipakai,2023;2024,4.1664,90.9505,4.322,4.0501,90.0672,4.3184,,,,tidak_sebanding,,
+Dart + Flutter,Dart,Flutter,dipakai,2023;2024,5.0164,81.8491,11.4493,4.8722,79.7316,10.8204,,,,tidak_sebanding,,
+Datadog + Amazon Web Services (AWS),Datadog,Amazon Web Services (AWS),dipakai,2025,,,,,,,5.7307,74.0093,2.0138,tidak_sebanding,,
+Datadog + Kubernetes,Datadog,Kubernetes,dipakai,2025,,,,,,,4.1446,53.5255,2.2204,tidak_sebanding,,
+Datadog + Redis,Datadog,Redis,dipakai,2025,,,,,,,4.1804,53.9887,2.0887,tidak_sebanding,,
+Electron + Node.js,Electron,Node.js,dipakai,2023;2024,3.9755,75.1198,2.0775,3.6142,73.9514,2.1595,,,,tidak_sebanding,,
+NumPy + Python,NumPy,Python,dipakai,2023,12.9496,94.8656,2.0935,13.7016,94.7054,1.995,,,,tidak_sebanding,,
+Opencv + C++,Opencv,C++,dipakai,2024,2.9168,51.5551,2.5515,3.0251,50.4861,2.4267,,,,tidak_sebanding,,
+Opencv + NumPy,Opencv,NumPy,dipakai,2023;2024,3.9323,69.5045,5.0917,3.858,64.386,4.4504,,,,tidak_sebanding,,
+Opencv + Pandas,Opencv,Pandas,dipakai,2023;2024,3.1062,54.9025,4.1142,3.3164,55.3475,3.7816,,,,tidak_sebanding,,
+Pandas + NumPy,Pandas,NumPy,dipakai,2023;2024,9.8718,73.9747,5.4192,10.5794,72.2837,4.9963,,,,tidak_sebanding,,
+Pandas + Python,Pandas,Python,dipakai,2023,12.6469,94.7704,2.0914,13.8354,94.5304,1.9913,,,,tidak_sebanding,,
+PowerShell + .NET (5+),PowerShell,.NET (5+),dipakai,2023,7.0922,52.1148,2.4765,6.8227,48.8717,2.3432,,,,tidak_sebanding,,
+Prometheus + Kubernetes,Prometheus,Kubernetes,dipakai,2025,,,,,,,6.8625,70.7768,2.936,tidak_sebanding,,
+Prometheus + Redis,Prometheus,Redis,dipakai,2025,,,,,,,5.2365,54.0074,2.0894,tidak_sebanding,,
+Qt + C++,Qt,C++,dipakai,2023;2024,3.3612,74.4386,3.684,3.6595,71.5008,3.4367,,,,tidak_sebanding,,
+React Native + Node.js,React Native,Node.js,dipakai,2024,5.1282,72.2783,1.9989,4.9434,70.6881,2.0642,,,,tidak_sebanding,,
+React Native + React,React Native,React,dipakai,2023;2024,6.269,88.3565,2.4358,6.0179,86.0537,2.4667,,,,tidak_sebanding,,
+Scikit-Learn + NumPy,Scikit-Learn,NumPy,dipakai,2023;2024,5.3892,82.9279,6.0751,5.8647,82.4636,5.6999,,,,tidak_sebanding,,
+Scikit-Learn + Pandas,Scikit-Learn,Pandas,dipakai,2023;2024,5.3803,82.7903,6.204,5.8755,82.6153,5.6447,,,,tidak_sebanding,,
+Scikit-Learn + Python,Scikit-Learn,Python,dipakai,2023;2024,6.2019,95.4337,2.106,6.7904,95.4794,2.0113,,,,tidak_sebanding,,
+Spring Framework + Java,Spring Framework,Java,dipakai,2023;2024,9.411,94.0396,3.0847,9.3689,94.3298,3.0913,,,,tidak_sebanding,,
+Spring Framework + Spring Boot,Spring Framework,Spring Boot,dipakai,2023;2024,7.4202,74.1469,6.4735,7.3989,74.4949,6.242,,,,tidak_sebanding,,
+TensorFlow + NumPy,TensorFlow,NumPy,dipakai,2023;2024,4.4408,68.0064,4.982,4.6844,66.7589,4.6144,,,,tidak_sebanding,,
+TensorFlow + Pandas,TensorFlow,Pandas,dipakai,2023;2024,4.0874,62.5942,4.6905,4.4277,63.0996,4.3113,,,,tidak_sebanding,,
+TensorFlow + Scikit-Learn,TensorFlow,Scikit-Learn,dipakai,2024,3.212,49.1893,7.5691,3.571,50.8918,7.1559,,,,tidak_sebanding,,
+Torch/PyTorch + NumPy,Torch/PyTorch,NumPy,dipakai,2023;2024,4.5437,74.1723,5.4337,5.2843,72.3914,5.0037,,,,tidak_sebanding,,
+Torch/PyTorch + Pandas,Torch/PyTorch,Pandas,dipakai,2023;2024,4.0426,65.9932,4.9452,4.8182,66.0065,4.5099,,,,tidak_sebanding,,
+Torch/PyTorch + Python,Torch/PyTorch,Python,dipakai,2023,5.7247,93.4518,2.0623,6.8076,93.2604,1.9645,,,,tidak_sebanding,,
+Torch/PyTorch + Scikit-Learn,Torch/PyTorch,Scikit-Learn,dipakai,2023;2024,3.1628,51.631,7.9449,3.83,52.4682,7.3775,,,,tidak_sebanding,,
+Torch/PyTorch + TensorFlow,Torch/PyTorch,TensorFlow,dipakai,2023;2024,3.4477,56.2804,8.6188,3.9961,54.7443,7.8017,,,,tidak_sebanding,,
+Unity 3D + C#,Unity 3D,C#,dipakai,2023;2024,3.892,73.8749,2.5334,3.3078,75.3317,2.6189,,,,tidak_sebanding,,
+Assembly + C,Assembly,C,ingin,2025,2.0688,63.1077,6.5705,2.5336,66.7457,5.698,3.8557,65.4462,4.8129,baru,-1.7576,1.7869
+Supabase + Node.js,Supabase,Node.js,ingin,2025,2.5375,54.625,1.9323,3.2244,51.9768,1.949,3.5905,50.698,2.0128,baru,0.0805,1.053
+PHP + HTML/CSS,PHP,HTML/CSS,ingin,2025,6.4937,69.9192,1.9705,6.9437,71.0242,1.9677,7.2754,75.4779,2.0077,baru,0.0372,0.7817
+PHP + JavaScript,PHP,JavaScript,ingin,2025,7.2469,78.0283,1.8469,7.5805,77.5374,1.8479,7.4192,76.9697,2.0442,baru,0.1973,0.1723
+NestJS + React,NestJS,React,ingin,2024;2025,3.4391,61.6699,1.9812,3.9264,64.4863,2.2236,3.4288,62.7467,2.3467,baru,0.3655,-0.0103
+HTML/CSS + JavaScript,HTML/CSS,JavaScript,ingin,2025,28.6703,80.8006,1.9125,28.9269,80.1396,1.9099,28.6568,76.2252,2.0244,baru,0.1119,-0.0135
+jQuery + JavaScript,jQuery,JavaScript,ingin,2025,5.6734,81.9084,1.9387,5.8884,79.7623,1.9009,5.6127,79.6048,2.1142,baru,0.1755,-0.0607
+Firebase + Google Cloud,Firebase,Google Cloud,ingin,2025,4.6469,46.2448,2.6573,4.3651,49.7436,2.8145,4.4488,56.282,3.8944,baru,1.2371,-0.1981
+NestJS + TypeScript,NestJS,TypeScript,ingin,2024;2025,4.6156,82.7683,1.9937,4.8512,79.6748,2.0798,4.2646,78.0428,2.036,baru,0.0423,-0.351
+Angular + Node.js,Angular,Node.js,ingin,2025,5.9547,47.7868,1.6904,5.8659,47.3483,1.7755,5.5858,50.4669,2.0036,baru,0.3132,-0.3689
+Terraform + Amazon Web Services (AWS),Terraform,Amazon Web Services (AWS),ingin,2025,9.0953,65.0827,1.7932,7.8955,65.3323,1.8759,8.3764,57.709,2.1188,baru,0.3256,-0.7189
+Firebase + Node.js,Firebase,Node.js,ingin,2025,5.4984,54.7193,1.9357,4.5519,51.8718,1.9451,4.2646,53.9511,2.142,baru,0.2063,-1.2338
+Express + TypeScript,Express,TypeScript,ingin,2025,8.8656,79.0912,1.9052,7.657,75.4211,1.9687,7.5136,77.3716,2.0185,baru,0.1133,-1.352
+Express + JavaScript,Express,JavaScript,ingin,2025,9.0656,80.8754,1.9143,8.2375,81.1392,1.9338,7.3833,76.0296,2.0192,baru,0.1049,-1.6823
+Node.js + React,Node.js,React,ingin,2024;2025,17.525,61.9943,1.9916,16.2545,60.9517,2.1017,15.6383,62.0874,2.3221,baru,0.3305,-1.8867
+Google Cloud + Amazon Web Services (AWS),Google Cloud,Amazon Web Services (AWS),ingin,2025,10.7406,61.7166,1.7005,10.8566,61.4258,1.7638,7.9899,55.2861,2.0298,baru,0.3293,-2.7507
+C + C++,C,C++,ingin,2023;2024;2025,5.8531,60.9403,4.2555,7.1035,60.6416,3.7375,7.8731,57.8982,3.5049,berubah,-0.7506,2.02
+Laravel + PHP,Laravel,PHP,ingin,2023;2024;2025,4.0672,77.9808,8.3963,4.4619,77.3099,7.9077,4.0983,75.3097,7.8129,berubah,-0.5834,0.0311
+BigQuery + Google Cloud,BigQuery,Google Cloud,ingin,2023;2024;2025,3.0703,66.7459,3.8353,3.1186,68.6478,3.884,3.0153,63.0639,4.3637,berubah,0.5284,-0.055
+Ruby on Rails + Ruby,Ruby on Rails,Ruby,ingin,2023;2024;2025,3.5359,77.9002,14.7897,3.2176,76.0638,15.7014,3.4243,75.6703,14.2703,berubah,-0.5194,-0.1116
+Vercel + Next.js,Vercel,Next.js,ingin,2023;2024;2025,7.0266,69.8617,3.9582,5.3754,66.8813,4.2775,3.6175,61.5914,4.8637,berubah,0.9055,-3.4091
+PowerShell + Microsoft SQL Server,PowerShell,Microsoft SQL Server,ingin,2023;2024,3.6375,52.1973,3.4189,3.6474,50.831,3.3703,4.6735,47.4886,3.3294,hilang,-0.0895,1.036
+PowerShell + Microsoft Azure,PowerShell,Microsoft Azure,ingin,2023,3.6703,52.6682,2.7458,3.5619,49.6394,2.5484,4.3904,44.6119,2.9467,hilang,0.2009,0.7201
+jQuery + HTML/CSS,jQuery,HTML/CSS,ingin,2023;2024,4.9891,72.028,2.0299,5.4092,73.2703,2.0299,5.2937,75.0797,1.9971,hilang,-0.0328,0.3046
+jQuery + MySQL,jQuery,MySQL,ingin,2023;2024,3.6422,52.5829,2.4888,3.7779,51.1734,2.4133,3.4332,48.6934,2.7212,hilang,0.2324,-0.209
+NestJS + Next.js,NestJS,Next.js,ingin,2023;2024,3.2625,58.5038,3.3147,3.4764,57.0953,3.6516,2.8491,52.1382,4.1172,hilang,0.8025,-0.4134
+ASP.NET + Microsoft Azure,ASP.NET,Microsoft Azure,ingin,2023;2024,3.1047,54.935,2.864,3.3706,55.236,2.8357,2.6603,49.6228,3.2777,hilang,0.4137,-0.4444
+Cosmos DB + Microsoft Azure,Cosmos DB,Microsoft Azure,ingin,2023,3.0594,81.6854,4.2586,2.7946,81.1765,4.1674,2.5659,70.9317,4.6852,hilang,0.4266,-0.4935
+Deno + Node.js,Deno,Node.js,ingin,2023,3.5344,59.4169,2.1019,2.1601,59.9251,2.2471,2.9749,54.9378,2.1811,hilang,0.0792,-0.5595
+Nuxt.js + Vue.js,Nuxt.js,Vue.js,ingin,2023;2024,3.4281,80.8103,5.2672,3.2806,79.6721,5.5779,2.7232,79.4233,5.9309,hilang,0.6637,-0.7049
+Cloud Firestore + Firebase,Cloud Firestore,Firebase,ingin,2023,3.1422,73.3674,7.3014,2.6146,71.0269,8.094,2.202,67.2154,8.5034,hilang,1.202,-0.9402
+Firebase Realtime Database + Firebase,Firebase Realtime Database,Firebase,ingin,2023,3.3281,68.7097,6.8378,2.7608,64.5789,7.3592,2.1615,65.0,8.2231,hilang,1.3853,-1.1666
+Netlify + Node.js,Netlify,Node.js,ingin,2023,3.2328,59.9189,2.1196,2.3041,62.5535,2.3456,1.9907,64.956,2.5789,hilang,0.4593,-1.2421
+Express + MongoDB,Express,MongoDB,ingin,2023;2024,5.7469,51.2685,2.5318,5.2157,51.3741,2.5855,4.359,44.8866,2.8074,hilang,0.2756,-1.3879
+ASP.NET CORE + Microsoft Azure,ASP.NET CORE,Microsoft Azure,ingin,2023;2024,8.0719,57.3936,2.9922,7.9225,56.9188,2.9221,6.6822,49.8324,3.2915,hilang,0.2993,-1.3897
+Express + Next.js,Express,Next.js,ingin,2023,5.8531,52.2163,2.9584,4.9817,49.0691,3.1383,4.4354,45.6733,3.6067,hilang,0.6483,-1.4177
+Zig + Go,Zig,Go,ingin,2024,1.7516,43.5509,1.9104,3.3144,54.7177,2.1597,4.0579,49.5066,1.8413,sementara,-0.0691,2.3063
+Zig + Rust,Zig,Rust,ingin,2024,2.9969,74.5144,2.3287,4.1221,68.0535,2.2794,5.1948,63.3772,1.9717,sementara,-0.357,2.1979
+Bun + Node.js,Bun,Node.js,ingin,2024,1.6625,60.7653,2.1496,3.8116,54.3471,2.0379,2.6738,49.5833,1.9686,sementara,-0.181,1.0113
+Elasticsearch + Kubernetes,Elasticsearch,Kubernetes,ingin,2024,6.9078,50.9625,1.9573,6.4802,51.8079,2.0212,6.4216,51.1636,1.9978,sementara,0.0405,-0.4862
+FastAPI + Python,FastAPI,Python,ingin,2023;2024;2025,6.3031,83.7973,2.2006,7.6615,84.8704,2.0965,8.8572,82.5031,2.0289,stabil,-0.1717,2.5541
+PowerShell + C#,PowerShell,C#,ingin,2023;2024;2025,4.6281,66.4126,2.8777,4.5294,63.1232,2.6954,6.1385,62.3744,2.7677,stabil,-0.11,1.5104
+Terraform + Kubernetes,Terraform,Kubernetes,ingin,2023;2024;2025,8.6781,62.0975,2.3849,7.6795,63.545,2.479,9.1538,63.065,2.4625,stabil,0.0776,0.4757
+MariaDB + MySQL,MariaDB,MySQL,ingin,2023;2024;2025,6.2078,61.2078,2.897,6.2597,59.6612,2.8136,6.6014,59.3775,3.3183,stabil,0.4213,0.3936
+Spring Boot + Java,Spring Boot,Java,ingin,2023;2024;2025,7.1281,79.5328,4.7301,8.026,79.8165,4.3397,7.4282,77.3152,4.484,stabil,-0.2461,0.3001
+Ansible + Kubernetes,Ansible,Kubernetes,ingin,2023;2024;2025,4.3094,55.2927,2.1236,4.0771,55.8054,2.1771,4.5387,56.5193,2.2069,stabil,0.0833,0.2293
+Flask + Python,Flask,Python,ingin,2023;2024;2025,5.3563,89.0852,2.3394,5.7782,90.2636,2.2298,5.424,86.8345,2.1354,stabil,-0.204,0.0677
+NestJS + Node.js,NestJS,Node.js,ingin,2023;2024;2025,4.2344,75.9316,2.6861,4.6329,76.0902,2.8533,4.1343,75.6579,3.0038,stabil,0.3177,-0.1001
+ASP.NET + ASP.NET CORE,ASP.NET,ASP.NET CORE,ingin,2023;2024;2025,4.5781,81.0064,5.7598,4.9254,80.7153,5.799,4.4488,82.9841,6.1885,stabil,0.4287,-0.1293
+Blazor + ASP.NET CORE,Blazor,ASP.NET CORE,ingin,2023;2024;2025,5.0906,80.6635,5.7354,4.6937,79.4062,5.7049,4.9566,78.1161,5.8255,stabil,0.0901,-0.134
+Django + Python,Django,Python,ingin,2023;2024;2025,6.8281,86.896,2.282,7.315,87.463,2.1606,6.5519,85.7647,2.1091,stabil,-0.1729,-0.2762
+Laravel + MySQL,Laravel,MySQL,ingin,2023;2024;2025,3.6391,69.7723,3.3023,3.9061,67.6803,3.1918,3.3524,61.602,3.4426,stabil,0.1403,-0.2867
+Blazor + Microsoft SQL Server,Blazor,Microsoft SQL Server,ingin,2023;2024;2025,4.0219,63.7286,4.1742,3.6721,62.1241,4.119,3.7208,58.6402,4.1113,stabil,-0.0629,-0.3011
+ASP.NET + Microsoft SQL Server,ASP.NET,Microsoft SQL Server,ingin,2023;2024;2025,3.8266,67.708,4.4349,3.9174,64.1962,4.2564,3.5186,65.6329,4.6015,stabil,0.1666,-0.308
+Blazor + C#,Blazor,C#,ingin,2023;2024;2025,5.6016,88.7596,3.846,5.2427,88.6943,3.7873,5.2847,83.2861,3.6956,stabil,-0.1504,-0.3169
+Elasticsearch + Redis,Elasticsearch,Redis,ingin,2023;2024;2025,7.3578,54.2824,2.3577,6.6085,52.8332,2.4732,6.9743,55.5675,2.3743,stabil,0.0166,-0.3835
+ASP.NET + C#,ASP.NET,C#,ingin,2023;2024;2025,5.0344,89.0793,3.8599,5.4047,88.5693,3.782,4.5881,85.5826,3.7975,stabil,-0.0624,-0.4463
+PHP + MySQL,PHP,MySQL,ingin,2023;2024;2025,6.4062,68.9771,3.2647,6.6107,67.618,3.1888,5.9318,61.5385,3.439,stabil,0.1743,-0.4744
+Blazor + Microsoft Azure,Blazor,Microsoft Azure,ingin,2023;2024;2025,3.8016,60.2377,3.1404,3.4899,59.0407,3.031,3.3254,52.4079,3.4617,stabil,0.3213,-0.4762
+ASP.NET CORE + Microsoft SQL Server,ASP.NET CORE,Microsoft SQL Server,ingin,2023;2024;2025,8.7109,61.9376,4.0569,8.692,62.4475,4.1405,7.9944,59.618,4.1798,stabil,0.1229,-0.7165
+Microsoft SQL Server + C#,Microsoft SQL Server,C#,ingin,2023;2024;2025,11.3156,74.1173,3.2116,11.2886,74.8471,3.196,10.4301,73.1254,3.2448,stabil,0.0332,-0.8855
+ASP.NET CORE + C#,ASP.NET CORE,C#,ingin,2023;2024;2025,12.8344,91.2565,3.9542,12.8007,91.9657,3.927,11.9085,88.807,3.9406,stabil,-0.0136,-0.9259
+Express + React,Express,React,ingin,2023;2024;2025,7.6891,68.5949,2.2036,6.9572,68.5284,2.363,6.5519,67.4688,2.5233,stabil,0.3197,-1.1372
+Express + Node.js,Express,Node.js,ingin,2023;2024;2025,9.7156,86.6741,3.0661,8.7955,86.6356,3.2487,8.5292,87.8297,3.487,stabil,0.4209,-1.1864
+Microsoft SQL Server + Microsoft Azure,Microsoft SQL Server,Microsoft Azure,ingin,2023;2024;2025,8.6109,56.4016,2.9405,8.4333,55.9153,2.8706,7.1811,50.3466,3.3255,stabil,0.385,-1.4298
+Dynamodb + Amazon Web Services (AWS),Dynamodb,Amazon Web Services (AWS),ingin,2023;2024;2025,6.8469,87.3953,2.408,6.1134,86.9162,2.4957,5.1633,78.0041,2.8639,stabil,0.4559,-1.6836
+Microsoft Azure + C#,Microsoft Azure,C#,ingin,2023;2024;2025,10.3875,54.1544,2.3466,10.2918,52.8359,2.2561,8.6056,56.8418,2.5222,stabil,0.1756,-1.7819
+Vercel + Node.js,Vercel,Node.js,ingin,2023;2024;2025,6.2531,62.1718,2.1993,5.1437,63.9978,2.3998,3.8062,64.8049,2.5729,stabil,0.3736,-2.4469
+Vercel + React,Vercel,React,ingin,2023;2024;2025,6.7328,66.9411,2.1505,5.4789,68.1691,2.3506,4.0669,69.2425,2.5897,stabil,0.4392,-2.6659
+Next.js + Node.js,Next.js,Node.js,ingin,2023;2024;2025,11.7125,66.3598,2.3475,10.6383,68.0386,2.5513,9.028,71.2917,2.8304,stabil,0.4829,-2.6845
+Next.js + React,Next.js,React,ingin,2023;2024;2025,13.6469,77.3194,2.4839,12.3979,79.292,2.7341,9.9627,78.6728,2.9424,stabil,0.4585,-3.6842
+.NET (5+) + C#,.NET (5+),C#,ingin,2023;2024,16.4266,89.6402,3.8842,16.2883,90.1831,3.8509,,,,tidak_sebanding,,
+.NET (5+) + Microsoft Azure,.NET (5+),Microsoft Azure,ingin,2023,9.2719,50.5969,2.6378,8.9485,49.5453,2.5435,,,,tidak_sebanding,,
+.NET Framework (1.0 - 4.8) + .NET (5+),.NET Framework (1.0 - 4.8),.NET (5+),ingin,2023;2024,4.1219,84.7686,4.6258,4.2009,84.7481,4.6922,,,,tidak_sebanding,,
+.NET Framework (1.0 - 4.8) + C#,.NET Framework (1.0 - 4.8),C#,ingin,2023;2024,4.3766,90.0064,3.9001,4.5001,90.7853,3.8766,,,,tidak_sebanding,,
+.NET Framework (1.0 - 4.8) + Microsoft SQL Server,.NET Framework (1.0 - 4.8),Microsoft SQL Server,ingin,2023;2024,3.2437,66.7095,4.3695,3.2289,65.1384,4.3189,,,,tidak_sebanding,,
+.NET MAUI + .NET (5+),.NET MAUI,.NET (5+),ingin,2023;2024,4.3516,84.8827,4.6321,3.8161,84.8,4.6951,,,,tidak_sebanding,,
+.NET MAUI + ASP.NET CORE,.NET MAUI,ASP.NET CORE,ingin,2023;2024,3.5422,69.0948,4.9129,3.1726,70.5,5.065,,,,tidak_sebanding,,
+.NET MAUI + C#,.NET MAUI,C#,ingin,2023;2024,4.4203,86.2237,3.7362,3.9444,87.65,3.7427,,,,tidak_sebanding,,
+.NET MAUI + Microsoft SQL Server,.NET MAUI,Microsoft SQL Server,ingin,2023,3.0281,59.0674,3.8689,2.7136,60.3,3.9981,,,,tidak_sebanding,,
+ASP.NET + .NET (5+),ASP.NET,.NET (5+),ingin,2023;2024,4.4906,79.4581,4.336,4.7927,78.5398,4.3485,,,,tidak_sebanding,,
+ASP.NET CORE + .NET (5+),ASP.NET CORE,.NET (5+),ingin,2023;2024,11.9,84.6128,4.6173,11.4821,82.4927,4.5674,,,,tidak_sebanding,,
+Apache Kafka + Kubernetes,Apache Kafka,Kubernetes,ingin,2023;2024,6.0891,61.564,2.3644,6.4555,61.6989,2.407,,,,tidak_sebanding,,
+Apache Spark + Apache Kafka,Apache Spark,Apache Kafka,ingin,2024,2.8266,66.9256,6.7666,3.2334,68.8218,6.5777,,,,tidak_sebanding,,
+Blazor + .NET (5+),Blazor,.NET (5+),ingin,2023;2024,5.3078,84.105,4.5896,4.8399,81.8805,4.5335,,,,tidak_sebanding,,
+CUDA + NumPy,CUDA,NumPy,ingin,2024,2.2625,53.4515,4.8982,3.0646,51.6692,4.3623,,,,tidak_sebanding,,
+CUDA + Torch/PyTorch,CUDA,Torch/PyTorch,ingin,2024,2.3078,54.522,6.1466,3.2694,55.1214,5.5525,,,,tidak_sebanding,,
+Dart + Flutter,Dart,Flutter,ingin,2023;2024,5.0438,71.07,7.6496,4.4619,70.3691,8.4547,,,,tidak_sebanding,,
+Datadog + Amazon Web Services (AWS),Datadog,Amazon Web Services (AWS),ingin,2025,,,,,,,3.6984,65.2657,2.3962,tidak_sebanding,,
+Datadog + Kubernetes,Datadog,Kubernetes,ingin,2025,,,,,,,3.1007,54.7185,2.1366,tidak_sebanding,,
+Electron + Node.js,Electron,Node.js,ingin,2023,3.0562,63.6098,2.2502,2.8013,63.5528,2.3831,,,,tidak_sebanding,,
+Htmx + Go,Htmx,Go,ingin,2024,,,,3.9669,51.1311,2.0181,,,,tidak_sebanding,,
+Hugging Face Transformers + Torch/PyTorch,Hugging Face Transformers,Torch/PyTorch,ingin,2024,2.3859,62.8654,7.0872,3.1659,64.4526,6.4924,,,,tidak_sebanding,,
+Microsoft SQL Server + .NET (5+),Microsoft SQL Server,.NET (5+),ingin,2023;2024,10.0031,65.5204,3.5755,9.8216,65.1201,3.6055,,,,tidak_sebanding,,
+NumPy + Python,NumPy,Python,ingin,2023;2024,9.6359,88.3018,2.3189,10.6136,89.6087,2.2136,,,,tidak_sebanding,,
+Opencv + NumPy,Opencv,NumPy,ingin,2023;2024,3.3734,64.3325,5.8953,3.4089,60.119,5.0757,,,,tidak_sebanding,,
+Opencv + Python,Opencv,Python,ingin,2023,4.0141,76.5495,2.0102,4.2954,75.754,1.8713,,,,tidak_sebanding,,
+Pandas + NumPy,Pandas,NumPy,ingin,2023;2024,7.7625,74.9434,6.8677,8.4175,72.1087,6.088,,,,tidak_sebanding,,
+Pandas + Python,Pandas,Python,ingin,2023;2024,9.1031,87.8866,2.308,10.4381,89.4179,2.2089,,,,tidak_sebanding,,
+PowerShell + .NET (5+),PowerShell,.NET (5+),ingin,2023;2024,4.0406,57.9821,3.1641,3.7981,52.932,2.9307,,,,tidak_sebanding,,
+Prometheus + Kubernetes,Prometheus,Kubernetes,ingin,2025,,,,,,,6.2688,71.6119,2.7962,tidak_sebanding,,
+Prometheus + Redis,Prometheus,Redis,ingin,2025,,,,,,,4.4668,51.0267,2.1803,tidak_sebanding,,
+RabbitMQ + Kubernetes,RabbitMQ,Kubernetes,ingin,2023;2024,5.0891,55.3535,2.1259,5.4699,54.7153,2.1346,,,,tidak_sebanding,,
+RabbitMQ + Redis,RabbitMQ,Redis,ingin,2023;2024,4.9516,53.8579,2.3393,5.1212,51.2266,2.398,,,,tidak_sebanding,,
+React Native + Next.js,React Native,Next.js,ingin,2023,3.9266,51.4221,2.9134,3.8296,48.7959,3.1208,,,,tidak_sebanding,,
+React Native + Node.js,React Native,Node.js,ingin,2023;2024,4.6656,61.1009,2.1614,4.7567,60.6078,2.2727,,,,tidak_sebanding,,
+React Native + React,React Native,React,ingin,2023;2024,6.2641,82.034,2.6354,6.235,79.4438,2.7393,,,,tidak_sebanding,,
+Scikit-Learn + NumPy,Scikit-Learn,NumPy,ingin,2023;2024,4.6234,79.693,7.3029,4.9884,78.2287,6.6047,,,,tidak_sebanding,,
+Scikit-Learn + Pandas,Scikit-Learn,Pandas,ingin,2023;2024,4.4906,77.4037,7.473,4.9907,78.2639,6.7045,,,,tidak_sebanding,,
+Scikit-Learn + Python,Scikit-Learn,Python,ingin,2023;2024,5.125,88.3383,2.3198,5.7129,89.5907,2.2132,,,,tidak_sebanding,,
+Scikit-Learn + TensorFlow,Scikit-Learn,TensorFlow,ingin,2023;2024,3.45,59.4667,5.9024,3.6226,56.8102,5.858,,,,tidak_sebanding,,
+Scikit-Learn + Torch/PyTorch,Scikit-Learn,Torch/PyTorch,ingin,2023;2024,3.8516,66.3884,7.4843,4.3539,68.2781,6.8778,,,,tidak_sebanding,,
+Spring Framework + Java,Spring Framework,Java,ingin,2023;2024,5.9437,81.2473,4.8321,6.4105,81.962,4.4564,,,,tidak_sebanding,,
+Spring Framework + Spring Boot,Spring Framework,Spring Boot,ingin,2023;2024,5.4078,73.9214,8.2479,5.7804,73.9068,7.3498,,,,tidak_sebanding,,
+SwiftUI + Swift,SwiftUI,Swift,ingin,2023;2024,3.1688,74.1499,11.3694,3.4944,72.4685,10.7214,,,,tidak_sebanding,,
+Torch/PyTorch + NumPy,Torch/PyTorch,NumPy,ingin,2023;2024,5.4422,61.3528,5.6223,6.1314,61.7634,5.2146,,,,tidak_sebanding,,
+Torch/PyTorch + Pandas,Torch/PyTorch,Pandas,ingin,2023;2024,4.9641,55.9627,5.4029,5.7197,57.6156,4.9356,,,,tidak_sebanding,,
+Torch/PyTorch + Python,Torch/PyTorch,Python,ingin,2023;2024,7.0344,79.3024,2.0825,8.1565,82.1623,2.0296,,,,tidak_sebanding,,
+Torch/PyTorch + TensorFlow,Torch/PyTorch,TensorFlow,ingin,2023;2024,5.3656,60.4897,6.0039,5.7399,57.8196,5.9621,,,,tidak_sebanding,,
+Unity 3D + C#,Unity 3D,C#,ingin,2023,3.3656,56.2696,2.4382,2.4121,58.0087,2.477,,,,tidak_sebanding,,
