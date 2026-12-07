@@ -1,0 +1,18 @@
+kategori,item,tahun
+big_data,Databricks SQL,2023
+ai_ml,TensorFlow,2025
+ai_ml,Torch/PyTorch,2025
+ai_ml,Scikit-Learn,2025
+ai_ml,Keras,2025
+ai_ml,OpenCV,2025
+ai_ml,Hugging Face Transformers,2025
+genai_llm,GitHub Copilot,2025
+genai_llm,Hugging Face Transformers,2025
+big_data,Pandas,2025
+big_data,NumPy,2025
+big_data,Apache Spark,2025
+big_data,Hadoop,2025
+big_data,Apache Kafka,2025
+blockchain,Solidity,2025
+mobile,Flutter,2025
+mobile,React Native,2025

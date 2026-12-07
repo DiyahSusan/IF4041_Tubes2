@@ -59,6 +59,35 @@ File antara (`.parquet` dan `.npz`) akan dihasilkan di `data/processed/dblp/`. C
 
 Jika file antara sudah tersedia dan dataset serta konfigurasi tidak berubah, notebook sebelumnya tidak perlu dijalankan ulang. Jika hanya membutuhkan hasil DBLP untuk integrasi, gunakan CSV final yang tersedia di repository; tidak perlu mengunduh atau memproses XML kembali.
 
+### 4. Run Stack Overflow pipeline
+
+Unduh survei 2023, 2024, dan 2025 dari repositori resmi `StackExchange/Survey` (file disimpan dengan Git LFS):
+
+```bash
+for y in 2023 2024 2025; do
+  mkdir -p data/raw/stackoverflow/$y
+  curl -L -o data/raw/stackoverflow/$y/survey_results_public.csv \
+    "https://media.githubusercontent.com/media/StackExchange/Survey/main/packages/archive/$y/results.csv"
+done
+```
+
+Jalankan notebook di `notebooks/02_stackoverflow/` berurutan dengan **Restart Kernel & Run All**:
+
+| Notebook (`notebooks/02_stackoverflow/`) | Proses | Output utama |
+| --- | --- | --- |
+| `01_preprocessing.ipynb` | Laporan struktur kolom, filter developer profesional, transaksi, cek pemetaan | `so_transaksi_<tahun>.parquet`, `so_ringkasan_transaksi.csv` |
+| `02_adoption_gap.ipynb` | Persen dipakai, ingin, dan celah per kategori dan item | `so_adopsi.csv`, `so_adopsi_cakupan.csv` |
+| `03_pattern_mining.ipynb` | Penyetelan threshold, FP-Growth, rules baseline, ekosistem | `so_rules_<tahun>.csv`, `so_ekosistem.csv` |
+| `04_rules_comparison.ipynb` | Perubahan rules 2023 ke 2025 | `so_rules_perubahan.csv` |
+
+Fungsi bersama ada di `src/stackoverflow/` (`config.py`, `loader.py`, `transactions.py`, `mapping.py`, `mining.py`; `load_mining_transactions` di `transactions.py` untuk verifikasi Apriori), konfigurasi di `config/stackoverflow_config.json`. Penjelasan lengkap, keputusan desain, dan interpretasi hasil ada di [`docs/stackoverflow_dokumentasi.md`](docs/stackoverflow_dokumentasi.md).
+
+Threshold final (dikunci untuk ketiga tahun): dipakai support 25%, confidence 70%; ingin support 12%, confidence 70%; lift > 1. Hal yang perlu diketahui saat integrasi:
+
+- `so_rules_<tahun>.csv` memakai skala support dan confidence 0 sampai 100, sama dengan `dblp_rules.csv`; `tahun` berupa bilangan bulat.
+- Survei 2025 menghapus kolom library (`MiscTech`). Untuk `ai_ml`, `big_data`, `mobile`, `blockchain`, dan `genai_llm`, pakai tahun di kolom `tahun_rekomendasi_matriks` pada `so_adopsi_cakupan.csv`.
+- Penyebut persen adopsi adalah developer profesional yang mengisi minimal satu kolom teknologi.
+
 ## Repository Structure
 
 ```text
@@ -67,7 +96,8 @@ Jika file antara sudah tersedia dan dataset serta konfigurasi tidak berubah, not
 ├── requirements.txt
 ├── config/
 │   ├── mapping_teknologi.csv
-│   └── mining_config.json
+│   ├── mining_config.json
+│   └── stackoverflow_config.json
 ├── data/
 │   ├── raw/                     # Dataset lokal (tidak di-track Git)
 │   │   ├── dblp/
@@ -108,6 +138,11 @@ Seluruh file berikut tersedia di `outputs/csv/` setelah pipeline dijalankan.
 | `dblp_cross_expert_pool.csv` | Jumlah kandidat yang lolos screening per bundle |
 | `dblp_mining_comparison.csv` | Perbandingan Apriori dan FP-Growth |
 | `dblp_mining_metadata.json`, `dblp_expert_metadata.json` | Parameter dan metadata analisis |
+| `so_adopsi.csv` | Persen developer yang memakai, ingin, dan ingin tetapi belum memakai, per kategori dan tahun |
+| `so_rules_<tahun>.csv` | Association rules Stack Overflow (dipakai dan ingin) per tahun |
+| `so_rules_perubahan.csv` | Status rules 2023 ke 2025 beserta metrik di ketiga tahun |
+| `so_ekosistem.csv` | Ekosistem teknologi (komunitas pasangan dengan lift ≥ 2) per tahun |
+| `so_*` lainnya | File pendukung; daftar lengkap di `docs/stackoverflow_dokumentasi.md` |
 
 ### Integration format
 
